@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Does Witness encrypt video? What protects footage and what does not</title>
-<meta name="description" content="An honest answer: Witness adds no encryption layer of its own. What protects footage on the phone and in your cloud, what does not, and which tools to look at.">
+<meta name="description" content="An honest answer: Witness adds no encryption to cloud uploads, but its optional Realtime stream is encrypted. What protects footage, and what does not.">
 <link rel="canonical" href="https://witnesscamera.com/does-witness-encrypt-video">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="img/app-icon.webp" type="image/webp">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Witness Camera">
 <meta property="og:title" content="Does Witness encrypt video? What protects footage and what does not">
-<meta property="og:description" content="An honest answer: Witness adds no encryption layer of its own. What protects footage on the phone and in your cloud, what does not, and which tools to look at.">
+<meta property="og:description" content="An honest answer: Witness adds no encryption to cloud uploads, but its optional Realtime stream is encrypted. What protects footage, and what does not.">
 <meta property="og:url" content="https://witnesscamera.com/does-witness-encrypt-video">
 <meta property="og:image" content="https://witnesscamera.com/img/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -30,7 +30,7 @@
     {
       "@type": "Article",
       "headline": "Does Witness encrypt video? What protects footage and what does not",
-      "description": "An honest answer: Witness adds no encryption layer of its own. What protects footage on the phone and in your cloud, what does not, and which tools to look at.",
+      "description": "An honest answer: Witness adds no encryption to cloud uploads, but its optional Realtime stream is encrypted. What protects footage, and what does not.",
       "inLanguage": "en",
       "author": {
         "@type": "Organization",
@@ -57,7 +57,7 @@
           "name": "Is Witness footage encrypted?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Witness adds no encryption layer of its own. It relies on your device passcode and your storage provider, and has no server of its own."
+            "text": "Witness adds no encryption layer to cloud uploads. It relies on your device passcode and your storage provider. The optional Realtime stream is encrypted on the phone."
           }
         },
         {
@@ -65,7 +65,7 @@
           "name": "Can the developer see my footage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. There is no server and no account system. Footage goes from your phone to the storage account you connected."
+            "text": "No. In cloud mode there is no server and no account system, and footage goes from your phone to the storage account you connected. With Realtime on, the developer's relay holds only encrypted video that it cannot decrypt."
           }
         },
         {
@@ -133,22 +133,22 @@
 <h1>Does Witness encrypt video? What protects footage and what does not</h1>
 <p class="tagline">A direct answer to a question that deserves one.</p>
 
-<p class="lede">People reasonably ask whether footage recorded with Witness is encrypted. The honest answer is that Witness does not add an encryption layer of its own, and this page explains what that means in practice. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.</p>
+<p class="lede">People reasonably ask whether footage recorded with Witness is encrypted. The honest answer is that Witness does not add an encryption layer to cloud uploads, while the optional Realtime live stream is encrypted on the phone. This page explains what that means in practice. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.</p>
 
 <div class="note">
-  <p><strong>Short answer.</strong> No. Witness does not add its own encryption to footage. It relies on your phone's protections (a strong passcode) and on the storage provider you connect. It has no server of its own, so there is no Witness copy to be breached or subpoenaed, and the only thing sent to a third party besides your storage is a hash of the manifest. Footage in Google Drive or Dropbox is subject to those providers' security and legal process. If you need files encrypted as they are captured, hidden from the gallery or an app that can disguise itself, look at Tella.</p>
+  <p><strong>Short answer.</strong> Not for cloud uploads. Witness does not add its own encryption to footage it uploads to your cloud. It relies on your phone's protections (a strong passcode) and on the storage provider you connect. In cloud mode it has no server of its own, so there is no Witness copy to be breached or subpoenaed, and the only thing sent to a third party besides your storage is a hash of the manifest. Footage in Google Drive or Dropbox is subject to those providers' security and legal process. The optional Realtime live stream is different: it is encrypted on the phone before it leaves, with a key that sits in the watch link. If you need files encrypted as they are captured, hidden from the gallery or an app that can disguise itself, look at Tella.</p>
 </div>
 
 <h2>What protects footage in Witness</h2>
 <ul>
   <li><strong>Your phone's passcode.</strong> Use a six-digit code rather than biometrics.</li>
   <li><strong>Your storage provider's security.</strong> Footage goes to the account you connected and nowhere else.</li>
-  <li><strong>No developer server.</strong> There is no Witness backend to breach, and the developer cannot see, retrieve or produce footage.</li>
+  <li><strong>No developer server in cloud mode.</strong> There is no Witness backend to breach, and the developer cannot see, retrieve or produce footage. With Realtime on, a relay holds the video encrypted, and the developer cannot decrypt it.</li>
   <li><strong>Integrity checks.</strong> SHA-256 hashes and an independent time-stamp show whether files have changed, which is about tamper-evidence, not secrecy.</li>
 </ul>
 <h2>What it does not do</h2>
 <ul>
-  <li><strong>No end-to-end encryption</strong> of footage by Witness.</li>
+  <li><strong>No end-to-end encryption of cloud uploads</strong> by Witness. The Realtime stream is the exception, and the one moment its key passes through the relay is explained in <a href="witness-realtime-live-streaming">the Realtime guide</a>.</li>
   <li><strong>It does not hide the app or the recording.</strong> iOS shows a green recording dot and Android a notification.</li>
   <li><strong>It does not conceal files</strong> from someone who unlocks your phone.</li>
   <li><strong>Footage in a US cloud provider</strong> is reachable by legal process served on the provider. A Nextcloud or WebDAV server you run avoids that.</li>
@@ -161,11 +161,11 @@
 <h2>Questions</h2>
 <div class="qa">
   <h3>Is Witness footage encrypted?</h3>
-  <p>Witness adds no encryption layer of its own. It relies on your device passcode and your storage provider, and has no server of its own.</p>
+  <p>Witness adds no encryption layer to cloud uploads. It relies on your device passcode and your storage provider. The optional Realtime stream is encrypted on the phone.</p>
 </div>
 <div class="qa">
   <h3>Can the developer see my footage?</h3>
-  <p>No. There is no server and no account system. Footage goes from your phone to the storage account you connected.</p>
+  <p>No. In cloud mode there is no server and no account system, and footage goes from your phone to the storage account you connected. With Realtime on, the developer's relay holds only encrypted video that it cannot decrypt.</p>
 </div>
 <div class="qa">
   <h3>What is the difference between hashing and encryption?</h3>
