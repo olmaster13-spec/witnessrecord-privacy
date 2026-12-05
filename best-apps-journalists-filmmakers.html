@@ -158,7 +158,7 @@
 
 <h3>Witness — free, with a paid quality tier. This is mine.</h3>
 <p>The problem it addresses is narrower than the three above: footage that exists only on a phone stops existing when the phone does. It records with the screen fully dark and uploads in roughly fifteen-second pieces <em>while the recording is still running</em>, to a cloud account you own, so a seized or smashed phone costs you seconds rather than everything. Each piece is SHA-256 hashed on the device before it moves and the session manifest is counter-signed by an independent RFC 3161 time-stamp authority, so a lawyer or a newsroom can <a href="verify">verify it with standard OpenSSL</a> without involving me.</p>
-<p>There is no server on my end. Footage goes device to your storage and nowhere else, which also means I hold nothing anybody could subpoena from me.</p>
+<p>For recordings there is no server on my end. Footage goes device to your storage and nowhere else, which also means I hold nothing anybody could subpoena from me. The exception is the optional Realtime live stream: a relay I run holds the video encrypted for 30 days. I cannot decrypt it, but I could be compelled to hand over the encrypted data.</p>
 <p><strong>Where it loses:</strong> the Android version is new and has a much shorter track record than the iPhone one. With no signal, nothing uploads. It cannot help against someone holding both your unlocked phone and your cloud credentials. And ProofMode is a better fit if what you want is verification attached to a camera app you already like. I have <a href="compare">compared the alternatives in the police-recording category, including where mine loses</a>.</p>
 
 <figure>

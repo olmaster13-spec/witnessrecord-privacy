@@ -17,7 +17,7 @@
 <link rel="alternate" hreflang="ro" href="https://witnesscamera.com/ro/privacy">
 <link rel="alternate" hreflang="sv" href="https://witnesscamera.com/sv/privacy">
 <link rel="alternate" hreflang="x-default" href="https://witnesscamera.com/privacy">
-<meta name="description" content="Privacybeleid van Witness Camera. De app heeft geen server: video, audio en locatie gaan rechtstreeks van je apparaat naar het cloudopslagaccount dat je kiest, en de ontwikkelaar bewaart geen kopie.">
+<meta name="description" content="Privacybeleid van Witness Camera. Voor opnames heeft de app geen server: video, audio en locatie gaan rechtstreeks van je apparaat naar het cloudopslagaccount dat je kiest, en de ontwikkelaar bewaart geen kopie. De optionele Realtime-livestream is de uitzondering en wordt hieronder beschreven.">
 <meta name="apple-itunes-app" content="app-id=6800375426">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Witness Camera">
@@ -37,7 +37,7 @@
     {
       "@type": "WebPage",
       "name": "Privacybeleid van Witness Camera",
-      "description": "Privacybeleid van Witness Camera. De app heeft geen server: video, audio en locatie gaan rechtstreeks van je apparaat naar het cloudopslagaccount dat je kiest, en de ontwikkelaar bewaart geen kopie.",
+      "description": "Privacybeleid van Witness Camera. Voor opnames heeft de app geen server: video, audio en locatie gaan rechtstreeks van je apparaat naar het cloudopslagaccount dat je kiest, en de ontwikkelaar bewaart geen kopie. De optionele Realtime-livestream is de uitzondering en wordt hieronder beschreven.",
       "inLanguage": "nl",
       "datePublished": "2026-07-16",
       "dateModified": "2026-09-15",
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Privacybeleid van Witness</h1>
-<p class="updated">Laatst bijgewerkt: 15 september 2026</p>
+<p class="updated">Laatst bijgewerkt: 4 december 2026</p>
 <p class="lang-switch">Ook beschikbaar in:
 <a href="https://witnesscamera.com/privacy">English</a><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -109,9 +109,10 @@
 <h2>Samenvatting</h2>
 <div class="summary">
 <ul>
-  <li>Witness heeft geen server. Er is geen backend die door de ontwikkelaar wordt beheerd.</li>
+  <li>Witness heeft geen server voor je opnames. Video en audio gaan naar je cloudaccount, niet naar een backend die de ontwikkelaar beheert. De enige uitzondering is de optionele Witness Realtime-livestream, die hieronder wordt beschreven.</li>
   <li>Video, audio, locatie en gebeurtenislogboeken die de app opneemt, gaan <strong>rechtstreeks van je apparaat naar het cloudopslagaccount dat je kiest</strong> — Google Drive, Dropbox, of een door jou opgegeven WebDAV-server zoals Nextcloud — en nergens anders naartoe.</li>
-  <li>De ontwikkelaar van Witness kan je opnames, je locatie of andere gegevens van je cloudaccount op geen enkel moment zien, benaderen of ontvangen.</li>
+  <li>De ontwikkelaar van Witness kan je opnames, je locatie of andere gegevens van je cloudaccount op geen enkel moment zien, benaderen of ontvangen. Een Realtime-stream bereikt de relay van de ontwikkelaar alleen versleuteld, en de ontwikkelaar kan hem niet ontsleutelen.</li>
+  <li>Witness Realtime is de enige functie die video naar een server van de ontwikkelaar stuurt. Het streamt wanneer je LIVE aanzet, in de instellingen een Realtime-modus kiest of een opname start via de Action-knop, een widget, Siri of het toegangsscherm.</li>
   <li>Welke aanbieder je ook kiest, de app vraagt alleen de meest beperkte toegang die die aanbieder biedt, beperkt tot een map die de app zelf aanmaakt. De app kan geen ander bestand in je account lezen, weergeven of wijzigen.</li>
 </ul>
 </div>
@@ -125,9 +126,10 @@
 <tr><td>Autorisatie van het cloudaccount (OAuth-token, of een WebDAV-serveradres en wachtwoord)</td><td>Laat de app namens jou uploaden naar het gekozen opslagaccount</td><td>Opgeslagen in de Sleutelhanger (Keychain) van je apparaat; alleen verzonden naar de eigen servers van die aanbieder om uploadverzoeken te verifiëren</td></tr>
 <tr><td>Een kopie van elke opname, opgeslagen in je fotobibliotheek</td><td>Back-up op het apparaat, onafhankelijk van cloudopslag, zodat beelden bewaard blijven zelfs als de app wordt verwijderd</td><td>Opgeslagen in de fotobibliotheek van je apparaat; als iCloud-foto's is ingeschakeld, synchroniseert Apple het naar je iCloud-account</td></tr>
 <tr><td>Namen/e-mailadressen van noodcontacten (indien toegevoegd)</td><td>Automatisch delen van elke opname met mensen die je vertrouwt, terwijl deze wordt geüpload</td><td>Opgeslagen op je apparaat; wanneer een opname begint te uploaden, wordt het e-mailadres van elk contact naar de deel-API van je aanbieder (Google Drive of Dropbox) gestuurd om hem weergavetoegang te geven tot de map van die opname. Deze functie is niet beschikbaar bij WebDAV, dat geen deelmechanisme heeft om te gebruiken</td></tr>
+<tr><td>Livestream (Witness Realtime), indien gebruikt</td><td>Laat mensen die jij kiest live meekijken terwijl je opneemt, en laat de relay je abonnement of gratis minuten controleren</td><td>Verstuurd naar de relay van de ontwikkelaar: op je apparaat versleutelde video en audio in stukken van 2 seconden, met per stuk de grootte, hash, apparaattijd en handtekening, plus een accountidentificatie. 30 dagen bewaard, daarna verwijderd. Je locatie wordt niet verstuurd.</td></tr>
 </table>
 
-<p>De app verzamelt geen analysegegevens, gebruikt geen advertentie- of tracking-SDK's, en stuurt geen gegevens naar de ontwikkelaar. De enige derden die worden benaderd, zijn de cloudopslagaanbieder die je verbindt, uitsluitend om bestanden naar je eigen account daar te uploaden, en een tijdstempelautoriteit, die niets ontvangt behalve een cryptografische hash (zie hieronder).</p>
+<p>De app verzamelt geen analysegegevens, gebruikt geen advertentie- of tracking-SDK's, en stuurt, afgezien van de hieronder beschreven optionele Realtime-livestream, geen gegevens naar de ontwikkelaar. De enige derden die worden benaderd, zijn de cloudopslagaanbieder die je verbindt, uitsluitend om bestanden naar je eigen account daar te uploaden, en een tijdstempelautoriteit, die niets ontvangt behalve een cryptografische hash (zie hieronder). Als je Realtime gebruikt, zijn ook Cloudflare betrokken, dat de relay host en de e-mails verstuurt, en Apple, dat je abonnement bevestigt.</p>
 
 <h2>Toegang tot cloudopslag</h2>
 <p>Witness ondersteunt drie soorten opslagaccounts, en je kiest er één wanneer je de app verbindt:</p>
@@ -150,6 +152,15 @@
 <p>Je kunt optioneel noodcontacten toevoegen in de instellingen van de app. Wanneer een opname begint te uploaden, geeft Witness elk contact weergavetoegang tot de map van die opname via zijn of haar e-mailadres, met behulp van de eigen deelfunctie van je opslagaanbieder, die het contact rechtstreeks op de hoogte stelt. Zo kunnen de mensen die je kiest je beelden zien zodra ze binnenkomen, en behouden ze toegang zelfs als je telefoon wordt afgenomen. Deze functie vereist Google Drive of Dropbox; een WebDAV-account heeft geen deelmechanisme om toe te kennen, dus kunnen er geen noodcontacten worden toegevoegd bij die opslagkeuze.</p>
 <p>Contactgegevens worden op je apparaat opgeslagen en alleen voor dit doel gebruikt: het e-mailadres wordt alleen naar de deel-API van je opslagaanbieder gestuurd, naar niemand anders. Contacten worden alleen geïnformeerd wanneer je opneemt. Je kunt op elk moment een contact verwijderen in de app, en de toegang tot elke al gedeelde map intrekken via de eigen deelinstellingen van je opslagaanbieder.</p>
 
+<h2>Witness Realtime (optionele livestream)</h2>
+<p>Witness Realtime streamt een opname live naar een privé kijklink. Het is het enige onderdeel van de app dat video naar een server van de ontwikkelaar stuurt. Een opname wordt gestreamd wanneer je op het beginscherm LIVE aanzet, wanneer je in de instellingen Realtime + cloud of Realtime only kiest, of wanneer je hem start via de Action-knop, een widget, Siri of het toegangsscherm. Die laatste starts gebruiken je 10 gratis Realtime-minuten per maand, of je abonnement, ook als je Realtime nooit hebt ingesteld. Opnames die niet worden gestreamd vallen niet onder dit onderdeel.</p>
+<p>Tijdens het streamen stuurt de app je video en audio in stukken van ongeveer 2 seconden naar de relay. Elk stuk wordt op je apparaat versleuteld met AES-256-GCM voordat het het apparaat verlaat. Per stuk bewaart de relay ook de grootte, een hash, de tijd van de klok van het apparaat en een handtekening die is gemaakt met een sleutel die op je apparaat is aangemaakt, en legt vast wanneer het stuk aankwam. Ze bewaart de hash van een willekeurig leestoken, het openbare deel van de sleutel van je apparaat en je maandelijkse gebruik. Je gps-locatie wordt niet naar de relay gestuurd.</p>
+<p>De sleutel waarmee een stream wordt ontsleuteld, wordt op je apparaat aangemaakt en in de kijklink geplaatst, achter het teken #. Browsers sturen dat deel van een link naar geen enkele server, dus de relay ontvangt de sleutel niet wanneer iemand de link opent. De ontwikkelaar kan de video niet ontsleutelen met wat de relay bewaart.</p>
+<p>Om te controleren of je mag streamen, stuurt de app de relay de ondertekende aankoopgegevens die Apple levert voor je Realtime-abonnement of, bij de gratis minuten, een handtekening die met de sleutel van je apparaat is gemaakt. De relay identificeert het account met Apples oorspronkelijke transactie-ID of, bij de gratis minuten, met een hash van de sleutel van je apparaat. Ze ontvangt je naam, e-mailadres, telefoonnummer of betaalgegevens niet. Apple meldt de relay ook verlengingen, terugbetalingen en opzeggingen. Realtime is een automatisch verlengend abonnement dat Apple in rekening brengt.</p>
+<p>Elke stream wordt 30 dagen nadat hij is begonnen van de relay verwijderd. De Protected mode staat standaard aan: tot 24 uur nadat een stream is geëindigd kan niemand hem verwijderen, jij ook niet, en zodra je een beveiligde opname hebt gemaakt, houdt de relay al je latere streams beveiligd. De ontwikkelaar kan een stream niet ontsleutelen, maar kan via een rechtsgang worden verplicht te overhandigen wat de relay bewaart: de versleutelde stukken en de hierboven genoemde gegevens.</p>
+<p>Als je een noodcontact met een e-mailadres hebt en het versturen van de link aanstaat, wat standaard zo is, stuurt de app de relay dat adres en de link van dat contact één keer per stream, zodat de relay hem kan e-mailen. Dit is een uitzondering op wat het onderdeel Noodcontacten zegt, namelijk dat het adres alleen naar je opslagaanbieder gaat. De link bevat de ontsleutelingssleutel. De relay geeft het bericht door aan de e-maildienst van Cloudflare en bewaart of logt het adres en de link niet, maar de e-mail staat daarna bij de mailaanbieder van het contact, die hem kan lezen. Je kunt dit in de instellingen uitzetten.</p>
+<p>De relay draait op Cloudflare, dat verbindingsgegevens zoals IP-adressen verwerkt om de dienst te leveren en te beveiligen, volgens het eigen privacybeleid van Cloudflare. De code van de relay schrijft geen IP-adressen naar haar eigen administratie.</p>
+
 <h2>Fotobibliotheek</h2>
 <p>Tenzij je dit uitschakelt in de instellingen van de app, slaat Witness ook een volledige kopie van elke opnamesessie op in de fotobibliotheek van je apparaat, als back-up op het apparaat die onafhankelijk is van cloudopslag. De app vraagt alleen "alleen toevoegen"-toegang tot Foto's: het kan zijn eigen opnames toevoegen aan je bibliotheek, maar kan geen van je bestaande foto's of video's zien, lezen of benaderen.</p>
 <p>Als iCloud-foto's op je apparaat is ingeschakeld, synchroniseert Apple deze opnames naar je iCloud-account zoals elke andere video in je bibliotheek, volgens het <a href="https://www.apple.com/legal/privacy/">privacybeleid van Apple</a>. Je kunt de foto-back-up uitschakelen in de instellingen van de app en toch blijven uploaden naar je cloudopslagaccount, en je kunt opgeslagen opnames op elk moment uit je fotobibliotheek verwijderen.</p>
@@ -158,6 +169,7 @@
 <p>Witness vraagt locatietoegang "Tijdens gebruik van de app" aan. Opnemen gebeurt met het scherm gedimd naar nul, maar met de app daadwerkelijk op de voorgrond, dus dit toegangsniveau is voldoende en de app vraagt geen locatietoegang op de achtergrond. Locatie wordt uitsluitend gebruikt om opnames te voorzien van tijdstempel en geotag voor bewijsdoeleinden. Het wordt voor geen ander doel gebruikt, niet gedeeld met derden, en niet gebruikt om je te volgen buiten actieve opnamesessies.</p>
 
 <h2>Gegevensbewaring en verwijdering</h2>
+<p>Dit onderdeel gaat over opnames in je cloudaccount. Streams van Witness Realtime zijn anders: de relay bewaart ze 30 dagen en verwijdert ze daarna, zoals beschreven onder Witness Realtime.</p>
 <p>Omdat opnames worden opgeslagen in het cloudopslagaccount dat je hebt gekozen, beheer je bewaring en verwijdering rechtstreeks via dat account. De ontwikkelaar heeft geen kopie van je gegevens om te bewaren of te verwijderen. Het verwijderen van een bestand haalt het weg uit de opslag van je aanbieder, volgens het eigen bewaarbeleid van die aanbieder — zie het privacybeleid van Google en Dropbox hieronder, of het beleid van je eigen server als je WebDAV gebruikt.</p>
 
 <h2>Privacy van kinderen</h2>
@@ -171,6 +183,8 @@
 
 <h2>Diensten van derden</h2>
 <p>Afhankelijk van de gekozen opslagaanbieder gebruikt deze app de Google Drive API en Google-aanmelding (onderworpen aan het <a href="https://policies.google.com/privacy">privacybeleid van Google</a>) of de Dropbox API (onderworpen aan het <a href="https://www.dropbox.com/privacy">privacybeleid van Dropbox</a>). Als je een WebDAV-server zoals Nextcloud verbindt, worden je inloggegevens en bestanden rechtstreeks naar het serveradres gestuurd dat je opgeeft; die server wordt niet door de ontwikkelaar beheerd en valt onder de privacypraktijken van de beheerder ervan.</p>
+
+<p>Als je Witness Realtime gebruikt, host Cloudflare de relay en verstuurt de e-mails (het privacybeleid van Cloudflare is van toepassing), en bevestigt Apple je abonnement (het privacybeleid van Apple is van toepassing).</p>
 
 <footer>Witness, een hulpmiddel voor burgers om politie-optreden vast te leggen.<br>
 <a href="../">Home</a></footer>

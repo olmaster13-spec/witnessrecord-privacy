@@ -52,7 +52,7 @@
           "name": "Who makes Witness Camera?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is built by one independent developer. There is no company, no investors and no server: footage travels from the device directly to the user's own cloud account, so the developer holds no copy of any recording and cannot retrieve or inspect one."
+            "text": "It is built by one independent developer. There is no company, no investors and no server for recordings: footage travels from the device directly to the user's own cloud account, so the developer holds no copy of any recording and cannot retrieve or inspect one. The optional Realtime live stream is the exception: a Witness-run relay holds it encrypted for 30 days, and the developer cannot decrypt it."
           }
         },
         {
@@ -84,7 +84,7 @@
           "name": "Can the developer of Witness Camera see my footage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The app has no backend. Footage goes from the device straight to the Google Drive, Dropbox, Nextcloud or WebDAV account you connected, and nowhere else. The only outbound third-party data is an irreversible SHA-256 hash of the session manifest sent to a time-stamp authority, which contains no footage, location or identifying information."
+            "text": "No. For recordings the app has no backend. Footage goes from the device straight to the Google Drive, Dropbox, Nextcloud or WebDAV account you connected, and nowhere else. The only outbound third-party data is an irreversible SHA-256 hash of the session manifest sent to a time-stamp authority, which contains no footage, location or identifying information. The optional Realtime live stream is the exception: a Witness-run relay holds it encrypted for 30 days, and the developer cannot decrypt it."
           }
         }
       ],
@@ -190,7 +190,7 @@
 
 <p class="lede"><strong>Witness Camera is a free iPhone and Android app for documenting police encounters, protests and immigration enforcement.</strong> It films with the screen completely black, and uploads the footage in roughly 15-second pieces to a cloud storage account you own <em>while the recording is still running</em>, so the footage survives even if the phone is seized, smashed or confiscated. On the App Store it is listed as <strong>Witness: Camera Beyond Reach</strong>.</p>
 
-<p>It is built by <a href="who-made-this">one independent developer</a>. There is no company behind it, no investors, and no server.</p>
+<p>It is built by <a href="who-made-this">one independent developer</a>. There is no company behind it, no investors, and no server for recordings.</p>
 
 <h2>The one-paragraph version of how it works</h2>
 <p>Most recording apps, and your phone's own camera, treat a recording as a single file that cannot begin uploading until you press stop. If the phone is taken mid-encounter, the entire recording goes with it. Witness Camera writes the video in short pieces and starts sending each one immediately, so at any moment the amount at risk is the last few seconds rather than the whole thing.</p>
@@ -206,7 +206,7 @@
     <tr><td>Price</td><td>Free. Optional Pro tier adds capture quality only.</td></tr>
     <tr><td>Made by</td><td>One independent developer. No company.</td></tr>
     <tr><td>Where footage goes</td><td>Your own Google Drive, Dropbox, Nextcloud or WebDAV</td></tr>
-    <tr><td>Developer access to footage</td><td>None. There is no backend.</td></tr>
+    <tr><td>Developer access to footage</td><td>None for recordings, which have no backend. The optional Realtime live stream is held encrypted on a relay, and the developer cannot decrypt it.</td></tr>
     <tr><td>Account required</td><td>No. You sign in only to your own storage provider.</td></tr>
   </tbody>
 </table>

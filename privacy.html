@@ -17,7 +17,7 @@
 <link rel="alternate" hreflang="ro" href="https://witnesscamera.com/ro/privacy">
 <link rel="alternate" hreflang="sv" href="https://witnesscamera.com/sv/privacy">
 <link rel="alternate" hreflang="x-default" href="https://witnesscamera.com/privacy">
-<meta name="description" content="Privacy policy for Witness Camera. The app has no server: video, audio and location go from your device directly to the cloud storage account you choose, and the developer holds no copy.">
+<meta name="description" content="Privacy policy for Witness Camera. For recordings the app has no server: video, audio and location go from your device directly to the cloud storage account you choose, and the developer holds no copy. The optional Realtime live stream is the exception, described below.">
 <meta name="apple-itunes-app" content="app-id=6800375426">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Witness Camera">
@@ -37,7 +37,7 @@
     {
       "@type": "WebPage",
       "name": "Witness Camera privacy policy",
-      "description": "Privacy policy for Witness Camera. The app has no server: video, audio and location go from your device directly to the cloud storage account you choose, and the developer holds no copy.",
+      "description": "Privacy policy for Witness Camera. For recordings the app has no server: video, audio and location go from your device directly to the cloud storage account you choose, and the developer holds no copy. The optional Realtime live stream is the exception, described below.",
       "inLanguage": "en",
       "datePublished": "2026-07-16",
       "dateModified": "2026-09-15",
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Witness Privacy Policy</h1>
-<p class="updated">Last updated: September 15, 2026</p>
+<p class="updated">Last updated: December 4, 2026</p>
 <p class="lang-switch">Also available in:
 <strong>English</strong><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -109,9 +109,10 @@
 <h2>Summary</h2>
 <div class="summary">
 <ul>
-  <li>Witness does not have a server. There is no backend operated by the developer.</li>
+  <li>Witness has no server for your recordings. Video and audio go to your cloud account, not to a backend operated by the developer. The one exception is the optional Witness Realtime live stream, described below.</li>
   <li>Video, audio, location, and event logs the app records go <strong>directly from your device to the cloud storage account you choose</strong> — Google Drive, Dropbox, or a WebDAV server such as Nextcloud that you provide — nowhere else.</li>
-  <li>The developer of Witness cannot see, access, or receive your recordings, your location, or your cloud account's other data at any point.</li>
+  <li>The developer of Witness cannot see, access, or receive your recordings, your location, or your cloud account's other data at any point. A Realtime stream reaches the developer's relay only in encrypted form, which the developer cannot decrypt.</li>
+  <li>Witness Realtime is the only feature that sends video to a server of the developer's. It streams when you switch LIVE on, choose a Realtime mode in Settings, or start a recording from the Action button, a widget, Siri or the lock screen.</li>
   <li>Whichever provider you choose, the app requests only the most restricted access that provider offers, confined to a folder the app itself creates. It cannot read, list, or modify any other file in your account.</li>
 </ul>
 </div>
@@ -125,9 +126,10 @@
 <tr><td>Cloud account authorization (OAuth token, or a WebDAV server address and password)</td><td>Lets the app upload to your chosen storage account on your behalf</td><td>Stored in your device's Keychain; sent only to that provider's own servers to authenticate upload requests</td></tr>
 <tr><td>A copy of each recording, saved to your Photos library</td><td>On-device backup, independent of cloud storage, so footage survives even if the app is removed</td><td>Saved to your device's Photos library; if you have iCloud Photos enabled, Apple syncs it to your iCloud account</td></tr>
 <tr><td>Emergency contact names/emails (if you add any)</td><td>Automatically sharing each recording with people you trust, as it uploads</td><td>Stored on your device; when a recording starts uploading, each contact's email is sent to your provider's sharing API (Google Drive or Dropbox) to grant them view access to that recording's folder. This feature is unavailable on WebDAV, which has no sharing mechanism to use</td></tr>
+<tr><td>Live stream (Witness Realtime), if used</td><td>Lets people you choose watch while you record, and lets the relay check your subscription or free minutes</td><td>Sent to the developer's relay: video and audio encrypted on your device in 2 second pieces, with each piece's size, hash, device time and signature, plus an account identifier. Kept for 30 days, then deleted. Your location is not sent.</td></tr>
 </table>
 
-<p>The app does not collect analytics, does not use advertising or tracking SDKs, and does not transmit any data to the developer. The only third parties contacted are whichever cloud storage provider you connect, for the sole purpose of uploading files to your own account there, and a time-stamp authority, which receives nothing but a cryptographic hash (see below).</p>
+<p>The app does not collect analytics, does not use advertising or tracking SDKs, and, apart from the optional Realtime live stream described below, does not transmit any data to the developer. The only third parties contacted are whichever cloud storage provider you connect, for the sole purpose of uploading files to your own account there, and a time-stamp authority, which receives nothing but a cryptographic hash (see below). If you use Realtime, the relay also involves Cloudflare, which hosts it and sends its emails, and Apple, which confirms your subscription.</p>
 
 <h2>Cloud storage access</h2>
 <p>Witness supports three kinds of storage account, and you choose one when you connect the app:</p>
@@ -150,6 +152,15 @@
 <p>You can optionally add emergency contacts in the app's settings. When a recording starts uploading, Witness grants each contact view access to that recording's folder via their email address, using your storage provider's own sharing feature, and that provider notifies them directly. This means people you choose can see your footage as it arrives, and keep access even if your phone is taken. This feature requires Google Drive or Dropbox; a WebDAV account has no sharing mechanism to grant, so emergency contacts cannot be added when that is your storage choice.</p>
 <p>Contact details are stored on your device and are used only for this purpose: the email address is sent to your storage provider's sharing API and to no one else. Contacts are shared with only when you record. You can remove a contact at any time in the app, and you can revoke access to any already-shared folder from your storage provider's own sharing controls.</p>
 
+<h2>Witness Realtime (optional live streaming)</h2>
+<p>Witness Realtime streams a recording live to a private watch link. It is the only part of the app that sends video to a server operated by the developer. A recording streams when you switch LIVE on at the home screen, when you choose Realtime plus cloud or Realtime only in Settings, or when you start it from the Action button, a widget, Siri or the lock screen. Those last starts use your 10 free Realtime minutes a month, or your subscription, even if you have never set Realtime up. Recordings that do not stream are not affected by this section.</p>
+<p>While streaming, the app sends the relay your video and audio in pieces of about 2 seconds. Each piece is encrypted on your device with AES-256-GCM before it leaves. For each piece the relay also stores its size, a hash, the device clock time and a signature made with a key generated on your device, and it records when the piece arrived. It stores the hash of a random read token, the public part of your device key and your monthly usage. Your GPS location is not sent to the relay.</p>
+<p>The key that decrypts a stream is generated on your device and placed in the watch link after the # character. Browsers do not send that part of a link to any server, so the relay does not receive the key when someone opens the link. The developer cannot decrypt the video from what the relay stores.</p>
+<p>To check that you may stream, the app sends the relay the signed purchase records Apple provides for your Realtime subscription or, on the free allowance, a signature made with your device key. The relay identifies the account by Apple's original transaction identifier or, on the free allowance, by a hash of your device key. It does not receive your name, email address, phone number or payment details. Apple also tells the relay about renewals, refunds and cancellations. Realtime is an auto-renewing subscription billed by Apple.</p>
+<p>Every stream is deleted from the relay 30 days after it starts. Protected mode is on by default: for 24 hours after a stream ends nobody can delete it, including you, and once you have made a protected recording, the relay keeps all your later streams protected. The developer cannot decrypt a stream, but could be required by legal process to hand over what the relay holds: the encrypted pieces and the details listed above.</p>
+<p>If you have an emergency contact with an email address and sending the watch link is on, which it is by default, the app sends the relay that address and that contact's watch link once for each stream so that the relay can email it. This is an exception to the statement in the Emergency contacts section that the address goes only to your storage provider. The link contains the decryption key. The relay passes the message to Cloudflare's email service and does not store or log the address or the link, but the email then sits with the contact's mail provider, which can read it. You can turn this off in Settings.</p>
+<p>The relay runs on Cloudflare, which processes connection data such as IP addresses to deliver and protect the service, under Cloudflare's own privacy policy. The relay's own code does not write IP addresses to its records.</p>
+
 <h2>Photos library</h2>
 <p>Unless you turn it off in the app's settings, Witness also saves a full copy of each recording session to your device's Photos library, as an on-device backup independent of cloud storage. The app requests only "add-only" Photos access: it can add its own recordings to your library, but it cannot see, read, or access any of your existing photos or videos.</p>
 <p>If you have iCloud Photos enabled on your device, Apple will sync these recordings to your iCloud account like any other video in your library, subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. You can turn off the Photos backup in the app's settings while still uploading to your cloud storage account, and you can delete saved recordings from your Photos library at any time.</p>
@@ -158,6 +169,7 @@
 <p>Witness requests "While Using the App" location access. Recording runs with the display dimmed to zero brightness but the app genuinely in the foreground, so this level of access is sufficient and the app does not ask for background location. Location is used exclusively to timestamp and geotag recordings for evidentiary purposes. It is not used for any other purpose, is not shared with any third party, and is not used to track you outside of active recording sessions.</p>
 
 <h2>Data retention and deletion</h2>
+<p>This section is about recordings in your cloud account. Witness Realtime streams are different: the relay keeps them for 30 days and then deletes them, as described under Witness Realtime.</p>
 <p>Because recordings are stored in the cloud storage account you chose, you control retention and deletion directly through that account. The developer has no copy of your data to retain or delete. Deleting a file removes it from your provider's storage subject to that provider's own retention policies — see Google's Privacy Policy and Dropbox's Privacy Policy, linked below, or your own server's policies if you use WebDAV.</p>
 
 <h2>Children's privacy</h2>
@@ -171,6 +183,8 @@
 
 <h2>Third-party services</h2>
 <p>Depending on which storage provider you choose, this app uses the Google Drive API and Google Sign-In (subject to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>) or the Dropbox API (subject to <a href="https://www.dropbox.com/privacy">Dropbox's Privacy Policy</a>). If you connect a WebDAV server such as Nextcloud, your credentials and files are sent directly to the server address you provide; that server is not operated by the developer and is governed by whatever privacy practices its operator has in place.</p>
+
+<p>If you use Witness Realtime, Cloudflare hosts the relay and sends its emails (Cloudflare's privacy policy applies), and Apple confirms your subscription (Apple's Privacy Policy applies).</p>
 
 <footer>Witness, a tool for civilians to document police encounters.<br>
 <a href="./">Home</a></footer>

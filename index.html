@@ -234,7 +234,7 @@
     <div class="figs-grid">
       <div class="fig rv"><b>15 s</b><span>between each piece of footage leaving the phone</span></div>
       <div class="fig rv d1"><b>SHA-256</b><span>fingerprint on every piece, made on the device</span></div>
-      <div class="fig rv d2"><b>0</b><span>Witness servers in the default path. Footage goes to your account only</span></div>
+      <div class="fig rv d2"><b>0</b><span>Witness servers for your recordings. Footage goes to your account only</span></div>
       <div class="fig rv d3"><b>Free</b><span>for everything that keeps footage safe</span></div>
     </div>
   </div>
@@ -260,7 +260,7 @@
     <div class="rv">
       <p class="eyebrow">Public source code</p>
       <h2 class="headline">Every line of the app is public</h2>
-      <p>The full source code of Witness Camera for iPhone and Android is published on GitHub. You do not have to take our word that footage goes only to your account, that there is no Witness server in the default path, or how the fingerprints and crew encryption work. A developer, a newsroom or a digital-rights group can read it and build it themselves.</p>
+      <p>The full source code of Witness Camera for iPhone and Android is published on GitHub. You do not have to take our word that footage goes only to your account, that there is no Witness server for your recordings, or how the fingerprints and crew encryption work. A developer, a newsroom or a digital-rights group can read it and build it themselves.</p>
       <p>The code is published for inspection under the PolyForm Strict licence: anyone can read, build and check it, but not republish it as another app. That keeps copycat apps off the stores while leaving nothing hidden.</p>
       <p><a class="more" href="https://github.com/witness-camera/witness">Read the source on GitHub</a></p>
     </div>
@@ -274,7 +274,7 @@
 <div>https://www.googleapis.com</div>
 <div>https://api.dropboxapi.com</div>
 <div>https://content.dropboxapi.com</div>
-<div class="t-note">only your own cloud. No Witness server unless Realtime is switched on</div>
+<div class="t-note">only your own cloud. No Witness server for recordings; Realtime is the exception</div>
 <div>&nbsp;</div>
 <div><span class="t-prompt">$</span> <span class="t-cmd">./gradlew assembleDebug</span></div>
 <div class="t-ok">BUILD SUCCESSFUL</div>
@@ -404,13 +404,13 @@
     <div class="sec-head rv">
       <p class="eyebrow">Storage</p>
       <h2 class="headline">Your footage, your account</h2>
-      <p class="sub">By default Witness has no server. Recordings go from the phone to storage you already control, and nowhere else. The one exception is Realtime, which you switch on yourself.</p>
+      <p class="sub">Witness has no server for your recordings. They go from the phone to storage you already control, and nowhere else. The one exception is Witness Realtime, the optional live stream.</p>
     </div>
     <div class="bento">
       <div class="tile w4 tile-glow tile-big rv">
         <div class="direct" aria-hidden="true"><span class="direct-end">Your phone</span><span class="direct-line"></span><span class="direct-end">Your account</span></div>
         <h3>The developer cannot see any of it</h3>
-        <p>In cloud mode there is no backend, so there is no copy to hand over, subpoena or lose. If you switch on Realtime, a relay keeps the encrypted video for 30 days and cannot decrypt it. The only thing otherwise sent to a third party is an irreversible hash of the session manifest, submitted to a time-stamp authority, which carries no footage, location or identity.</p>
+        <p>For recordings there is no backend, so there is no copy to hand over, subpoena or lose. The exception is Realtime: when it streams, a relay keeps the encrypted video for 30 days and cannot decrypt it. The only thing otherwise sent to a third party is an irreversible hash of the session manifest, submitted to a time-stamp authority, which carries no footage, location or identity.</p>
       </div>
       <div class="tile rv d1">
         <h3><img src="img/google-drive.webp" alt="" width="28" height="28" loading="lazy">Google Drive</h3>
@@ -451,7 +451,7 @@
       <h2 class="headline">Watch it while it happens</h2>
       <p class="sub">An optional live stream of your recording to a private link. Your contacts watch in a browser, about 3 seconds behind, with no app and no account.</p>
       <p>Cloud upload still sends the full-quality copy to your own storage. Realtime adds a faster stream beside it, encrypted on your phone. The key is in the link, and browsers never send that part to a server.</p>
-      <p class="muted">The limits: iPhone only for now, it needs a signal, and it uses a Witness-run relay that keeps the encrypted video for 30 days. Everyone gets 10 free minutes a month. After that it is $3.99 a month, separate from Pro.</p>
+      <p class="muted">The limits: iPhone only for now, it needs a signal, and it uses a Witness-run relay that keeps the encrypted video for 30 days. Everyone gets 10 free minutes a month, and a recording started from the Action button, a widget or Siri streams with them even if you never set Realtime up. After that it is $3.99 a month, separate from Pro.</p>
       <p><a class="more" href="witness-realtime-live-streaming">How Witness Realtime works, and what it cannot do</a></p>
     </div>
     <figure class="feature-media terminal rv d1">

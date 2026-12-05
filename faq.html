@@ -42,7 +42,7 @@
           "name": "Can the developer see my footage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Witness has no server. Footage goes directly from the device to the cloud account you connected (Google Drive, Dropbox, Nextcloud or WebDAV) and nowhere else. The developer holds no copy and cannot retrieve your recordings. The only data sent to any third party is an irreversible SHA-256 hash of the session manifest, submitted to a time-stamp authority, which contains no footage, location or identifying information."
+            "text": "No. Witness has no server for recordings. Footage goes directly from the device to the cloud account you connected (Google Drive, Dropbox, Nextcloud or WebDAV) and nowhere else. The developer holds no copy and cannot retrieve your recordings. The one exception is the optional Realtime live stream, which a Witness-run relay holds encrypted for 30 days; the developer cannot decrypt it. Outside that, the only data sent to any third party is an irreversible SHA-256 hash of the session manifest, submitted to a time-stamp authority, which contains no footage, location or identifying information."
           }
         },
         {
@@ -138,7 +138,7 @@
           "name": "Does Witness require an account or collect personal data?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "There is no Witness account. You sign in only to your own cloud storage provider, and that connection is between you and them. The app collects no personal data for the developer, has no analytics server, and its App Store privacy declaration reflects that."
+            "text": "There is no Witness account. You sign in only to your own cloud storage provider, and that connection is between you and them. The app collects no personal data for the developer, has no analytics server, and its App Store privacy declaration reflects that. If you use the optional Realtime live stream, its relay also keeps an identifier tied to your store purchase, but no name, email address or phone number."
           }
         },
         {
@@ -234,7 +234,7 @@
 
 <div class="qa">
   <h3>Can the developer see my footage?</h3>
-  <p>No. Witness has no server. Footage travels from your device directly to the account you connected and nowhere else. There is no copy for the developer to hold, hand over, or lose.</p>
+  <p>No. Witness has no server for recordings. Footage travels from your device directly to the account you connected and nowhere else. There is no copy for the developer to hold, hand over, or lose. The exception is the optional Realtime live stream, which a Witness-run relay holds encrypted for 30 days; the developer cannot decrypt it.</p>
   <p>The one thing that goes to any third party is an irreversible SHA-256 hash of the session manifest, sent to the time-stamp authority. It contains no footage, no location and nothing identifying. The authority learns that some document existed, never what it said.</p>
 </div>
 

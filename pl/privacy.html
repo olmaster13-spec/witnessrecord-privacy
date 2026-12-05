@@ -17,7 +17,7 @@
 <link rel="alternate" hreflang="ro" href="https://witnesscamera.com/ro/privacy">
 <link rel="alternate" hreflang="sv" href="https://witnesscamera.com/sv/privacy">
 <link rel="alternate" hreflang="x-default" href="https://witnesscamera.com/privacy">
-<meta name="description" content="Polityka prywatności Witness Camera. Aplikacja nie ma serwera: wideo, audio i lokalizacja trafiają z Twojego urządzenia bezpośrednio do wybranego przez Ciebie konta w chmurze, a deweloper nie przechowuje żadnej kopii.">
+<meta name="description" content="Polityka prywatności Witness Camera. W przypadku nagrań aplikacja nie ma serwera: wideo, audio i lokalizacja trafiają z Twojego urządzenia bezpośrednio do wybranego przez Ciebie konta w chmurze, a deweloper nie przechowuje żadnej kopii. Wyjątkiem jest opcjonalna transmisja na żywo Realtime, opisana poniżej.">
 <meta name="apple-itunes-app" content="app-id=6800375426">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Witness Camera">
@@ -37,7 +37,7 @@
     {
       "@type": "WebPage",
       "name": "Polityka prywatności Witness Camera",
-      "description": "Polityka prywatności Witness Camera. Aplikacja nie ma serwera: wideo, audio i lokalizacja trafiają z Twojego urządzenia bezpośrednio do wybranego przez Ciebie konta w chmurze, a deweloper nie przechowuje żadnej kopii.",
+      "description": "Polityka prywatności Witness Camera. W przypadku nagrań aplikacja nie ma serwera: wideo, audio i lokalizacja trafiają z Twojego urządzenia bezpośrednio do wybranego przez Ciebie konta w chmurze, a deweloper nie przechowuje żadnej kopii. Wyjątkiem jest opcjonalna transmisja na żywo Realtime, opisana poniżej.",
       "inLanguage": "pl",
       "datePublished": "2026-07-16",
       "dateModified": "2026-09-15",
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Polityka prywatności Witness</h1>
-<p class="updated">Ostatnia aktualizacja: 15 września 2026</p>
+<p class="updated">Ostatnia aktualizacja: 4 grudnia 2026</p>
 <p class="lang-switch">Dostępne również w:
 <a href="https://witnesscamera.com/privacy">English</a><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -109,9 +109,10 @@
 <h2>Podsumowanie</h2>
 <div class="summary">
 <ul>
-  <li>Witness nie ma serwera. Nie istnieje żaden backend obsługiwany przez dewelopera.</li>
+  <li>Witness nie ma serwera dla Twoich nagrań. Wideo i dźwięk trafiają na Twoje konto w chmurze, a nie do backendu prowadzonego przez dewelopera. Jedynym wyjątkiem jest opcjonalna transmisja na żywo Witness Realtime, opisana poniżej.</li>
   <li>Wideo, audio, lokalizacja i dzienniki zdarzeń nagrywane przez aplikację trafiają <strong>bezpośrednio z Twojego urządzenia do wybranego przez Ciebie konta w chmurze</strong> — Google Drive, Dropbox lub podanego przez Ciebie serwera WebDAV, np. Nextcloud — i nigdzie więcej.</li>
-  <li>Deweloper Witness nie może w żadnym momencie zobaczyć, uzyskać dostępu ani otrzymać Twoich nagrań, Twojej lokalizacji ani innych danych z Twojego konta w chmurze.</li>
+  <li>Deweloper Witness nie może w żadnym momencie zobaczyć, uzyskać dostępu ani otrzymać Twoich nagrań, Twojej lokalizacji ani innych danych z Twojego konta w chmurze. Transmisja Realtime trafia do przekaźnika (relay) dewelopera wyłącznie w postaci zaszyfrowanej, a deweloper nie może jej odszyfrować.</li>
+  <li>Witness Realtime to jedyna funkcja, która wysyła wideo na serwer dewelopera. Transmituje, gdy włączysz LIVE, wybierzesz tryb Realtime w Ustawieniach albo rozpoczniesz nagrywanie przyciskiem Action, widżetem, Siri lub z ekranu blokady.</li>
   <li>Niezależnie od wybranego dostawcy, aplikacja żąda tylko najbardziej ograniczonego dostępu, jaki ten dostawca oferuje, ograniczonego do folderu utworzonego przez samą aplikację. Nie może odczytać, wyświetlić listy ani zmodyfikować żadnego innego pliku na Twoim koncie.</li>
 </ul>
 </div>
@@ -125,9 +126,10 @@
 <tr><td>Autoryzacja konta w chmurze (token OAuth lub adres serwera WebDAV i hasło)</td><td>Umożliwia aplikacji wysyłanie danych do wybranego konta w chmurze w Twoim imieniu</td><td>Przechowywana w Pęku kluczy (Keychain) Twojego urządzenia; wysyłana tylko do serwerów tego dostawcy w celu uwierzytelnienia żądań wysyłki</td></tr>
 <tr><td>Kopia każdego nagrania, zapisana w bibliotece Zdjęć</td><td>Kopia zapasowa na urządzeniu, niezależna od chmury, dzięki której nagranie zachowuje się nawet po usunięciu aplikacji</td><td>Zapisywana w bibliotece Zdjęć urządzenia; jeśli włączone jest iCloud Zdjęcia, Apple synchronizuje je z Twoim kontem iCloud</td></tr>
 <tr><td>Imiona/e-maile kontaktów alarmowych (jeśli dodano)</td><td>Automatyczne udostępnianie każdego nagrania osobom, którym ufasz, w miarę jego wysyłania</td><td>Przechowywane na Twoim urządzeniu; gdy nagranie zaczyna być wysyłane, adres e-mail każdego kontaktu jest wysyłany do interfejsu udostępniania Twojego dostawcy (Google Drive lub Dropbox), aby przyznać mu dostęp do podglądu folderu tego nagrania. Ta funkcja jest niedostępna w WebDAV, który nie ma żadnego mechanizmu udostępniania</td></tr>
+<tr><td>Transmisja na żywo (Witness Realtime), jeśli jest używana</td><td>Pozwala wybranym przez Ciebie osobom oglądać na żywo podczas nagrywania oraz pozwala przekaźnikowi sprawdzić Twoją subskrypcję lub darmowe minuty</td><td>Wysyłane do przekaźnika (relay) dewelopera: wideo i audio zaszyfrowane na Twoim urządzeniu w kawałkach po 2 sekundy, z rozmiarem, skrótem, czasem urządzenia i podpisem każdego kawałka, a także identyfikatorem konta. Przechowywane 30 dni, potem usuwane. Twoja lokalizacja nie jest wysyłana.</td></tr>
 </table>
 
-<p>Aplikacja nie zbiera danych analitycznych, nie korzysta z SDK reklamowych czy śledzących i nie przesyła żadnych danych do dewelopera. Jedynymi kontaktowanymi stronami trzecimi są dostawca chmury, którego połączysz, wyłącznie w celu wysyłania plików na Twoje własne konto tam, oraz urząd znakowania czasem, który otrzymuje wyłącznie kryptograficzny skrót (patrz poniżej).</p>
+<p>Aplikacja nie zbiera danych analitycznych, nie korzysta z SDK reklamowych czy śledzących i, poza opcjonalną transmisją na żywo Realtime opisaną poniżej, nie przesyła żadnych danych do dewelopera. Jedynymi kontaktowanymi stronami trzecimi są dostawca chmury, którego połączysz, wyłącznie w celu wysyłania plików na Twoje własne konto tam, oraz urząd znakowania czasem, który otrzymuje wyłącznie kryptograficzny skrót (patrz poniżej). Jeśli używasz Realtime, zaangażowane są także Cloudflare, który hostuje przekaźnik i wysyła jego e-maile, oraz Apple, który potwierdza Twoją subskrypcję.</p>
 
 <h2>Dostęp do przechowywania w chmurze</h2>
 <p>Witness obsługuje trzy rodzaje kont w chmurze, a jedno z nich wybierasz podczas łączenia aplikacji:</p>
@@ -150,6 +152,15 @@
 <p>Możesz opcjonalnie dodać kontakty alarmowe w ustawieniach aplikacji. Gdy nagranie zaczyna być wysyłane, Witness przyznaje każdemu kontaktowi dostęp do podglądu folderu tego nagrania na podstawie jego adresu e-mail, korzystając z własnej funkcji udostępniania Twojego dostawcy chmury, który powiadamia go bezpośrednio. Dzięki temu wybrane przez Ciebie osoby mogą widzieć Twoje nagranie w miarę jego napływania i zachowują dostęp, nawet jeśli telefon zostanie Ci zabrany. Ta funkcja wymaga Google Drive lub Dropbox; konto WebDAV nie ma mechanizmu udostępniania, więc przy tym wyborze przechowywania nie można dodawać kontaktów alarmowych.</p>
 <p>Dane kontaktowe są przechowywane na Twoim urządzeniu i używane wyłącznie do tego celu: adres e-mail jest wysyłany tylko do interfejsu udostępniania Twojego dostawcy chmury, nikomu innemu. Kontakty są informowane tylko wtedy, gdy nagrywasz. Możesz usunąć kontakt w każdej chwili w aplikacji i odwołać dostęp do już udostępnionego folderu za pomocą własnych ustawień udostępniania Twojego dostawcy.</p>
 
+<h2>Witness Realtime (opcjonalna transmisja na żywo)</h2>
+<p>Witness Realtime transmituje nagranie na żywo pod prywatny link do oglądania. To jedyna część aplikacji, która wysyła wideo na serwer prowadzony przez dewelopera. Nagranie jest transmitowane, gdy włączysz LIVE na ekranie głównym, gdy wybierzesz w Ustawieniach Realtime + cloud lub Realtime only, albo gdy rozpoczniesz je przyciskiem Action, widżetem, Siri lub z ekranu blokady. Te ostatnie sposoby korzystają z Twoich 10 darmowych minut Realtime miesięcznie lub z subskrypcji, nawet jeśli Realtime nigdy nie zostało skonfigurowane. Nagrania, które nie są transmitowane, nie podlegają temu rozdziałowi.</p>
+<p>Podczas transmisji aplikacja wysyła do przekaźnika Twoje wideo i audio w kawałkach po około 2 sekundy. Każdy kawałek jest szyfrowany na Twoim urządzeniu algorytmem AES-256-GCM, zanim je opuści. Dla każdego kawałka przekaźnik zapisuje też jego rozmiar, skrót, czas zegara urządzenia oraz podpis złożony kluczem wygenerowanym na Twoim urządzeniu, a także rejestruje, kiedy kawałek dotarł. Przechowuje skrót losowego tokenu odczytu, publiczną część klucza Twojego urządzenia i Twoje miesięczne zużycie. Twoja lokalizacja GPS nie jest wysyłana do przekaźnika.</p>
+<p>Klucz odszyfrowujący transmisję jest generowany na Twoim urządzeniu i umieszczany w linku do oglądania po znaku #. Przeglądarki nie wysyłają tej części linku do żadnego serwera, więc przekaźnik nie otrzymuje klucza, gdy ktoś otwiera link. Deweloper nie może odszyfrować wideo na podstawie tego, co przechowuje przekaźnik.</p>
+<p>Aby sprawdzić, czy możesz transmitować, aplikacja wysyła przekaźnikowi podpisane dowody zakupu, które Apple udostępnia dla Twojej subskrypcji Realtime, albo, przy darmowych minutach, podpis złożony kluczem Twojego urządzenia. Przekaźnik identyfikuje konto po pierwotnym identyfikatorze transakcji Apple albo, przy darmowych minutach, po skrócie klucza Twojego urządzenia. Nie otrzymuje Twojego imienia i nazwiska, adresu e-mail, numeru telefonu ani danych płatniczych. Apple informuje też przekaźnik o odnowieniach, zwrotach i anulowaniach. Realtime to subskrypcja odnawiana automatycznie, rozliczana przez Apple.</p>
+<p>Każda transmisja jest usuwana z przekaźnika 30 dni po rozpoczęciu. Protected mode jest domyślnie włączony: przez 24 godziny po zakończeniu transmisji nikt nie może jej usunąć, łącznie z Tobą, a gdy wykonasz nagranie chronione, przekaźnik utrzymuje ochronę wszystkich Twoich kolejnych transmisji. Deweloper nie może odszyfrować transmisji, ale mógłby zostać zobowiązany postępowaniem prawnym do wydania tego, co przechowuje przekaźnik: zaszyfrowanych kawałków i szczegółów wymienionych powyżej.</p>
+<p>Jeśli masz kontakt alarmowy z adresem e-mail, a wysyłanie linku jest włączone, co jest ustawieniem domyślnym, aplikacja wysyła przekaźnikowi ten adres i link tego kontaktu raz na transmisję, aby przekaźnik mógł wysłać go e-mailem. Jest to wyjątek od stwierdzenia w rozdziale Kontakty alarmowe, że adres trafia tylko do Twojego dostawcy przechowywania. Link zawiera klucz do odszyfrowania. Przekaźnik przekazuje wiadomość usłudze e-mail Cloudflare i nie zapisuje ani nie rejestruje adresu ani linku, ale e-mail trafia potem do dostawcy poczty kontaktu, który może go przeczytać. Możesz to wyłączyć w Ustawieniach.</p>
+<p>Przekaźnik działa w Cloudflare, który przetwarza dane połączenia, takie jak adresy IP, aby świadczyć i chronić usługę, zgodnie z własną polityką prywatności Cloudflare. Kod przekaźnika nie zapisuje adresów IP we własnych rejestrach.</p>
+
 <h2>Biblioteka Zdjęć</h2>
 <p>Jeśli nie wyłączysz tego w ustawieniach aplikacji, Witness zapisuje również pełną kopię każdej sesji nagrywania w bibliotece Zdjęć Twojego urządzenia, jako kopię zapasową na urządzeniu, niezależną od chmury. Aplikacja żąda jedynie dostępu „tylko dodawanie" do Zdjęć: może dodawać własne nagrania do Twojej biblioteki, ale nie może zobaczyć, odczytać ani uzyskać dostępu do żadnych Twoich istniejących zdjęć lub filmów.</p>
 <p>Jeśli na Twoim urządzeniu włączone jest iCloud Zdjęcia, Apple zsynchronizuje te nagrania z Twoim kontem iCloud jak każdy inny film w Twojej bibliotece, zgodnie z <a href="https://www.apple.com/legal/privacy/">polityką prywatności Apple</a>. Możesz wyłączyć kopię zapasową Zdjęć w ustawieniach aplikacji, jednocześnie kontynuując wysyłanie do konta w chmurze, i możesz w każdej chwili usunąć zapisane nagrania z biblioteki Zdjęć.</p>
@@ -158,6 +169,7 @@
 <p>Witness żąda dostępu do lokalizacji "podczas używania aplikacji". Nagrywanie działa z ekranem przygaszonym do zera, ale z aplikacją faktycznie działającą na pierwszym planie, więc ten poziom dostępu jest wystarczający i aplikacja nie żąda lokalizacji w tle. Lokalizacja jest używana wyłącznie do znakowania czasem i geolokalizacji nagrań na potrzeby dowodowe. Nie jest używana do żadnego innego celu, nie jest udostępniana żadnej stronie trzeciej i nie służy do śledzenia Cię poza aktywnymi sesjami nagrywania.</p>
 
 <h2>Przechowywanie i usuwanie danych</h2>
+<p>Ten rozdział dotyczy nagrań na Twoim koncie w chmurze. Transmisje Witness Realtime są inne: przekaźnik przechowuje je 30 dni, a potem usuwa, jak opisano w części Witness Realtime.</p>
 <p>Ponieważ nagrania są przechowywane na wybranym przez Ciebie koncie w chmurze, kontrolujesz ich przechowywanie i usuwanie bezpośrednio przez to konto. Deweloper nie ma żadnej kopii Twoich danych do przechowywania czy usuwania. Usunięcie pliku usuwa go z pamięci Twojego dostawcy zgodnie z jego własną polityką przechowywania — zobacz polityki prywatności Google i Dropbox poniżej, lub politykę Twojego własnego serwera w przypadku WebDAV.</p>
 
 <h2>Prywatność dzieci</h2>
@@ -171,6 +183,8 @@
 
 <h2>Usługi stron trzecich</h2>
 <p>W zależności od wybranego dostawcy chmury, aplikacja korzysta z API Google Drive i logowania Google (podlegających <a href="https://policies.google.com/privacy">polityce prywatności Google</a>) lub z API Dropbox (podlegającego <a href="https://www.dropbox.com/privacy">polityce prywatności Dropbox</a>). Jeśli połączysz serwer WebDAV, taki jak Nextcloud, Twoje dane logowania i pliki są wysyłane bezpośrednio na podany przez Ciebie adres serwera; ten serwer nie jest obsługiwany przez dewelopera i podlega praktykom prywatności ustalonym przez jego administratora.</p>
+
+<p>Jeśli używasz Witness Realtime, Cloudflare hostuje przekaźnik i wysyła jego e-maile (obowiązuje polityka prywatności Cloudflare), a Apple potwierdza Twoją subskrypcję (obowiązuje Polityka prywatności Apple).</p>
 
 <footer>Witness, narzędzie dla obywateli do dokumentowania kontaktów z policją.<br>
 <a href="../">Strona główna</a></footer>

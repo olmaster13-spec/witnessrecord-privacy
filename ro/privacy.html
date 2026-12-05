@@ -17,7 +17,7 @@
 <link rel="alternate" hreflang="ro" href="https://witnesscamera.com/ro/privacy">
 <link rel="alternate" hreflang="sv" href="https://witnesscamera.com/sv/privacy">
 <link rel="alternate" hreflang="x-default" href="https://witnesscamera.com/privacy">
-<meta name="description" content="Politica de confidențialitate a Witness Camera. Aplicația nu are server: videoclipul, sunetul și locația ajung de pe dispozitivul tău direct în contul de stocare cloud pe care îl alegi, iar dezvoltatorul nu păstrează nicio copie.">
+<meta name="description" content="Politica de confidențialitate a Witness Camera. Pentru înregistrări, aplicația nu are server: videoclipul, sunetul și locația ajung de pe dispozitivul tău direct în contul de stocare cloud pe care îl alegi, iar dezvoltatorul nu păstrează nicio copie. Transmisia live opțională Realtime este excepția și este descrisă mai jos.">
 <meta name="apple-itunes-app" content="app-id=6800375426">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Witness Camera">
@@ -37,7 +37,7 @@
     {
       "@type": "WebPage",
       "name": "Politica de confidențialitate Witness Camera",
-      "description": "Politica de confidențialitate a Witness Camera. Aplicația nu are server: videoclipul, sunetul și locația ajung de pe dispozitivul tău direct în contul de stocare cloud pe care îl alegi, iar dezvoltatorul nu păstrează nicio copie.",
+      "description": "Politica de confidențialitate a Witness Camera. Pentru înregistrări, aplicația nu are server: videoclipul, sunetul și locația ajung de pe dispozitivul tău direct în contul de stocare cloud pe care îl alegi, iar dezvoltatorul nu păstrează nicio copie. Transmisia live opțională Realtime este excepția și este descrisă mai jos.",
       "inLanguage": "ro",
       "datePublished": "2026-07-16",
       "dateModified": "2026-09-15",
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Politica de confidențialitate Witness</h1>
-<p class="updated">Ultima actualizare: 15 septembrie 2026</p>
+<p class="updated">Ultima actualizare: 4 decembrie 2026</p>
 <p class="lang-switch">Disponibilă și în:
 <a href="https://witnesscamera.com/privacy">English</a><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -109,9 +109,10 @@
 <h2>Rezumat</h2>
 <div class="summary">
 <ul>
-  <li>Witness nu are server. Nu există niciun backend operat de dezvoltator.</li>
+  <li>Witness nu are server pentru înregistrările tale. Videoclipul și sunetul ajung în contul tău cloud, nu într-un backend operat de dezvoltator. Singura excepție este transmisia live opțională Witness Realtime, descrisă mai jos.</li>
   <li>Videoclipul, sunetul, locația și jurnalele de evenimente înregistrate de aplicație ajung <strong>direct de pe dispozitivul tău în contul de stocare cloud pe care îl alegi</strong> — Google Drive, Dropbox, sau un server WebDAV precum Nextcloud, furnizat de tine — și nicăieri altundeva.</li>
-  <li>Dezvoltatorul Witness nu poate, în niciun moment, să vadă, să acceseze sau să primească înregistrările tale, locația ta, sau alte date din contul tău cloud.</li>
+  <li>Dezvoltatorul Witness nu poate, în niciun moment, să vadă, să acceseze sau să primească înregistrările tale, locația ta, sau alte date din contul tău cloud. O transmisie Realtime ajunge la relay-ul dezvoltatorului doar criptată, iar dezvoltatorul nu o poate decripta.</li>
+  <li>Witness Realtime este singura funcție care trimite video către un server al dezvoltatorului. Transmite atunci când pornești LIVE, alegi un mod Realtime în Setări sau începi o înregistrare de la butonul Action, dintr-un widget, cu Siri sau de pe ecranul de blocare.</li>
   <li>Indiferent de furnizorul ales, aplicația solicită doar accesul cel mai restrâns oferit de acel furnizor, limitat la un folder pe care aplicația însăși îl creează. Nu poate citi, lista sau modifica niciun alt fișier din contul tău.</li>
 </ul>
 </div>
@@ -125,9 +126,10 @@
 <tr><td>Autorizarea contului cloud (token OAuth, sau adresa și parola unui server WebDAV)</td><td>Permite aplicației să încarce în contul de stocare ales, în numele tău</td><td>Stocată în Keychain-ul dispozitivului tău; trimisă doar către serverele acelui furnizor pentru a autentifica cererile de încărcare</td></tr>
 <tr><td>O copie a fiecărei înregistrări, salvată în biblioteca Foto</td><td>Copie de rezervă pe dispozitiv, independentă de stocarea cloud, astfel încât înregistrarea să supraviețuiască chiar dacă aplicația este eliminată</td><td>Salvată în biblioteca Foto a dispozitivului tău; dacă ai iCloud Foto activat, Apple o sincronizează în contul tău iCloud</td></tr>
 <tr><td>Nume/e-mailuri ale contactelor de urgență (dacă adaugi vreunul)</td><td>Partajarea automată a fiecărei înregistrări cu persoanele în care ai încredere, pe măsură ce este încărcată</td><td>Stocate pe dispozitivul tău; când o înregistrare începe să fie încărcată, adresa de e-mail a fiecărui contact este trimisă către API-ul de partajare al furnizorului tău (Google Drive sau Dropbox) pentru a-i acorda acces de vizualizare la folderul acelei înregistrări. Această funcție nu este disponibilă pe WebDAV, care nu are niciun mecanism de partajare de utilizat</td></tr>
+<tr><td>Transmisie live (Witness Realtime), dacă este folosită</td><td>Le permite persoanelor alese de tine să urmărească în timp ce înregistrezi și îi permite relay-ului să verifice abonamentul sau minutele gratuite</td><td>Trimis la relay-ul dezvoltatorului: video și audio criptate pe dispozitivul tău în fragmente de 2 secunde, cu dimensiunea, amprenta, ora dispozitivului și semnătura fiecărui fragment, plus un identificator de cont. Păstrat 30 de zile, apoi șters. Locația ta nu este trimisă.</td></tr>
 </table>
 
-<p>Aplicația nu colectează date analitice, nu folosește SDK-uri de publicitate sau urmărire, și nu transmite niciun fel de date către dezvoltator. Singurele terțe părți contactate sunt furnizorul de stocare cloud pe care îl conectezi, exclusiv cu scopul de a încărca fișiere în propriul tău cont acolo, și o autoritate de marcare temporală, care nu primește nimic altceva decât o amprentă criptografică (vezi mai jos).</p>
+<p>Aplicația nu colectează date analitice, nu folosește SDK-uri de publicitate sau urmărire, și, în afară de transmisia live opțională Realtime descrisă mai jos, nu transmite niciun fel de date către dezvoltator. Singurele terțe părți contactate sunt furnizorul de stocare cloud pe care îl conectezi, exclusiv cu scopul de a încărca fișiere în propriul tău cont acolo, și o autoritate de marcare temporală, care nu primește nimic altceva decât o amprentă criptografică (vezi mai jos). Dacă folosești Realtime, sunt implicați și Cloudflare, care găzduiește relay-ul și trimite e-mailurile lui, și Apple, care confirmă abonamentul tău.</p>
 
 <h2>Accesul la stocarea cloud</h2>
 <p>Witness acceptă trei tipuri de conturi de stocare, iar tu alegi unul atunci când conectezi aplicația:</p>
@@ -150,6 +152,15 @@
 <p>Poți adăuga opțional contacte de urgență în setările aplicației. Când o înregistrare începe să fie încărcată, Witness acordă fiecărui contact acces de vizualizare la folderul acelei înregistrări prin adresa lui de e-mail, folosind propria funcție de partajare a furnizorului tău de stocare, care îl notifică direct. Astfel, persoanele pe care le alegi îți pot vedea înregistrarea pe măsură ce ajunge, și păstrează accesul chiar dacă telefonul tău este confiscat. Această funcție necesită Google Drive sau Dropbox; un cont WebDAV nu are niciun mecanism de partajare de acordat, așa că nu se pot adăuga contacte de urgență cu această opțiune de stocare.</p>
 <p>Datele de contact sunt stocate pe dispozitivul tău și folosite doar în acest scop: adresa de e-mail este trimisă doar către API-ul de partajare al furnizorului tău de stocare, nimănui altcuiva. Contactele sunt informate doar atunci când înregistrezi. Poți elimina un contact în orice moment din aplicație, și poți revoca accesul la orice folder deja partajat din propriile setări de partajare ale furnizorului tău de stocare.</p>
 
+<h2>Witness Realtime (transmisie live opțională)</h2>
+<p>Witness Realtime transmite o înregistrare live către un link privat de vizionare. Este singura parte a aplicației care trimite video către un server operat de dezvoltator. O înregistrare este transmisă când pornești LIVE pe ecranul principal, când alegi Realtime + cloud sau Realtime only în Setări, sau când o începi de la butonul Action, dintr-un widget, cu Siri sau de pe ecranul de blocare. Ultimele porniri folosesc cele 10 minute Realtime gratuite pe lună sau abonamentul tău, chiar dacă nu ai configurat niciodată Realtime. Înregistrările care nu sunt transmise nu sunt afectate de această secțiune.</p>
+<p>În timpul transmisiei, aplicația trimite relay-ului videoclipul și sunetul tău în fragmente de aproximativ 2 secunde. Fiecare fragment este criptat pe dispozitivul tău cu AES-256-GCM înainte să îl părăsească. Pentru fiecare fragment, relay-ul păstrează și dimensiunea, o amprentă, ora ceasului dispozitivului și o semnătură făcută cu o cheie generată pe dispozitivul tău, și înregistrează când a ajuns fragmentul. Păstrează amprenta unui token de citire aleatoriu, partea publică a cheii dispozitivului tău și utilizarea ta lunară. Locația ta GPS nu este trimisă relay-ului.</p>
+<p>Cheia care decriptează o transmisie este generată pe dispozitivul tău și pusă în linkul de vizionare, după caracterul #. Browserele nu trimit această parte a unui link niciunui server, deci relay-ul nu primește cheia când cineva deschide linkul. Dezvoltatorul nu poate decripta videoclipul din ceea ce păstrează relay-ul.</p>
+<p>Pentru a verifica dacă ai voie să transmiți, aplicația trimite relay-ului înregistrările de achiziție semnate pe care Apple le furnizează pentru abonamentul tău Realtime sau, în cazul minutelor gratuite, o semnătură făcută cu cheia dispozitivului tău. Relay-ul identifică contul prin identificatorul original al tranzacției Apple sau, în cazul minutelor gratuite, printr-o amprentă a cheii dispozitivului tău. Nu primește numele, adresa de e-mail, numărul de telefon sau datele tale de plată. Apple anunță relay-ul și despre reînnoiri, rambursări și anulări. Realtime este un abonament cu reînnoire automată, facturat de Apple.</p>
+<p>Fiecare transmisie este ștearsă de pe relay la 30 de zile după începere. Protected mode este pornit implicit: timp de 24 de ore după încheierea unei transmisii nimeni nu o poate șterge, nici tu, iar după ce ai făcut o înregistrare protejată, relay-ul păstrează protejate toate transmisiile tale ulterioare. Dezvoltatorul nu poate decripta o transmisie, dar ar putea fi obligat printr-o procedură legală să predea ceea ce păstrează relay-ul: fragmentele criptate și detaliile enumerate mai sus.</p>
+<p>Dacă ai un contact de urgență cu adresă de e-mail și trimiterea linkului este pornită, ceea ce este implicit, aplicația trimite relay-ului acea adresă și linkul acelui contact o dată pentru fiecare transmisie, pentru ca relay-ul să îl trimită prin e-mail. Aceasta este o excepție de la ce spune secțiunea Contacte de urgență, anume că adresa ajunge doar la furnizorul tău de stocare. Linkul conține cheia de decriptare. Relay-ul transmite mesajul serviciului de e-mail Cloudflare și nu păstrează și nu înregistrează adresa sau linkul, dar e-mailul ajunge apoi la furnizorul de e-mail al contactului, care îl poate citi. Poți opri aceasta în Setări.</p>
+<p>Relay-ul rulează pe Cloudflare, care procesează date de conexiune, precum adresele IP, pentru a furniza și proteja serviciul, conform politicii de confidențialitate a Cloudflare. Codul relay-ului nu scrie adrese IP în propriile înregistrări.</p>
+
 <h2>Biblioteca Foto</h2>
 <p>Dacă nu dezactivezi acest lucru în setările aplicației, Witness salvează de asemenea o copie completă a fiecărei sesiuni de înregistrare în biblioteca Foto a dispozitivului tău, ca o copie de rezervă pe dispozitiv, independentă de stocarea cloud. Aplicația solicită doar acces de tip "doar adăugare" la Foto: poate adăuga propriile înregistrări în biblioteca ta, dar nu poate vedea, citi sau accesa niciuna dintre fotografiile sau videoclipurile tale existente.</p>
 <p>Dacă ai iCloud Foto activat pe dispozitivul tău, Apple va sincroniza aceste înregistrări în contul tău iCloud ca oricare alt videoclip din biblioteca ta, conform <a href="https://www.apple.com/legal/privacy/">politicii de confidențialitate a Apple</a>. Poți dezactiva copia de rezervă Foto din setările aplicației, continuând totodată să încarci în contul tău de stocare cloud, și poți șterge oricând înregistrările salvate din biblioteca Foto.</p>
@@ -158,6 +169,7 @@
 <p>Witness solicită acces la locație "În timp ce folosești aplicația". Înregistrarea funcționează cu ecranul întunecat complet, dar cu aplicația efectiv în prim-plan, astfel încât acest nivel de acces este suficient și aplicația nu solicită locație în fundal. Locația este utilizată exclusiv pentru a marca temporal și geografic înregistrările în scopuri probatorii. Nu este utilizată în niciun alt scop, nu este partajată cu vreo terță parte, și nu este folosită pentru a te urmări în afara sesiunilor active de înregistrare.</p>
 
 <h2>Păstrarea și ștergerea datelor</h2>
+<p>Această secțiune privește înregistrările din contul tău cloud. Transmisiile Witness Realtime sunt diferite: relay-ul le păstrează 30 de zile, apoi le șterge, așa cum este descris la Witness Realtime.</p>
 <p>Deoarece înregistrările sunt stocate în contul de stocare cloud pe care l-ai ales, tu controlezi păstrarea și ștergerea direct prin acel cont. Dezvoltatorul nu are nicio copie a datelor tale de păstrat sau șters. Ștergerea unui fișier îl elimină din stocarea furnizorului tău, conform propriilor politici de păstrare ale acestuia — vezi politicile de confidențialitate ale Google și Dropbox de mai jos, sau politicile propriului tău server dacă folosești WebDAV.</p>
 
 <h2>Confidențialitatea copiilor</h2>
@@ -171,6 +183,8 @@
 
 <h2>Servicii terțe</h2>
 <p>În funcție de furnizorul de stocare ales, această aplicație folosește API-ul Google Drive și autentificarea Google (supuse <a href="https://policies.google.com/privacy">politicii de confidențialitate a Google</a>) sau API-ul Dropbox (supus <a href="https://www.dropbox.com/privacy">politicii de confidențialitate a Dropbox</a>). Dacă conectezi un server WebDAV precum Nextcloud, datele tale de autentificare și fișierele sunt trimise direct la adresa de server pe care o furnizezi; acel server nu este operat de dezvoltator și este guvernat de practicile de confidențialitate stabilite de administratorul său.</p>
+
+<p>Dacă folosești Witness Realtime, Cloudflare găzduiește relay-ul și trimite e-mailurile lui (se aplică politica de confidențialitate a Cloudflare), iar Apple confirmă abonamentul tău (se aplică Politica de confidențialitate Apple).</p>
 
 <footer>Witness, un instrument pentru cetățeni de a documenta întâlnirile cu poliția.<br>
 <a href="../">Acasă</a></footer>

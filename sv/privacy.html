@@ -17,7 +17,7 @@
 <link rel="alternate" hreflang="ro" href="https://witnesscamera.com/ro/privacy">
 <link rel="alternate" hreflang="sv" href="https://witnesscamera.com/sv/privacy">
 <link rel="alternate" hreflang="x-default" href="https://witnesscamera.com/privacy">
-<meta name="description" content="Sekretesspolicy för Witness Camera. Appen har ingen server: video, ljud och plats går från din enhet direkt till det molnlagringskonto du väljer, och utvecklaren behåller ingen kopia.">
+<meta name="description" content="Sekretesspolicy för Witness Camera. För inspelningar har appen ingen server: video, ljud och plats går från din enhet direkt till det molnlagringskonto du väljer, och utvecklaren behåller ingen kopia. Den valfria Realtime-livesändningen är undantaget och beskrivs nedan.">
 <meta name="apple-itunes-app" content="app-id=6800375426">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Witness Camera">
@@ -37,7 +37,7 @@
     {
       "@type": "WebPage",
       "name": "Witness Cameras sekretesspolicy",
-      "description": "Sekretesspolicy för Witness Camera. Appen har ingen server: video, ljud och plats går från din enhet direkt till det molnlagringskonto du väljer, och utvecklaren behåller ingen kopia.",
+      "description": "Sekretesspolicy för Witness Camera. För inspelningar har appen ingen server: video, ljud och plats går från din enhet direkt till det molnlagringskonto du väljer, och utvecklaren behåller ingen kopia. Den valfria Realtime-livesändningen är undantaget och beskrivs nedan.",
       "inLanguage": "sv",
       "datePublished": "2026-07-16",
       "dateModified": "2026-09-15",
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Witness sekretesspolicy</h1>
-<p class="updated">Senast uppdaterad: 15 september 2026</p>
+<p class="updated">Senast uppdaterad: 4 december 2026</p>
 <p class="lang-switch">Finns även på:
 <a href="https://witnesscamera.com/privacy">English</a><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -109,9 +109,10 @@
 <h2>Sammanfattning</h2>
 <div class="summary">
 <ul>
-  <li>Witness har ingen server. Det finns ingen backend som drivs av utvecklaren.</li>
+  <li>Witness har ingen server för dina inspelningar. Video och ljud går till ditt molnkonto, inte till en backend som utvecklaren driver. Det enda undantaget är den valfria Witness Realtime-livesändningen, som beskrivs nedan.</li>
   <li>Video, ljud, plats och händelseloggar som appen spelar in går <strong>direkt från din enhet till det molnlagringskonto du väljer</strong> — Google Drive, Dropbox, eller en WebDAV-server som Nextcloud som du själv tillhandahåller — och ingen annanstans.</li>
-  <li>Utvecklaren av Witness kan aldrig se, komma åt eller ta emot dina inspelningar, din plats, eller andra data i ditt molnkonto.</li>
+  <li>Utvecklaren av Witness kan aldrig se, komma åt eller ta emot dina inspelningar, din plats, eller andra data i ditt molnkonto. En Realtime-sändning når utvecklarens relay bara krypterad, och utvecklaren kan inte dekryptera den.</li>
+  <li>Witness Realtime är den enda funktion som skickar video till en server som utvecklaren driver. Den sänder när du slår på LIVE, väljer ett Realtime-läge i Inställningar eller startar en inspelning från Action-knappen, en widget, Siri eller låsskärmen.</li>
   <li>Oavsett vilken leverantör du väljer begär appen bara den mest begränsade åtkomst som leverantören erbjuder, avgränsad till en mapp som appen själv skapar. Den kan inte läsa, lista eller ändra någon annan fil i ditt konto.</li>
 </ul>
 </div>
@@ -125,9 +126,10 @@
 <tr><td>Auktorisering av molnkontot (OAuth-token, eller en WebDAV-serveradress och lösenord)</td><td>Låter appen ladda upp till det valda lagringskontot på dina vägnar</td><td>Lagras i din enhets nyckelring (Keychain); skickas bara till den leverantörens egna servrar för att autentisera uppladdningsförfrågningar</td></tr>
 <tr><td>En kopia av varje inspelning, sparad i ditt Foto-bibliotek</td><td>Säkerhetskopia på enheten, oberoende av molnlagring, så att inspelningen finns kvar även om appen tas bort</td><td>Sparas i din enhets Foto-bibliotek; om iCloud-foton är aktiverat synkroniserar Apple den till ditt iCloud-konto</td></tr>
 <tr><td>Namn/e-postadresser för nödkontakter (om du lägger till några)</td><td>Automatisk delning av varje inspelning med personer du litar på, medan den laddas upp</td><td>Lagras på din enhet; när en inspelning börjar laddas upp skickas varje kontakts e-postadress till din leverantörs delningsgränssnitt (Google Drive eller Dropbox) för att ge dem visningsåtkomst till den inspelningens mapp. Denna funktion är inte tillgänglig med WebDAV, som saknar en delningsmekanism att använda</td></tr>
+<tr><td>Livesändning (Witness Realtime), om den används</td><td>Låter personer du väljer titta live medan du spelar in, och låter relayn kontrollera din prenumeration eller dina gratisminuter</td><td>Skickas till utvecklarens relay: video och ljud krypterade på din enhet i bitar om 2 sekunder, med varje bits storlek, hash, enhetstid och signatur, plus en kontoidentifierare. Sparas i 30 dagar och raderas sedan. Din plats skickas inte.</td></tr>
 </table>
 
-<p>Appen samlar inte in analysdata, använder inga annons- eller spårnings-SDK:er, och skickar inga data till utvecklaren. De enda tredje parter som kontaktas är den molnlagringsleverantör du ansluter, enbart i syfte att ladda upp filer till ditt eget konto där, samt en tidsstämpelmyndighet, som inte tar emot något annat än en kryptografisk hash (se nedan).</p>
+<p>Appen samlar inte in analysdata, använder inga annons- eller spårnings-SDK:er, och skickar, förutom den valfria Realtime-livesändningen som beskrivs nedan, inga data till utvecklaren. De enda tredje parter som kontaktas är den molnlagringsleverantör du ansluter, enbart i syfte att ladda upp filer till ditt eget konto där, samt en tidsstämpelmyndighet, som inte tar emot något annat än en kryptografisk hash (se nedan). Om du använder Realtime är även Cloudflare, som värdar relayn och skickar dess e-post, och Apple, som bekräftar din prenumeration, inblandade.</p>
 
 <h2>Åtkomst till molnlagring</h2>
 <p>Witness stöder tre typer av lagringskonton, och du väljer ett när du ansluter appen:</p>
@@ -150,6 +152,15 @@
 <p>Du kan valfritt lägga till nödkontakter i appens inställningar. När en inspelning börjar laddas upp ger Witness varje kontakt visningsåtkomst till den inspelningens mapp via deras e-postadress, med hjälp av din lagringsleverantörs egen delningsfunktion, som meddelar dem direkt. Det innebär att de personer du väljer kan se din inspelning i takt med att den kommer in, och behåller åtkomsten även om din telefon tas ifrån dig. Denna funktion kräver Google Drive eller Dropbox; ett WebDAV-konto har ingen delningsmekanism att bevilja, så nödkontakter kan inte läggas till med det lagringsvalet.</p>
 <p>Kontaktuppgifter lagras på din enhet och används bara för detta syfte: e-postadressen skickas endast till din lagringsleverantörs delningsgränssnitt, till ingen annan. Kontakter informeras bara när du spelar in. Du kan ta bort en kontakt när som helst i appen, och återkalla åtkomsten till en redan delad mapp via din lagringsleverantörs egna delningsinställningar.</p>
 
+<h2>Witness Realtime (valfri livesändning)</h2>
+<p>Witness Realtime sänder en inspelning live till en privat tittarlänk. Det är den enda delen av appen som skickar video till en server som utvecklaren driver. En inspelning sänds när du slår på LIVE på startskärmen, när du väljer Realtime + cloud eller Realtime only i Inställningar, eller när du startar den från Action-knappen, en widget, Siri eller låsskärmen. De sista starterna använder dina 10 gratis Realtime-minuter per månad, eller din prenumeration, även om du aldrig har ställt in Realtime. Inspelningar som inte sänds berörs inte av det här avsnittet.</p>
+<p>Under sändningen skickar appen din video och ditt ljud till relayn i bitar om cirka 2 sekunder. Varje bit krypteras på din enhet med AES-256-GCM innan den lämnar den. För varje bit sparar relayn också storleken, en hash, enhetsklockans tid och en signatur gjord med en nyckel som skapats på din enhet, och noterar när biten kom fram. Den sparar hashen av en slumpmässig läs-token, den publika delen av din enhetsnyckel och din månadsförbrukning. Din GPS-plats skickas inte till relayn.</p>
+<p>Nyckeln som dekrypterar en sändning skapas på din enhet och läggs i tittarlänken efter tecknet #. Webbläsare skickar inte den delen av en länk till någon server, så relayn får inte nyckeln när någon öppnar länken. Utvecklaren kan inte dekryptera videon utifrån det relayn lagrar.</p>
+<p>För att kontrollera att du får sända skickar appen till relayn de signerade köpbevis som Apple tillhandahåller för din Realtime-prenumeration eller, för gratisminuterna, en signatur gjord med din enhetsnyckel. Relayn identifierar kontot med Apples ursprungliga transaktionsidentifierare eller, för gratisminuterna, med en hash av din enhetsnyckel. Den får inte ditt namn, din e-postadress, ditt telefonnummer eller dina betalningsuppgifter. Apple meddelar också relayn om förnyelser, återbetalningar och uppsägningar. Realtime är en prenumeration som förnyas automatiskt och debiteras av Apple.</p>
+<p>Varje sändning raderas från relayn 30 dagar efter att den börjat. Protected mode är på som standard: under 24 timmar efter att en sändning slutat kan ingen radera den, inte heller du, och när du gjort en skyddad inspelning håller relayn alla dina senare sändningar skyddade. Utvecklaren kan inte dekryptera en sändning, men skulle kunna tvingas genom rättsliga åtgärder att lämna ut det relayn lagrar: de krypterade bitarna och uppgifterna ovan.</p>
+<p>Om du har en nödkontakt med e-postadress och att skicka länken är på, vilket det är som standard, skickar appen till relayn den adressen och den kontaktens tittarlänk en gång per sändning så att relayn kan e-posta den. Detta är ett undantag från det som avsnittet Nödkontakter säger, att adressen bara går till din lagringsleverantör. Länken innehåller dekrypteringsnyckeln. Relayn lämnar över meddelandet till Cloudflares e-posttjänst och sparar eller loggar varken adressen eller länken, men e-postmeddelandet ligger sedan hos kontaktens e-postleverantör, som kan läsa det. Du kan stänga av detta i Inställningar.</p>
+<p>Relayn körs på Cloudflare, som behandlar anslutningsdata som IP-adresser för att leverera och skydda tjänsten, enligt Cloudflares egen sekretesspolicy. Relayns kod skriver inte IP-adresser i sina egna register.</p>
+
 <h2>Foto-bibliotek</h2>
 <p>Om du inte stänger av det i appens inställningar sparar Witness även en fullständig kopia av varje inspelningssession i din enhets Foto-bibliotek, som en säkerhetskopia på enheten oberoende av molnlagring. Appen begär endast åtkomst av typen "endast lägga till" till Foton: den kan lägga till sina egna inspelningar i ditt bibliotek, men kan inte se, läsa eller komma åt några av dina befintliga foton eller videor.</p>
 <p>Om iCloud-foton är aktiverat på din enhet synkroniserar Apple dessa inspelningar till ditt iCloud-konto som alla andra videor i ditt bibliotek, enligt <a href="https://www.apple.com/legal/privacy/">Apples sekretesspolicy</a>. Du kan stänga av foto-säkerhetskopieringen i appens inställningar och fortfarande ladda upp till ditt molnlagringskonto, och du kan när som helst ta bort sparade inspelningar från ditt Foto-bibliotek.</p>
@@ -158,6 +169,7 @@
 <p>Witness begär platsåtkomst "Vid användning av appen". Inspelning sker med skärmen nedbländad till noll men med appen genuint i förgrunden, så denna nivå av åtkomst är tillräcklig och appen begär inte platsåtkomst i bakgrunden. Platsen används enbart för att tidsstämpla och geotagga inspelningar för bevissyften. Den används inte för något annat syfte, delas inte med någon tredje part, och används inte för att spåra dig utanför aktiva inspelningssessioner.</p>
 
 <h2>Lagring och radering av data</h2>
+<p>Det här avsnittet gäller inspelningar i ditt molnkonto. Sändningar från Witness Realtime är annorlunda: relayn sparar dem i 30 dagar och raderar dem sedan, som beskrivs under Witness Realtime.</p>
 <p>Eftersom inspelningar lagras i det molnlagringskonto du valt, kontrollerar du lagringstid och radering direkt via det kontot. Utvecklaren har ingen kopia av dina data att behålla eller radera. Att radera en fil tar bort den från din leverantörs lagring enligt den leverantörens egna lagringspolicy — se Googles och Dropbox sekretesspolicyer nedan, eller din egen servers policy om du använder WebDAV.</p>
 
 <h2>Barns integritet</h2>
@@ -171,6 +183,8 @@
 
 <h2>Tredjepartstjänster</h2>
 <p>Beroende på vilken lagringsleverantör du väljer använder denna app Google Drive API och Google-inloggning (som omfattas av <a href="https://policies.google.com/privacy">Googles sekretesspolicy</a>) eller Dropbox API (som omfattas av <a href="https://www.dropbox.com/privacy">Dropbox sekretesspolicy</a>). Om du ansluter en WebDAV-server som Nextcloud skickas dina inloggningsuppgifter och filer direkt till den serveradress du anger; den servern drivs inte av utvecklaren och styrs av vilken sekretesspraxis dess administratör tillämpar.</p>
+
+<p>Om du använder Witness Realtime värdar Cloudflare relayn och skickar dess e-post (Cloudflares sekretesspolicy gäller), och Apple bekräftar din prenumeration (Apples sekretesspolicy gäller).</p>
 
 <footer>Witness, ett verktyg för medborgare att dokumentera möten med polisen.<br>
 <a href="../">Hem</a></footer>

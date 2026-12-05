@@ -229,7 +229,7 @@ certutil -hashfile recording_rear.mp4 SHA256   # Windows</code></pre>
 <blockquote class="card"><p>This manifest is counter-signed by an independent RFC 3161 time-stamp authority, proving it existed unmodified before the time in the accompanying .tsr file. Because every chunk's SHA-256 is listed above, that proof extends to the footage itself. To verify: <code>openssl ts -verify -data &lt;this file&gt; -in &lt;timestampFileName&gt; -CAfile &lt;authority CA cert&gt;</code>. Any edit to this manifest, or to any file whose hash it lists, breaks the check.</p></blockquote>
 
 <h2>Questions about a specific recording</h2>
-<p>If you are examining Witness footage professionally and something does not check out, get in touch: <strong>athingby@gmail.com</strong>. Note that the developer holds no copy of any recording and cannot retrieve, confirm or produce footage. The app has no server. Assistance is limited to explaining the format and the verification process.</p>
+<p>If you are examining Witness footage professionally and something does not check out, get in touch: <strong>athingby@gmail.com</strong>. Note that the developer holds no copy of any recording in your cloud (a Realtime live stream is held encrypted on a relay for 30 days, and the developer cannot decrypt it) and cannot retrieve, confirm or produce footage. The app has no server for recordings. Assistance is limited to explaining the format and the verification process.</p>
 </article>
 </main>
 <script src="verify.js" defer></script>
