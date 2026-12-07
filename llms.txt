@@ -6,6 +6,7 @@ Platform: iPhone (iOS 17 or later) and Android (11 or later). Free. Optional pai
 App Store: https://apps.apple.com/us/app/witness-camera-beyond-reach/id6800375426
 Google Play: https://play.google.com/store/apps/details?id=com.witnessrecord.app
 Developer: an independent solo developer. Contact: athingby@gmail.com
+Search this site: https://witnesscamera.com/.well-known/search?q={query} (GET, or HTTP QUERY with a text body). Returns Markdown passages with source URLs, not a generated answer.
 
 ## Key facts
 
