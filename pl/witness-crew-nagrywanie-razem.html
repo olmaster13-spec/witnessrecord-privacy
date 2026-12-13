@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Witness Crew: nagrywanie razem na kilku iPhone'ach</title>
+<meta name="description" content="Jak działa Witness Crew na iPhonie: dołączanie kodem, dopasowanie zegarów, udostępnianie nagrań, oglądanie każdego ujęcia w synchronizacji, cięcie i eksport oraz czego nie robi.">
+<link rel="canonical" href="https://witnesscamera.com/pl/witness-crew-nagrywanie-razem">
+<link rel="alternate" hreflang="en" href="https://witnesscamera.com/witness-crew-record-together">
+<link rel="alternate" hreflang="de" href="https://witnesscamera.com/de/witness-crew-gemeinsam-aufnehmen">
+<link rel="alternate" hreflang="el" href="https://witnesscamera.com/el/witness-crew-kataxorisi-mazi">
+<link rel="alternate" hreflang="es" href="https://witnesscamera.com/es/witness-equipo-grabar-juntos">
+<link rel="alternate" hreflang="fr" href="https://witnesscamera.com/fr/witness-equipe-filmer-ensemble">
+<link rel="alternate" hreflang="it" href="https://witnesscamera.com/it/witness-crew-registrare-insieme">
+<link rel="alternate" hreflang="nl" href="https://witnesscamera.com/nl/witness-crew-samen-filmen">
+<link rel="alternate" hreflang="pl" href="https://witnesscamera.com/pl/witness-crew-nagrywanie-razem">
+<link rel="alternate" hreflang="pt" href="https://witnesscamera.com/pt/witness-crew-gravar-em-conjunto">
+<link rel="alternate" hreflang="ro" href="https://witnesscamera.com/ro/witness-crew-filmare-impreuna">
+<link rel="alternate" hreflang="sv" href="https://witnesscamera.com/sv/witness-crew-filma-tillsammans">
+<link rel="alternate" hreflang="x-default" href="https://witnesscamera.com/witness-crew-record-together">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../img/app-icon.webp" type="image/webp">
+<link rel="apple-touch-icon" href="../img/app-icon.png">
+<meta name="theme-color" content="#08080a">
+<meta name="apple-itunes-app" content="app-id=6800375426">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Witness Camera">
+<meta property="og:title" content="Witness Crew: nagrywanie razem na kilku iPhone'ach">
+<meta property="og:description" content="Jak działa Witness Crew na iPhonie: dołączanie kodem, dopasowanie zegarów, udostępnianie nagrań, oglądanie każdego ujęcia w synchronizacji, cięcie i eksport oraz czego nie robi.">
+<meta property="og:url" content="https://witnesscamera.com/pl/witness-crew-nagrywanie-razem">
+<meta property="og:image" content="https://witnesscamera.com/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://witnesscamera.com/img/og-card.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Witness Crew: nagrywanie razem na kilku iPhone'ach",
+      "description": "Jak działa Witness Crew na iPhonie: dołączanie kodem, dopasowanie zegarów, udostępnianie nagrań, oglądanie każdego ujęcia w synchronizacji, cięcie i eksport oraz czego nie robi.",
+      "inLanguage": "pl",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://witnesscamera.com/#org"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://witnesscamera.com/#org"
+      },
+      "datePublished": "2026-11-23",
+      "dateModified": "2026-11-23",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://witnesscamera.com/pl/witness-crew-nagrywanie-razem"
+      },
+      "image": "https://witnesscamera.com/img/og-card.png"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "pl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Czy Witness Crew jest darmowy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak. Crew jest częścią darmowej aplikacji. Pro dodaje jakość nagrywania i dodatki i nie jest potrzebny do Crew."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy Crew używa serwera Witness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nie. Crew nie używa serwera Witness. Lista i podglądy ekipy są szyfrowane kluczem, który ma tylko ekipa, i przechowywane w iCloud Apple, a każdy telefon wysyła materiał do własnej chmury."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy mogę używać Crew na Androidzie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jeszcze nie. Crew jest dostępny na iPhone'ie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy mogę montować materiał z ekipy w Final Cut Pro, Premiere Pro lub DaVinci Resolve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crew eksportuje plik wielokamerowy Final Cut Pro i XML, który mogą zaimportować Premiere Pro i DaVinci Resolve, z każdym kątem ustawionym na zegarze ekipy. Pliki wskazują na pobrany materiał, więc może być konieczne ponowne połączenie po nazwie pliku."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Jak dokładna jest synchronizacja?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ekran Crew pokazuje zmierzone dopasowanie w milisekundach, gdy telefony porównają zegary. Telefony, które nigdy nie spotkały członka ekipy, używają własnego czasu, zwykle z dokładnością do ułamka sekundy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kto widzi moje imię i adres e-mail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tylko członkowie twojej ekipy. Podróżują w kodzie ekipy, linku i zaszyfrowanej synchronizacji."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://witnesscamera.com/#org",
+      "name": "Witness Camera",
+      "url": "https://witnesscamera.com/",
+      "email": "athingby@gmail.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://witnesscamera.com/img/app-icon.png"
+      },
+      "alternateName": [
+        "Witness",
+        "Witness: Camera Beyond Reach",
+        "Witness Camera app"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/us/app/witness-camera-beyond-reach/id6800375426",
+        "https://play.google.com/store/apps/details?id=com.witnessrecord.app",
+        "https://github.com/witness-camera"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../img/witness-mark.webp" alt="" width="26" height="26">Witness Camera</a>
+    <nav class="site-nav" aria-label="Główna">
+      <a href="../">Przegląd</a>
+      <a href="witness-dla-profesjonalistow">Witness Pro</a>
+      <a href="../filming-the-police-in-europe">Europa</a>
+      <a href="czy-mozna-nagrywac-policje">Prawo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap narrow prose">
+<h1>Witness Crew: nagrywanie razem na kilku iPhone'ach</h1>
+<p class="tagline">Jeden wspólny zegar, każde ujęcie w jednym miejscu i żadnego serwera Witness pośrodku.</p>
+
+<p class="lede">Crew pozwala kilku iPhone'om nagrywać to samo wydarzenie do jednej wspólnej sprawy. Ta strona wyjaśnia dokładnie, co robi, a czego nie, w kolejności, w jakiej z tego korzystasz. Jest darmowy i jest częścią Witness 1.1.13 na iPhone'a. Crew jest dostępny na iPhone'ie. Na Androidzie jeszcze nie jest dostępny. Napisane przez twórcę Witness Camera, więc czytaj to z tą świadomością; tam, gdzie lepsze jest inne podejście, strona o tym mówi.</p>
+
+<div class="note">
+  <p><strong>Krótka odpowiedź.</strong> Ekipa (crew) to mała grupa użytkowników Witness, którzy nagrali jedno wydarzenie. Członkowie dołączają, skanując kod lub otwierając link, telefony dopasowują zegary, każde nagranie dostaje swoje miejsce na zegarze ekipy, a folder każdego nagrania jest udostępniany pozostałym. Potem możesz oglądać każde ujęcie w synchronizacji, przełączać się między nimi i wyeksportować jeden film albo wyeksportować osie czasu wielokamerowe dla Final Cut Pro, Premiere Pro lub DaVinci Resolve. Materiał nadal trafia do własnej chmury każdego członka; Crew nie używa żadnego serwera Witness.</p>
+</div>
+
+<h2>Czym jest ekipa</h2>
+<p>Ekipa to nazwa jednego wydarzenia i lista telefonów, które je nagrywają. Organizator, czyli ten, kto ją założył, ma zegar, względem którego mierzeni są pozostali. Każdy, kto dołącza, podaje imię i adres e-mail, by ekipa widziała, kto jest w środku, i mogła z nim dzielić materiał. Nowe nagrania dołączają do aktywnej ekipy, a możesz ją opuścić, by to zatrzymać, bez utraty nagrań, które już w niej są.</p>
+<h2>Dołączanie</h2>
+<ul>
+  <li><strong>Kod:</strong> organizator pokazuje kod QR. Pozostali skanują go aparatem iPhone'a.</li>
+  <li><strong>Link:</strong> organizator wysyła link z zaproszeniem, który otwiera się w Witness. Jeśli Witness nie jest zainstalowany, strona linku proponuje App Store.</li>
+  <li><strong>Link nie mówi tej witrynie nic o ekipie.</strong> Ekipa podróżuje w części linku po znaku #, której przeglądarki nie wysyłają do serwera.</li>
+  <li><strong>Każdy, kto ma kod lub link, może dołączyć,</strong> więc udostępniaj go tylko osobom, którym ufasz. Zawiera klucz chroniący dane ekipy.</li>
+</ul>
+<h2>Jak dopasowywane są zegary</h2>
+<p>Telefony z otwartym ekranem Crew w pobliżu znajdują się przez Wi-Fi lub Bluetooth, bez internetu, i porównują zegary tak, jak działa czas sieciowy: jeden telefon wysyła swój czas, drugi odpowiada swoim, a opóźnienie podróży w obie strony jest mierzone i uwzględniane. Wykonywana jest krótka seria wymian i zachowywana najlepsza. Pomiary łączą się łańcuchowo z organizatorem, więc dwóch członków, którzy nigdy się nie spotkali, i tak trafia na jedną oś czasu. Ekran Crew pokazuje, jak bliskie jest dopasowanie, w milisekundach. Szczegóły są w <a href="dlaczego-zegary-telefonow-sie-roznia">dlaczego zegary telefonów się różnią</a>.</p>
+<p>Dopóki telefon nie zmierzył swojego zegara względem kogoś, używa własnego czasu, który aplikacja opisuje jako zwykle zgodny z dokładnością do ułamka sekundy. Manifest każdego nagrania zapisuje, do której ekipy należało, który członek i jaką różnicę zastosowano.</p>
+<h2>Pozostawanie w zgodzie</h2>
+<ul>
+  <li><strong>Przez internet:</strong> lista członków, to, kto teraz nagrywa, i lista nagrań podróżują przez publiczną bazę iCloud aplikacji, zapieczętowane kluczem, który ma tylko ekipa. Apple przechowuje zaszyfrowane dane, a Crew nie angażuje żadnego serwera Witness, który mógłby je zobaczyć. Udział może wziąć każdy iPhone zalogowany do iCloud, także w wersji darmowej.</li>
+  <li><strong>W pobliżu:</strong> telefony z otwartym ekranem Crew wymieniają te same informacje też bezpośrednio, bez internetu. Prosi to o uprawnienie Sieć lokalna i tylko wtedy, gdy ekran Crew jest otwarty. Podczas nagrywania nic nie jest nadawane.</li>
+  <li><strong>Aktualność:</strong> aplikacja sprawdza, gdy ekran Crew jest otwarty, i mniej więcej raz na minutę, gdy nagrywasz do ekipy, więc nowy członek lub nagranie może pojawić się z opóźnieniem do minuty.</li>
+</ul>
+<h2>Dokąd trafia materiał</h2>
+<p>Nie przez ekipę. Każdy telefon nadal wysyła do własnej pamięci jak zwykle. W przypadku Google Drive i Dropboxa Witness udostępnia potem folder każdego nagrania ekipy adresom e-mail pozostałych członków, tak samo jak w przypadku kontaktów alarmowych, a ekran Crew ma przycisk do jego otwarcia. Folderów na Nextcloud lub serwerze WebDAV nie można udostępniać automatycznie; aplikacja mówi o tym przy tych nagraniach. Członkowie bez adresu e-mail nie otrzymują materiału.</p>
+<h2>Oglądanie każdego ujęcia</h2>
+<p>Gdy nagranie ekipy się kończy, film z każdej kamery jest zmniejszany, zapieczętowany kluczem ekipy i wysyłany przez tę samą bazę iCloud. Telefony pozostałych członków pobierają brakujące podglądy, gdy ekran Crew jest otwarty. Podglądy obejmują do pierwszych 20 minut nagrania. Materiał w pełnej jakości zostaje w chmurze każdego członka. Podglądy służą do oglądania i wybierania ujęć, nie jako dowód.</p>
+<p>Odtwarzacz układa każde ujęcie na jednej osi czasu: odtwarzaj, przewijaj i stuknij kamerę, by w tej chwili przełączyć się na nią. Odtwarzanie podąża za twoimi cięciami, a tam, gdzie wybrana kamera nie nagrywała, wraca do takiej, która nagrywała. Możesz ustawić punkty In i Out, by pracować nad częścią długiego wydarzenia, i przybliżyć oś czasu do nich.</p>
+<h2>Eksport</h2>
+<ul>
+  <li><strong>Jeden film:</strong> twój montaż, cała oś czasu lub od In do Out, wyrenderowany jako film 16:9 w 720p z dźwiękiem wybranego ujęcia, a potem udostępniony lub zapisany w Zdjęciach. Zbudowany z podglądów, więc ma jakość podglądu. Klipy pionowe i poziome mieszczą się w kadrze w całości, z czernią tam, gdzie nikt nie nagrywał.</li>
+  <li><strong>Osie czasu wielokamerowe:</strong> plik Final Cut Pro z jednym kątem na nagranie oraz XML w starszym formacie, który mogą zaimportować Premiere Pro i DaVinci Resolve, z jedną ścieżką wideo na kąt. README podaje początek każdego kąta na zegarze ekipy. Pliki nie zawierają materiału: wskazują układ folderów z jednym folderem na członka, a twój program może połączyć je ponownie po nazwie pliku, jeśli pliki są gdzie indziej.</li>
+</ul>
+<div class="caveat">
+  <p>Te osie czasu są zbudowane według opublikowanej struktury formatów, a kąty ustawione z dokładnością do najbliższej klatki przy 30 klatkach na sekundę, ale nie zostały otwarte w każdej wersji każdego programu. Jeśli program nie chce któregoś zaimportować, napisz mi, który program i która wersja.</p>
+</div>
+<h2>Czego Crew nie robi</h2>
+<ul>
+  <li>Nie jest jeszcze dostępny na Androidzie, a każdy członek potrzebuje Witness na iPhonie.</li>
+  <li>Nie sprawia, że materiał jest dopuszczalny jako dowód, i sam niczego nie dowodzi. Dopasowany zegar to pomiar z podaną marginesem, nie certyfikat. Niezależny dowód czasu opisuje <a href="../trusted-timestamp-video-rfc-3161">zaufane znakowanie czasem</a>.</li>
+  <li>Nie ukrywa wskaźnika nagrywania ani dźwięku.</li>
+  <li>Ekipa założona przed 1.1.12 synchronizuje się tylko w pobliżu, dopóki organizator nie pokaże kodu lub nie wyśle linku ponownie.</li>
+  <li>Telefon, który wyłączy się w trakcie nagrywania, po kilku godzinach przestaje być liczony jako nagrywający.</li>
+  <li>Nie ma podglądu na żywo z kamer innych telefonów podczas nagrywania. Oglądanie odbywa się po zakończeniu nagrania.</li>
+</ul>
+
+<h2>Pytania</h2>
+<div class="qa">
+  <h3>Czy Witness Crew jest darmowy?</h3>
+  <p>Tak. Crew jest częścią darmowej aplikacji. Pro dodaje jakość nagrywania i dodatki i nie jest potrzebny do Crew.</p>
+</div>
+<div class="qa">
+  <h3>Czy Crew używa serwera Witness?</h3>
+  <p>Nie. Crew nie używa serwera Witness. Lista i podglądy ekipy są szyfrowane kluczem, który ma tylko ekipa, i przechowywane w iCloud Apple, a każdy telefon wysyła materiał do własnej chmury.</p>
+</div>
+<div class="qa">
+  <h3>Czy mogę używać Crew na Androidzie?</h3>
+  <p>Jeszcze nie. Crew jest dostępny na iPhone'ie.</p>
+</div>
+<div class="qa">
+  <h3>Czy mogę montować materiał z ekipy w Final Cut Pro, Premiere Pro lub DaVinci Resolve?</h3>
+  <p>Crew eksportuje plik wielokamerowy Final Cut Pro i XML, który mogą zaimportować Premiere Pro i DaVinci Resolve, z każdym kątem ustawionym na zegarze ekipy. Pliki wskazują na pobrany materiał, więc może być konieczne ponowne połączenie po nazwie pliku.</p>
+</div>
+<div class="qa">
+  <h3>Jak dokładna jest synchronizacja?</h3>
+  <p>Ekran Crew pokazuje zmierzone dopasowanie w milisekundach, gdy telefony porównają zegary. Telefony, które nigdy nie spotkały członka ekipy, używają własnego czasu, zwykle z dokładnością do ułamka sekundy.</p>
+</div>
+<div class="qa">
+  <h3>Kto widzi moje imię i adres e-mail?</h3>
+  <p>Tylko członkowie twojej ekipy. Podróżują w kodzie ekipy, linku i zaszyfrowanej synchronizacji.</p>
+</div>
+
+<h2>Wypróbuj za darmo</h2>
+<p>Skonfiguruj to i przetestuj w domu, zanim będziesz tego potrzebować. Crew jest darmowy, tak jak reszta podstaw nagrywania.</p>
+<div class="actions" style="margin:22px 0 8px">
+  <a class="btn btn-primary" href="https://apps.apple.com/us/app/witness-camera-beyond-reach/id6800375426"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Pobierz Witness Camera za darmo</a>
+  <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.witnessrecord.app"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3.2v17.6a.8.8 0 0 0 1.2.7l14.4-8.8a.8.8 0 0 0 0-1.4L6.2 2.5A.8.8 0 0 0 5 3.2z"/></svg>Pobierz z Google Play</a>
+</div>
+
+<h2>Powiązane poradniki</h2>
+<ul>
+  <li><a href="synchronizacja-nagran-z-kilku-telefonow">Synchronizacja nagrań z kilku telefonów</a></li>
+  <li><a href="nagrywanie-wydarzenia-kilkoma-telefonami">Nagrywanie wydarzenia kilkoma telefonami</a></li>
+  <li><a href="dlaczego-zegary-telefonow-sie-roznia">Dlaczego zegary telefonów się różnią i co z tym zrobić</a></li>
+  <li><a href="../witness-features-explained">Funkcje Witness wyjaśnione</a></li>
+</ul>
+<p class="muted">Dostępne także w: <a href="../witness-crew-record-together" hreflang="en" lang="en">English</a> · <a href="../de/witness-crew-gemeinsam-aufnehmen" hreflang="de" lang="de">Deutsch</a> · <a href="../el/witness-crew-kataxorisi-mazi" hreflang="el" lang="el">Ελληνικά</a> · <a href="../es/witness-equipo-grabar-juntos" hreflang="es" lang="es">Español</a> · <a href="../fr/witness-equipe-filmer-ensemble" hreflang="fr" lang="fr">Français</a> · <a href="../it/witness-crew-registrare-insieme" hreflang="it" lang="it">Italiano</a> · <a href="../nl/witness-crew-samen-filmen" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pt/witness-crew-gravar-em-conjunto" hreflang="pt" lang="pt">Português</a> · <a href="../ro/witness-crew-filmare-impreuna" hreflang="ro" lang="ro">Română</a> · <a href="../sv/witness-crew-filma-tillsammans" hreflang="sv" lang="sv">Svenska</a></p>
+<p class="muted">Napisano 23 listopada 2026. Nazwy menu w programach do montażu zmieniają się między wersjami; sprawdź aktualną pomoc swojego programu. Funkcje Crew według stanu Witness 1.1.13 na iPhone'a.</p>
+</article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="../" style="margin-bottom:10px"><img src="../img/witness-mark.webp" alt="" width="26" height="26">Witness Camera</a>
+        <div class="muted">Dokumentuj fakty. Zachowaj nagrania.</div>
+      </div>
+      <nav class="foot-links" aria-label="Stopka">
+        <a href="../filming-the-police-in-europe">Europa: przegląd</a>
+        <a href="czy-mozna-nagrywac-policje">Prawo w Polsce</a>
+        <a href="../">English</a>
+      </nav>
+    </div>
+    <p class="foot-note">iOS 17+ · Android 11+. Pytania lub zgłoszenia: <a href="mailto:athingby@gmail.com">athingby@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
