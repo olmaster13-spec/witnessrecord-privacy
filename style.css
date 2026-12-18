@@ -577,7 +577,7 @@ blockquote { margin: 0; }
 /* Long-form pages ------------------------------------------------------
    The home page is composed section by section; these pages are documents,
    so they get vertical rhythm from the element flow instead. */
-.prose { padding: clamp(44px, 6vw, 76px) 0 clamp(64px, 9vw, 110px); }
+.prose { padding: clamp(44px, 6vw, 76px) 24px clamp(64px, 9vw, 110px); }
 .prose > h1 { margin-bottom: 12px; }
 .prose > h2 { margin: 2.2em 0 0.7em; padding-bottom: 0.45em; border-bottom: 1px solid var(--line); }
 .prose > h3 { margin: 1.9em 0 0.55em; }
