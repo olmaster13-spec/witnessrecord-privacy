@@ -644,3 +644,5 @@ blockquote { margin: 0; }
     -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent);
     mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); }
 }
+[dir="rtl"] .skip { left: auto; right: -9999px; }
+[dir="rtl"] .skip:focus { right: 0; }
