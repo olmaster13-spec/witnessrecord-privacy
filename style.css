@@ -633,3 +633,14 @@ blockquote { margin: 0; }
   .fig-diagram::-webkit-scrollbar { display: none; }
   .fig-diagram img { min-width: 700px; }
 }
+
+/* Right-to-left pages (Arabic) ------------------------------------------- */
+[dir="rtl"] ul, [dir="rtl"] ol { padding-left: 0; padding-right: 1.3em; }
+[dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+[dir="rtl"] .limits li { border-left: 0; border-right: 2px solid var(--amber); border-radius: 8px 0 0 8px; }
+[dir="rtl"] .brand { margin-right: 0; margin-left: auto; }
+@media (max-width: 800px) {
+  [dir="rtl"] .site-nav { padding-right: 0; padding-left: 14px;
+    -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent);
+    mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); }
+}
