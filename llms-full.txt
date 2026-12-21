@@ -3754,3 +3754,268 @@ In Witness Crew, each member other than the organizer sends a burst of twelve of
 
 
 Written on 23 November 2026. Menu names in video editors change between versions; check your editor's current help. Crew features are as of Witness 1.1.13 for iPhone.
+
+# How to record a traffic stop on your phone
+URL: https://witnesscamera.com/how-to-record-a-traffic-stop
+
+## How to record a traffic stop on your phone
+
+Is it legal to record a traffic stop, where to put the phone, what to do with your hands, and what to say if an officer tells you to stop. Driver and passenger.
+
+How to record a traffic stop on your phone
+Where the phone goes, what your hands do, and what to say, as a driver or as a passenger.
+
+A traffic stop is the encounter most people actually have, and the one where the phone is hardest to use: you are seated, you are being watched, and reaching for anything can be misread. This page is about the mechanics. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.
+
+  Short answer. Recording a traffic stop is generally lawful in the United States, and the EFF says the right covers recording your own stop. Set the phone up before the officer reaches the window, start the recording without handling it, keep both hands on the wheel, and do not reach for it. A passenger can film while the driver keeps both hands visible. You may refuse to unlock the phone or to delete anything. Audio is where state law differs, so check the all-party consent states. This is general information, not legal advice. Laws change and courts differ; check with a local lawyer or a legal-observer group before you rely on it.
+
+## Is it legal to record a traffic stop?
+
+In the United States, recording police who are doing their jobs in public is generally protected by the First Amendment. The Electronic Frontier Foundation's guide, dated 31 July 2026, says the right covers bystanders as well as people recording their own encounters, and names livestreaming your own traffic stop as an example. The Reporters Committee for Freedom of the Press lists six federal appeals courts that have recognised the right, from the 11th Circuit in 2000 to the 9th Circuit in 2018. Other circuits have not ruled, and a handful of states have their own rules.
+
+Two limits matter at a stop. Officers can order you to move or stay back for safety even while you record, and interfering with what they are doing is not protected. And sound is a separate question: audio is covered by state recording-consent laws, which differ. See filming police in all-party consent states for the list and the cases.
+
+## If you are the driver
+
+As the person being stopped, the phone itself is the risk. Reaching for it, holding it up or fumbling with the screen is movement the officer cannot interpret. The fix is to take the phone out of your hands before the stop starts.
+
+  
+  - Mount it. A dashboard or vent mount, or the phone face-up on the dash, with the camera looking through the windshield toward where the officer will stand. Test the framing at home.
+  
+  - Start recording as you pull over, not after. If the recording is already running when the officer arrives, there is no moment where your hand disappears from view. Use a start method that does not need the screen: the iPhone Action button, a lock-screen widget or a Siri phrase, or the equivalent on Android. Our guide to starting a recording without unlocking the phone covers each one.
+  
+  - Both hands on the wheel until the officer asks for something. Say what you are about to do before you do it: "my license is in my wallet, in my back pocket."
+  
+  - Keep it short. Calm and brief protects you more than anything legal you could say. The place to dispute a stop is afterwards, with a lawyer.
+
+  Many states restrict holding a phone while driving. A phone in a mount that you only touch to start recording before you move is a different thing from one in your hand, but the rules differ by state, so check yours. Never set up a recording while the car is moving.
+
+## If you are a passenger
+
+The passenger has the easier job. You are not the person being addressed, so you can hold a phone and film without it reading as reaching for something, and the driver keeps both hands on the wheel. If you regularly ride together, agree in advance who films. Stay seated, stay inside the car unless told otherwise, and do not point the phone at the officer's face or lean out of the window. The practical advice is the same: film wide, steady and long, and keep your voice level.
+
+Laws vary on whether passengers must give identification at a routine stop. Do not assume the rule from another state.
+
+## What to say, and what not to
+
+  
+  - Say you do not consent to a search of the car or the phone. Consent given is very hard to take back later. Say it once, calmly, on the recording.
+  
+  - If you are told to stop recording, you can say calmly that you are exercising your right to record and that you do not consent to hand over the phone. Do not physically resist, even if you think the order is unlawful. Arguing at the roadside never wins the case.
+  
+  - Do not volunteer more than the law requires. Whether you announce that you are recording is a judgment call. It can calm things down, and in some states it also removes any argument that the recording was secret. See the audio section below.
+
+## Can they take the phone, make you unlock it or delete the video?
+
+The ACLU's guide to recording police and federal agents, last updated 8 June 2026, says that if you are not under arrest an officer needs a warrant to seize your device or look at its contents without your consent, that an officer who arrests you may take the phone but still needs a warrant to search it, and that the government may never delete your photos or videos. The EFF says you may refuse to unlock the phone, give the passcode, or let an officer review or delete what you recorded, citing the Supreme Court's decision in Riley v. California.
+
+There are exceptions, and officers sometimes act first and lose in court later. The EFF warns that some officers retaliate, including by arrest or by damaging the device. Our page on whether police can take your phone or delete your video separates seizing a phone from searching it and says where I could not resolve the law.
+
+## Sound is the part that varies by state
+
+Video without sound is not covered by recording-consent laws. Audio is. Most states and federal law need the consent of one party to a conversation, and you are a party to the conversation at your own stop. A minority of states need everyone's consent. Courts have generally not applied those laws to on-duty officers in public, because there is no reasonable expectation of privacy, but the cases are not uniform and one famous prosecution, in Massachusetts, was for secretly recording a traffic stop. The details are on the all-party consent page.
+
+Witness always records sound and cannot turn it off. If you are in an all-party consent state, that is a real consideration.
+
+## Making sure the recording survives the stop
+
+  
+  - Upload while recording. A phone can be taken, dropped or left in a car you no longer control. The EFF notes that a livestreaming service may save to the cloud if you turn that on. Witness uploads a 15 second piece at a time to storage you own, so most of a recording is elsewhere by the time you stop.
+  
+  - Check the upload from another device as soon as you can.
+  
+  - Do not edit the original. Work on copies. Re-exporting changes the file's fingerprint.
+  
+  - Write down the time, the road, the officer's name or number if visible and what the footage does not show. See how to film the police for the first-hour checklist.
+
+## What Witness does and does not do here
+
+  
+  - Does: start from a lock-screen shortcut, record with the screen dark, upload while recording, fingerprint each piece with SHA-256 and get the manifest independently time-stamped.
+  
+  - Does not: hide the recording indicator on iPhone or the notification on Android, stop recording sound, make footage admissible anywhere, or stop an officer from taking the phone. It cannot tell you whether your state needs everyone's consent.
+  
+  - Compare: TurnSignl puts a lawyer on the line during a stop and is paid; Witness gives you no lawyer. See how Witness compares and decide what you need.
+
+## Sources
+
+  
+  - EFF, guide to recording law enforcement (31 July 2026)
+  
+  - ACLU, recording and documenting police and federal agents (last updated 8 June 2026)
+  
+  - Reporters Committee for Freedom of the Press, recording guide
+
+## Questions
+
+  
+Is it legal to record a traffic stop on your phone?
+
+  In the United States, recording police who are performing their duties in public is generally protected by the First Amendment, and the EFF says this includes recording your own traffic stop. Audio is covered by state recording-consent laws, which differ, so check your state.
+
+  
+Where should I put my phone when I get pulled over?
+
+  In a dashboard or vent mount, or face-up on the dash, with the camera looking through the windshield. Start recording before the officer reaches the window and keep both hands on the wheel, so you never need to reach for the phone.
+
+  
+Can a passenger record a traffic stop?
+
+  Generally yes. A passenger can film while the driver keeps both hands visible, and a passenger is less likely to be seen as reaching for something. Stay seated and do not interfere with the officer.
+
+  
+Can police make me stop recording or delete the video?
+
+  Officers can order you to move for safety and can punish interference, but the ACLU says the government may never delete your footage and that, if you are not arrested, an officer needs a warrant to seize or search your phone. Stay calm, say you do not consent, and do not physically resist.
+
+  
+Do I have to unlock my phone at a traffic stop?
+
+  The EFF says you may refuse to unlock the phone or give the passcode, and may refuse an officer's request to review or delete what you recorded. Do not resist physically if an officer takes the phone.
+
+  
+Should I tell the officer I am recording?
+
+  It is a judgment call. It can calm the encounter and, in states that need everyone's consent for audio, it removes any argument that you recorded in secret. It is not required in a state that needs only one party's consent, and you are a party to your own stop.
+
+## Try it free
+
+Set it up and test it at home before you need it. The free app includes black-screen recording, upload while recording and a verifiable record of each recording.
+
+## Related guides
+
+  
+  - All-party consent states: can you still film and record police?
+  
+  - Is it legal to record police? Can they take your phone?
+
+Written on 21 December 2026. Laws, court decisions and prices change. This is not legal advice.
+
+
+# All-party consent states: can you still film and record police?
+URL: https://witnesscamera.com/all-party-consent-states-filming-police
+
+## All-party consent states: can you still film and record police?
+
+Which US states need everyone's consent to record audio, why that rarely stops you filming police in public, and the Massachusetts cases that still make people cautious.
+
+All-party consent states: can you still film and record police?
+Video is one question. Sound is another. Here is where the states differ and what the courts have said about police.
+
+Search for whether you can record police and you will hit the phrase "two-party consent" within minutes, usually in a list of states with a warning attached. The list is real. The conclusion people draw from it, that recording police in those states is a crime, is usually wrong, but not always. This page separates the two. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.
+
+  Short answer. Recording-consent laws apply to audio, not to silent video. About eleven states need everyone's consent to record some conversations, and a few more have split rules. Most such laws only protect conversations where people expect privacy, and six federal appeals courts have held that the First Amendment protects recording police at work in public. The exception that keeps people careful is Massachusetts, where the state's highest court upheld a prosecution for secretly recording a traffic stop. This is general information, not legal advice. Laws change and courts differ; check with a local lawyer or a legal-observer group before you rely on it.
+
+## Video and sound are different questions
+
+Recording-consent laws are wiretap and eavesdropping laws. They cover audio. WITNESS, the human-rights video organisation, puts it plainly in a 2019 summary: these laws only apply to recordings with sound, and a video without audio falls outside them. The question in this page is therefore about phones that record sound, which is nearly all of them, including Witness.
+
+## The states, according to the Reporters Committee
+
+The Reporters Committee for Freedom of the Press (RCFP) keeps the standard guide, and its introduction gives this picture. Federal law needs the consent of one party to a conversation, and so do most states.
+
+  Rule | States (RCFP) | Note | 
+
+  
+    All parties must consent (primarily) | California, Delaware, Florida, Illinois, Maryland, Massachusetts, Michigan, Montana, New Hampshire, Pennsylvania, Washington | RCFP says "about 11". It adds that Michigan's rule applies at least to a third party who is not in the conversation. | 
+
+    All parties for in-person conversations, one party for phone calls | Missouri, Oregon | Filming police in person is the in-person case. | 
+
+    All parties for phone calls, one party for in-person conversations | Connecticut, Nevada | In-person filming falls under the one-party side. | 
+
+    All parties only in particularly private places | Hawaii, Maine | Otherwise one party. | 
+
+    No state recording law | Vermont | Federal law is the only rule that applies. | 
+
+    One party | The other states and federal law | You are a party to a conversation you take part in. | 
+
+  
+
+  Lists differ between sources and change when states amend their laws. WITNESS's 2019 summary lists ten states, includes Connecticut and leaves out Delaware and Michigan, which the RCFP lists today. Read your state's statute or the RCFP chapter for it before you rely on any table, this one included. Some rules are different again when the person you record is in another state.
+
+## Why the list rarely applies to police in public
+
+The RCFP says that recording laws generally require consent to an in-person conversation only when the people recorded have a reasonable expectation of privacy, and that in a public place, especially when people speak loudly, there is none. It also says that most state laws restrict recording only where there is such an expectation, so they generally do not conflict with the First Amendment right to record officials at work in public.
+
+The RCFP lists six federal appeals courts that have recognised that right: the 11th Circuit in Smith v. City of Cumming (2000), the 1st Circuit in Glik v. Cunniffe (2011), the 7th Circuit in ACLU of Illinois v. Alvarez (2012), the 5th Circuit in Turner (2017), the 3rd Circuit in Fields (2017) and the 9th Circuit in Askins (2018). Glik and Alvarez both arose under all-party states' laws, Massachusetts and Illinois. The RCFP also notes that Colorado and New York have adopted statutes recognising the right to record. Circuits that have not ruled can go either way, and the right is subject to reasonable limits on time, place and manner.
+
+## The case that keeps people careful: Massachusetts
+
+In Commonwealth v. Hyde (2001) the Massachusetts Supreme Judicial Court held that a driver could be prosecuted under the state wiretap statute for secretly tape-recording police officers during a routine traffic stop. The court rejected the argument that the officers had no privacy interest at the stop. The key word is secretly: the statute bans secret recording, and in Hyde the officers did not know they were being recorded.
+
+The federal courts have since pushed the other way. The RCFP says the 1st Circuit, in Project Veritas Action Fund v. Rollins (2020), found that the Massachusetts law violates the First Amendment as applied to the secret, non-consensual audio recording of police officers in public spaces. A case about how the law treats visible recording devices was pending in the state's highest court in 2024, and I could not confirm the outcome. So today the position is this: open recording of police in Massachusetts is protected under Glik, secret audio recording has a federal ruling in its favour and a state precedent against, and you should not treat it as settled.
+
+## Open or secret?
+
+The practical line the cases draw is between open and secret recording. The RCFP says that recording a face-to-face interview is generally lawful when the device or camera is in plain view, because consent is presumed. That is the RCFP's rule for interviews, not a rule written for police, but it points the same way as the cases above.
+
+  
+  - Make it visible. A phone in a dash mount with the camera in view is open recording. A phone hidden in a pocket is not.
+  
+  - Consider saying it out loud. "I am recording this" removes any argument that you hid it, and on a recording it is also evidence that you did not. It is your choice and it is not required in a one-party state.
+  
+  - Do not use hidden or covert recording in an all-party consent state without legal advice, and not at all to record private conversations.
+
+## What this means if you use Witness
+
+Witness records with the screen dark and always records sound. A dark screen is not the same as a hidden phone: the camera lens and the system recording indicator remain, and a phone mounted in view is in plain sight. But a phone that is out of sight in a pocket, set to record, would be a secret recording in the sense the Massachusetts statute uses. If you are in an all-party consent state, keep the phone in view, consider saying you are recording, and ask a local lawyer or legal-observer group before you rely on covert recording. Witness cannot tell you which rule applies where you are.
+
+## What this page does not cover
+
+  
+  - Recording private conversations, phone calls, and people in places where they expect privacy, which follow the stricter rules above.
+  
+  - Recording outside the United States. See filming the police in Europe.
+  
+  - Whether the footage will be admissible, which is a separate question from whether you broke a recording law.
+
+## Sources
+
+  
+  - Reporters Committee for Freedom of the Press, recording guide introduction, and its per-state chapters
+  
+  - WITNESS, how could states' wiretapping laws affect your right to film law enforcement? (April 2019)
+  
+  - Commonwealth v. Hyde, 434 Mass. 594 (2001)
+  
+  - EFF, guide to recording law enforcement (31 July 2026)
+
+## Questions
+
+  
+Which states are two-party or all-party consent states?
+
+  The Reporters Committee lists about eleven states that primarily need everyone's consent: California, Delaware, Florida, Illinois, Maryland, Massachusetts, Michigan, Montana, New Hampshire, Pennsylvania and Washington. Missouri and Oregon apply it to in-person conversations, Connecticut and Nevada to phone calls, and Hawaii and Maine only to particularly private places. Lists differ between sources, so check your state's statute.
+
+  
+Can I record police in an all-party consent state?
+
+  Generally yes when you record openly. Consent laws usually protect conversations where people expect privacy, and officers working in public do not, and six federal appeals courts have held that the First Amendment protects recording police in public. Secret recording is riskier, especially in Massachusetts.
+
+  
+Do two-party consent laws apply to video?
+
+  They apply to sound. A video without audio falls outside wiretap and eavesdropping laws. Most phones record sound by default.
+
+  
+What happened in Commonwealth v. Hyde?
+
+  In 2001 the Massachusetts Supreme Judicial Court held that a driver could be prosecuted for secretly tape-recording officers during a traffic stop. In 2020 the 1st Circuit, in Project Veritas v. Rollins, found the law unconstitutional as applied to secret audio recording of police in public.
+
+  
+Does Witness work in all-party consent states?
+
+  The app does not check the law where you are. It always records sound and the screen goes dark, but the phone and its indicator stay visible. Keep it in view, consider saying you are recording, and ask a local lawyer about covert use.
+
+## Try it free
+
+Set it up and test it at home before you need it. The free app includes black-screen recording, upload while recording and a verifiable record of each recording.
+
+## Related guides
+
+  
+  - How to record a traffic stop on your phone
+  
+  - Is it legal to record police? Can they take your phone?
+
+Written on 21 December 2026. Laws, court decisions and prices change. This is not legal advice.
