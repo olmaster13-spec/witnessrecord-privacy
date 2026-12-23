@@ -3104,9 +3104,9 @@ URL: https://witnesscamera.com/is-it-legal-to-film-police-in-france
 
 An English guide for visitors, expats and reporters at the 2026 protests.
 
-France has had four straight weekends of mass protests, and many of the people filming are not French. This page answers the question in English and says what we are sure of and what we are not. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.
+Many of the people filming police in France, at the 2026 protests and elsewhere, are not French. This page answers the question in English and says what we are sure of and what we are not. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.
 
-  Short answer. Filming on-duty police in a public place is generally not an offence in France, and the Conseil constitutionnel struck down in 2021 a provision that would have punished malicious publication of police images. The real risks at a protest are different: staying in a gathering after dispersal orders, obstructing officers, and publishing images with an intent to harm. Police cannot lawfully demand that you delete footage, but they can seize a phone as part of a criminal procedure. This is general information, not legal advice. Laws change and courts differ; check with a local lawyer or a legal-observer group before you rely on it.
+Short answer. Yes. Filming on-duty police in a public place is legal in France, including during an identity check, as long as you do not obstruct them. Police cannot make you delete footage, but a phone can be seized in a criminal procedure. The real limit is publishing: sharing images that identify an officer in order to expose them to danger is an offence, and the Défenseur des droits says officers' faces should not be recognisable in what you publish. Staying after a dispersal order is a separate offence. This is general information, not legal advice.
 
 ## What is happening
 
@@ -3116,7 +3116,9 @@ Protests that began in September over living costs and conditions in schools hav
 
   - Filming police in public. There is no general offence of filming on-duty police in a public place. A 2021 attempt to criminalise the "provocation to identify" officers with a manifest intent to harm them, in the "sécurité globale" law, was struck down by the Conseil constitutionnel (decision 2021-817 DC of 20 May 2021) as too imprecise. The government had said the target was publication with intent to harm, not filming.
 
-  - Blurring officers' faces. A secondary legal guide states that blurring is not a legal requirement for publishing since that decision. We could not check this against the primary text, so treat it as unconfirmed.
+  - Blurring officers' faces. The sources disagree. The legal guides we read cite no law that generally requires it, but an information page from the Défenseur des droits, dated 20 June 2025, says a video cannot be shared if officers' faces are recognisable. The careful choice is to blur before publishing and keep the original.
+
+  - Publishing to expose someone. Article 223-1-1 of the Code pénal punishes sharing information that identifies or locates a person in order to expose them to a direct risk. The penalty is up to three years and €45,000, or five years and €75,000 if the target is a police officer or another public official with authority. It needs that purpose; reporting an event is not the same thing.
 
   - Staying after a dispersal order. Remaining in a gathering after being told to disperse can be an offence in its own right, and the penalty is higher if the face is concealed. Filming does not protect you from this. Our French guide to filming a dispersal order explains the signals.
 
@@ -3124,7 +3126,9 @@ Protests that began in September over living costs and conditions in schools hav
 
   - Deletion and seizure. Police have no power to order you to delete footage. A phone can be seized as evidence in a criminal procedure, which is one reason to upload while recording.
 
-  We could not retrieve the primary texts from Légifrance while preparing this page. Penalties and article numbers in French law change; read the current text or ask a French lawyer before relying on them.
+We could not retrieve the primary texts from Légifrance while preparing this page. Penalties and article numbers in French law change; read the current text or ask a French lawyer before relying on them.
+
+Source for the identity check and blurring points: Défenseur des droits, your rights during an identity check (in French).
 
 ## If you are a visitor or an expat
 
@@ -3146,41 +3150,37 @@ Protests that began in September over living costs and conditions in schools hav
 
 ## What Witness adds, and what it cannot do
 
-Witness records with the screen dark and uploads a piece every 15 seconds to storage you own, so if the phone is taken, most of the recording is already elsewhere. Each piece is hashed, and the manifest is time-stamped by an independent authority. It cannot hide the recording dot or the Android notification, always records sound, and adds no encryption of its own. The app and the French guides are available in French: see comment filmer la police.
+Witness records with the screen dark and uploads a piece every 15 seconds to storage you own, so if the phone is taken, most of the recording is already elsewhere. Each piece is hashed, and the manifest is time-stamped by an independent authority. It cannot hide the recording dot or the Android notification, always records sound, and adds no encryption to cloud uploads. The app and the French guides are available in French: see comment filmer la police.
 
 ## Questions
 
-  
 ## Is it legal to film police in France?
 
-  Filming on-duty police in a public place is generally not an offence. The risks at a protest come from other rules: staying after a dispersal order, obstructing officers, and publishing images with an intent to harm.
+Yes. Filming on-duty police in a public place is legal, including during an identity check, as long as you do not obstruct them. Other rules still apply at a protest, such as leaving after a dispersal order.
 
-  
 ## Can French police make me delete my video?
 
-  They have no power to order deletion. They can, in a criminal procedure, seize a phone as evidence, which is why uploading footage off the phone while you record is sensible.
+They have no power to order deletion. They can, in a criminal procedure, seize a phone as evidence, which is why uploading footage off the phone while you record is sensible.
 
-  
 ## Can I post a video of police on social media in France?
 
-  Generally yes, with care. The Conseil constitutionnel struck down a 2021 provision on malicious publication of police images, but other rules on privacy and on violent images still apply. Consider blurring bystanders and take legal advice for sensitive footage.
+Yes, with care. Sharing images that identify an officer in order to expose them to danger is an offence under article 223-1-1 of the Code pénal. The Défenseur des droits says officers' faces should not be recognisable, so blur them before posting and keep the original.
 
-  
 ## Is it safe to film French protests as a tourist?
 
-  The risk is mostly from being close to clashes, tear gas and dispersal operations. Stay out of banned or closed areas, keep a distance and leave when told to.
+The risk is mostly from being close to clashes, tear gas and dispersal operations. Stay out of banned or closed areas, keep a distance and leave when told to.
 
-  
 ## Where can I complain about police behaviour in France?
 
-  The IGPN inspectorate and the Défenseur des droits are two routes. An online IGPN report is not a formal complaint; ask a lawyer how to proceed.
+The IGPN inspectorate and the Défenseur des droits are two routes. An online IGPN report is not a formal complaint; ask a lawyer how to proceed.
 
 ## Try it free
 
 Set it up and test it at home before you need it. The free app includes black-screen recording, upload while recording and a verifiable record of each recording.
 
-  Get Witness Camera for Free
-  Get it on Google Play
+Get Witness Camera for Free
+
+Get it on Google Play
 
 ## Related guides
 
@@ -3192,7 +3192,7 @@ Set it up and test it at home before you need it. The free app includes black-sc
 
   - Filming the police in Europe: country by country
 
-Written on 9 November 2026. Protest dates, laws and prices change. This is not legal advice.
+Written on 9 November 2026, updated on 23 December 2026. Protest dates, laws and prices change. This is not legal advice.
 
 # Is it legal to film police in the UK? A guide for England and Wales
 URL: https://witnesscamera.com/is-it-legal-to-film-police-in-the-uk
@@ -3296,9 +3296,9 @@ URL: https://witnesscamera.com/is-it-legal-to-film-police-in-germany
 
 Filming is generally allowed. Publishing and audio are where people get into trouble.
 
-Germany saw large student-led protests at the end of October, and many people filming them are asking this in English. The honest answer has three parts: filming, publishing and sound. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.
+Many people who film police in Germany, at protests or at a traffic stop, ask this in English. The honest answer has three parts: filming, publishing and sound. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.
 
-  Short answer. Filming police operations in Germany is generally permitted. The risk lies in publishing identifiable footage without consent, which can breach the Kunsturhebergesetz (up to one year in prison or a fine), and in recording audio, which is a separate issue under section 201 of the Strafgesetzbuch. Police may ask filmers to identify themselves. Courts disagree on details, so ask a lawyer about footage you plan to publish. This is general information, not legal advice. Laws change and courts differ; check with a local lawyer or a legal-observer group before you rely on it.
+Short answer. Yes. Filming police in public in Germany is generally permitted. Two things can still be an offence. Recording sound: section 201 of the Strafgesetzbuch (StGB) punishes recording words not spoken in public, with up to three years in prison or a fine. Publishing: showing recognisable people without consent can breach the Kunsturhebergesetz (KUG), with up to one year or a fine. Police may ask you to identify yourself. Courts differ on the details, so ask a lawyer before you publish. This is general information, not legal advice.
 
 ## Filming
 
@@ -3312,9 +3312,13 @@ German legal commentary says that filming and photographing police operations is
 
   - One lawyer's guide advises blurring faces when publishing videos of routine police operations. Footage kept as evidence and given to a lawyer or court is treated differently from footage posted on social media.
 
-## Sound
+## Sound: the part that catches people out
 
-Recording the non-public spoken word without consent can be an offence under section 201 of the Strafgesetzbuch. How this applies to officers on duty in public is contested, and we do not claim to settle it. Witness always records sound, and you cannot turn it off. If you are in Germany, that is a real consideration; ask a lawyer, and think about who is speaking close to your phone.
+Recording the non-public spoken word without consent can be an offence under section 201 StGB, and the offence is complete when you record, not only when you publish. The question in each case is whether the words were "non-public". That depends on the speaker's intention and on the situation, above all on whether a larger group of unconnected people could hear them. Orders shouted across a street are a different thing from a quiet conversation at a car window.
+
+What the Federal Court of Justice said in 2026. In a decision of 10 June 2026 (3 StR 97/26) the court held that official statements made by officials to other people can fall under section 201, and that secretly recording a police interview is generally not authorised if the person could have asked for an open recording and did not. In that case a suspect had hidden a phone in clothing during their own interrogation. The decision does not settle the case of a bystander who openly films in a public street. The Federal Constitutional Court had left the wider question open in July 2025 (1 BvR 975/25).
+
+Witness always records sound, and you cannot turn it off. In Germany that is a real consideration. Film openly rather than secretly, keep your distance from private conversations, and ask a lawyer if you expect to film often.
 
 ## What to do in practice
 
@@ -3332,37 +3336,39 @@ Witness records with the screen dark, uploads while recording to storage you own
 
 ## Questions
 
-  
 ## Is it legal to film police in Germany?
 
-  Filming police operations is generally permitted. Publishing identifiable images without consent can breach the Kunsturhebergesetz, and recording sound can raise a separate issue under section 201 of the Strafgesetzbuch.
+Yes, filming police in public is generally permitted. Recording non-public speech can be an offence under section 201 of the Strafgesetzbuch, and publishing recognisable images without consent can breach the Kunsturhebergesetz.
 
-  
 ## Can I post a video of German police on social media?
 
-  It is risky if officers are identifiable. German guides advise blurring faces unless the footage relates to an operation of special public interest, and taking legal advice.
+It is risky if officers are identifiable. German guides advise blurring faces unless the footage relates to an operation of special public interest, and taking legal advice.
 
-  
 ## Do I have to show my ID if I film police in Germany?
 
-  Police may ask filmers to identify themselves. One older court decision said they need concrete indications of intended publication; check current case law.
+Police may ask filmers to identify themselves. One older court decision said they need concrete indications of intended publication; check current case law.
 
-  
 ## Is recording audio of police illegal in Germany?
 
-  Recording the non-public spoken word without consent can be an offence under section 201 StGB. How it applies to officers in public is contested. Ask a lawyer.
+It can be. Section 201 StGB covers words not spoken in public. In June 2026 the Federal Court of Justice held that official statements to other people can be covered, in a case about a secretly recorded interrogation. It did not decide the case of a bystander filming openly in the street.
 
-  
 ## Where can I read this in German?
 
-  See our German guide, Polizei filmen: was ist erlaubt?
+See our German guide, Polizei filmen: was ist erlaubt?
 
 ## Try it free
 
 Set it up and test it at home before you need it. The free app includes black-screen recording, upload while recording and a verifiable record of each recording.
 
-  Get Witness Camera for Free
-  Get it on Google Play
+Get Witness Camera for Free
+
+Get it on Google Play
+
+## Sources
+
+  - Section 201 StGB and section 33 KUG, in German.
+
+  - Bundesgerichtshof, decision of 10 June 2026, 3 StR 97/26, published at bundesgerichtshof.de, in German.
 
 ## Related guides
 
@@ -3374,7 +3380,7 @@ Set it up and test it at home before you need it. The free app includes black-sc
 
   - Filming the police in Europe: country by country
 
-Written on 9 November 2026. Protest dates, laws and prices change. This is not legal advice.
+Written on 9 November 2026, updated on 23 December 2026. Protest dates, laws and prices change. This is not legal advice.
 
 # How to sync videos from multiple phones: audio, claps, markers or a shared clock
 URL: https://witnesscamera.com/how-to-sync-videos-from-multiple-phones

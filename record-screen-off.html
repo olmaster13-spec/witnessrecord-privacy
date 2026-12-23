@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How to record video with the screen off on iPhone, and what iOS will not allow</title>
-<meta name="description" content="What a black screen actually means on iOS, why the camera indicator cannot be hidden, when discreet recording is lawful, and how to record with the display dark.">
+<title>How to record video with your iPhone screen off: 4 ways that work</title>
+<meta name="description" content="iOS will not film with the display truly off, but a black screen works. Four methods, the settings that stop a recording ending early, and what no app can hide.">
 <link rel="canonical" href="https://witnesscamera.com/record-screen-off">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="img/app-icon.webp" type="image/webp">
@@ -13,8 +13,8 @@
 <meta name="apple-itunes-app" content="app-id=6800375426">
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="How to record video with the screen off on iPhone">
-<meta property="og:description" content="What a black screen actually means, what iOS will not let any app hide, and where the legal line sits.">
+<meta property="og:title" content="How to record video with your iPhone screen off: 4 ways that work">
+<meta property="og:description" content="iOS will not film with the display truly off, but a black screen works. Four methods, the settings that stop a recording ending early, and what no app can hide.">
 <meta property="og:url" content="https://witnesscamera.com/record-screen-off">
 <meta property="og:image" content="https://witnesscamera.com/img/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -29,6 +29,22 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I record a video on my iPhone with the screen off?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Turn off Auto-Brightness, set Auto-Lock to Never and turn on a Focus mode. Then drag the brightness to the bottom in Control Centre, open Camera, switch to Video and start. The screen will be very dim, not black. For a fully black screen you need an app that shows a black view while it records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my iPhone stop recording when the screen goes dark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because the phone locked. A locking iPhone ends camera capture, so set Auto-Lock to Never. Low Power Mode forces Auto-Lock to 30 seconds, and an incoming call can also end the recording."
+          }
+        },
         {
           "@type": "Question",
           "name": "Can an iPhone record video with the screen completely off?",
@@ -71,7 +87,7 @@
         "@id": "https://witnesscamera.com/#org"
       },
       "datePublished": "2026-08-31",
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-23",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://witnesscamera.com/record-screen-off"
@@ -123,16 +139,123 @@
 <main id="main">
 <article class="wrap narrow prose">
 
-<h1>Recording with the screen off</h1>
-<p class="tagline">What that actually means on iOS, and what no app can do for you.</p>
+<h1>How to record video with the screen off on iPhone</h1>
+<p class="tagline">Four methods that work, the settings that stop them failing halfway, and what no app can do for you.</p>
 
-<p class="lede">I build an app whose main feature is this, so I have an obvious interest. I am going to start with the two things most pages on this topic leave out, both of which are limits rather than features.</p>
+<div class="note">
+  <p><strong>Short answer.</strong> An iPhone cannot film with its display truly powered off: iOS stops the camera when the phone locks or the app leaves the screen. What works is a black screen, with the app open and the brightness at zero, which on an OLED iPhone looks the same as a phone that is off. You can get close for free by dragging the brightness down before you open the Camera app, or use an app that shows a fully black view while it records. No app can switch off the green camera dot; it is only unlit while the screen is dark. On Android an app can keep recording with the screen off, as the <a href="stealth-mode-camera-app">stealth mode guide</a> explains.</p>
+</div>
 
-<h2>iOS will not record with the screen truly off</h2>
-<p>This is the first thing to be clear about, because a lot of writing on this implies otherwise.</p>
+<p class="lede">I build an app whose main feature is this, so I have an obvious interest. The free methods come first, and the limits are stated as plainly as the features.</p>
+
+<h2>First, change four settings</h2>
+<p>Do these before you try any of the methods. When a recording stops by itself, the first two are the usual reason.</p>
+
+<div class="steps">
+  <div class="step">
+    <div class="step-n" aria-hidden="true">01</div>
+    <div>
+      <h3>Turn off Auto-Brightness</h3>
+      <p><em>Settings &rarr; Accessibility &rarr; Display &amp; Text Size &rarr; Auto-Brightness, off.</em></p>
+      <p>Leave it on and iOS will quietly raise the display when the ambient light changes, which is exactly what happens when you walk out of a building. Your dark screen lights back up and you do not find out until someone tells you.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n" aria-hidden="true">02</div>
+    <div>
+      <h3>Set Auto-Lock to Never</h3>
+      <p><em>Settings &rarr; Display &amp; Brightness &rarr; Auto-Lock &rarr; Never.</em></p>
+      <p>This is the big one. A locking device ends camera capture, so a thirty-second auto-lock timer will end a recording thirty seconds after you last touched the screen. Note that Low Power Mode forces Auto-Lock to thirty seconds and greys the setting out, which is a genuinely nasty interaction: the moment the battery drops below twenty per cent and you tap Yes on the prompt, your recording is on a thirty-second fuse.</p>
+      <p>Apps built for this generally hold a wake lock so the phone will not sleep, which sidesteps the problem. The stock Camera app does not need to, because it is in the foreground with the screen on. Shortcut-based approaches are where this bites.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n" aria-hidden="true">03</div>
+    <div>
+      <h3>Turn on a Focus mode</h3>
+      <p><em>Control Centre &rarr; Focus &rarr; Do Not Disturb.</em></p>
+      <p>An incoming call takes over the screen and pushes the camera to the background, which ends the recording. Calls are the second most common cause after auto-lock. If you want calls from one person to still come through, set that as an allowed contact rather than leaving the whole thing open.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-n" aria-hidden="true">04</div>
+    <div>
+      <h3>Lock the rotation</h3>
+      <p><em>Control Centre &rarr; the padlock-with-arrow button.</em></p>
+      <p>You cannot see the frame, so you cannot see it flip. Decide landscape or portrait before you start and lock it. Landscape is the better default for anything that might be evidence: it matches how footage is reviewed and it gives you more of the scene either side.</p>
+    </div>
+  </div>
+</div>
+
+<div class="note">
+  <p><strong>Worth doing once, tonight.</strong> Set these now and the only decision left in the moment is how to start. Focus and rotation lock can be switched off again by hand, so check them before you film.</p>
+</div>
+
+<h2>Four ways to record with a dark screen</h2>
+
+<h3>Method 1: Manual brightness with the stock Camera app</h3>
+<p>Free, no install, works right now.</p>
+<ol>
+  <li>Swipe into Control Centre and drag the brightness slider all the way to the bottom.</li>
+  <li>Open Camera, switch to Video.</li>
+  <li>Start recording.</li>
+</ol>
+<p><strong>What you get:</strong> a very dim screen. Not black. In daylight it reads as a phone someone has turned down; in a dark room the viewfinder is faintly visible and recognisable as a camera if someone is looking. Apple's slider does not reach zero.</p>
+<p><strong>Where it fails:</strong> your recording is one file that iCloud will not begin uploading until you press stop, and a large one at that. If the phone leaves your hands mid-recording, the whole thing goes with it.</p>
+
+<h3>Method 2: A Siri shortcut</h3>
+<p>Free, hands-free, and worth setting up whatever else you use, because it is the fastest way to start a recording without touching the phone.</p>
+<ol>
+  <li>Open the Shortcuts app and create a new shortcut.</li>
+  <li>Add <em>Set Brightness</em> to 0%, then <em>Set Focus</em> to Do Not Disturb.</li>
+  <li>Add <em>Open App &rarr; Camera</em>, or the recording app you use.</li>
+  <li>Optionally add <em>Send Message</em> to a contact with your current location.</li>
+  <li>Rename the shortcut to the phrase you want to say. Something you would plausibly say out loud, and would not say by accident.</li>
+</ol>
+<p><strong>What you get:</strong> one spoken phrase that dims the display, silences the phone, tells someone where you are and opens the camera. Apple publishes several variations on this and there are good community ones.</p>
+<p><strong>Where it fails:</strong> Shortcuts cannot press the record button in the stock Camera app, so the last tap is still yours unless you point it at an app that starts recording on launch. And it still records to the camera roll, which means it still uploads only after you stop.</p>
+
+<h3>Method 3: The Action Button or a Lock Screen widget</h3>
+<p>On iPhone 15 Pro and later there is a physical Action Button, and every modern iPhone has Lock Screen widgets and Control Centre controls. Any of these can launch a shortcut or an app from a locked phone without Face ID, without unlocking, and without looking at the screen.</p>
+<p>This is the part most people skip and it is the part that matters most in practice. A method that requires you to unlock the phone, find an app and tap a button is a method that takes eight seconds and a look down. A physical button is one press with the phone still at your side.</p>
+<p>Back Tap is worth knowing too: <em>Settings &rarr; Accessibility &rarr; Touch &rarr; Back Tap</em> assigns a shortcut to a double or triple tap on the back of the phone. It is less reliable than a real button and it works through most cases.</p>
+
+<h3>Method 4: An app built for it</h3>
+<p>I make one, so treat this section as interested rather than neutral.</p>
+<p>A purpose-built app can do the two things the methods above cannot: render an actually black view at zero brightness rather than a dim viewfinder, and require a deliberate gesture to stop so a stray touch or someone grabbing the phone does not end the recording. Witness uses a triple-tap followed by a press-and-hold, and restores your previous brightness when the recording ends.</p>
+<p>The feature I would actually argue for is a different one, and it has nothing to do with the screen: uploading while the recording is still running.</p>
+
+<figure>
+  <div class="fig-diagram">
+    <img src="img/upload-timeline.svg" width="760" height="322"
+         alt="Bar chart comparing how much of a nine minute recording survives a seized phone. Stock camera with iCloud sync and upload-on-stop apps lose all nine minutes. Uploading in 45 second pieces loses up to 45 seconds. Uploading in 15 second pieces loses up to 15 seconds.">
+  </div>
+  <figcaption>A dark screen affects none of this. It is why I would not choose an app on that feature alone, and I have <a href="compare">compared the options including where mine loses</a>.</figcaption>
+</figure>
+
+<h2>Troubleshooting</h2>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>What happened</th><th>Almost always</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Recording stopped after 30 seconds</td><td>Low Power Mode forced Auto-Lock to 30 seconds. Charge above 20% or turn Low Power Mode off.</td></tr>
+    <tr><td>Recording stopped after a minute or two</td><td>Auto-Lock. Set it to Never.</td></tr>
+    <tr><td>Screen brightened by itself</td><td>Auto-Brightness. Turn it off in Accessibility, not in Control Centre.</td></tr>
+    <tr><td>Recording ended when someone called</td><td>Calls background the app. Use a Focus mode.</td></tr>
+    <tr><td>Footage is sideways</td><td>Rotation was not locked. Lock it before starting.</td></tr>
+    <tr><td>Green dot still visible</td><td>Working as designed. No app can disable it; at zero brightness it is unlit along with everything else, but raising the brightness reveals it.</td></tr>
+    <tr><td>Nothing uploaded</td><td>Either no signal, or the app uploads only on stop. These are different problems with different fixes.</td></tr>
+    <tr><td>Phone got hot and quality dropped</td><td>Thermal throttling, common at 4K. Drop to 1080p for anything long.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Why the screen is never truly off</h2>
 <p>iOS stops camera capture when an app goes to the background or the device locks. No ordinary third-party app can film with the display genuinely powered down, and any app claiming to is either doing something else or describing it loosely.</p>
-<p>What is actually possible is keeping the app in the foreground and setting the display brightness to zero. The screen is on and rendering; it is just rendering nothing at no brightness. On an OLED iPhone that is visually indistinguishable from a phone that is off. This is what my app does, and it restores your previous brightness when the recording ends.</p>
-<p>So the honest phrasing is <em>dark screen</em>, not <em>screen off</em>. The distinction matters because it tells you the failure modes: leaving the app, taking a call, or the phone locking will all stop the recording.</p>
+<p>What is possible is keeping the app in the foreground and setting the display brightness to zero. The screen is on; it is just showing nothing at no brightness. So the honest phrase is <em>dark screen</em>, not <em>screen off</em>. The distinction matters because it tells you the failure modes: leaving the app, taking a call, or the phone locking will all stop the recording.</p>
 
 <h2>No app can hide the camera indicator</h2>
 <p>Since iOS 14 a green dot appears in the status bar whenever the camera is in use, and an orange one for the microphone. <strong>These cannot be turned off by any normal app, including mine.</strong> Apple made them mandatory precisely so that apps cannot record without the user knowing.</p>
@@ -153,16 +276,11 @@
 <p><strong>It works in a pocket or on a dashboard.</strong> A bright viewfinder in a dark car or a pocket is a light source. A dark one is not.</p>
 <p><strong>It does not advertise how long you have been recording,</strong> or that you are recording at all, to someone glancing at the phone.</p>
 
-<h2>How to actually do it</h2>
-<p>Options, from free to less free.</p>
-<p><strong>Turn your brightness all the way down manually.</strong> Free, works today, no install. Swipe into Control Centre and drag the brightness slider to the bottom before you start the stock Camera app. The screen will be very dim rather than black, the viewfinder is still faintly visible in the dark, and auto-brightness may fight you, so turn that off first in Settings, Accessibility, Display and Text Size. This is a genuinely reasonable answer if you need it once.</p>
-<p><strong>Add a Siri shortcut.</strong> "Hey Siri, I'm getting pulled over" style shortcuts typically dim the display, start recording and message a contact. Free, hands-free, and worth setting up regardless of what else you use. It records to your camera roll and uploads when the recording finishes.</p>
-<p><strong>Use an app built for it.</strong> Mine sets brightness to zero, renders a fully black view, and requires a deliberate triple-tap followed by a press-and-hold to stop, so it cannot be ended by a stray touch or by someone grabbing the phone. It also uploads while recording, which is a separate feature and the one I would argue matters more.</p>
-
 <h2>Does it save battery?</h2>
 <p>Some, and less than you would hope.</p>
 <p>On an OLED iPhone a black pixel is essentially off, so the display cost of a dark screen falls close to zero, and the display is normally a large share of power draw. But while recording, the camera sensor, the video encoder and any upload are all running at full cost, and they dominate. You will get a useful improvement in recording time, not a transformative one.</p>
 <p>For anything long, bring a power bank. That advice has not changed in a decade.</p>
+<p>Dropping from 4K to 1080p does more for battery and heat than the screen does.</p>
 
 <h2>What a dark screen does not do</h2>
 <div class="caveat">
@@ -172,19 +290,12 @@
   <p><strong>It does not make an unlawful recording lawful.</strong></p>
 </div>
 
-<figure>
-  <div class="fig-diagram">
-    <img src="img/upload-timeline.svg" width="760" height="322"
-         alt="Bar chart comparing how much of a nine minute recording survives a seized phone. Stock camera with iCloud sync and upload-on-stop apps lose all nine minutes. Uploading in 45 second pieces loses up to 45 seconds. Uploading in 15 second pieces loses up to 15 seconds.">
-  </div>
-  <figcaption>The problem worth solving. A dark screen affects none of this, which is why I would not choose an app on that feature alone. <a href="compare">Compared the options here</a>, including where mine loses.</figcaption>
-</figure>
-
 <h2>Related</h2>
 <ul>
-  <li><a href="record-iphone-screen-off">The practical how-to</a>: four methods step by step, and the four iOS settings that stop a recording ending early.</li>
-  <li><a href="how-to-record-police">How to record police safely</a>, where the dark screen fits into the wider question of distance, framing and narration.</li>
-  <li><a href="recording-law">What the courts have actually held</a> about filming law enforcement, seizure and audio consent.</li>
+  <li><a href="stealth-mode-camera-app">Stealth mode camera apps for iPhone and Android</a>: what they can and cannot hide.</li>
+  <li><a href="start-recording-without-unlocking-phone">How to start recording without unlocking the phone</a>.</li>
+  <li><a href="how-to-film-police">How to film the police, step by step</a>, where a dark screen fits into distance, framing and narration.</li>
+  <li><a href="recording-law">What the courts have held</a> about filming law enforcement, seizure and audio consent.</li>
   <li><a href="how-it-works">How the upload works</a>, if the footage surviving is what you actually came for.</li>
 </ul>
 
@@ -194,7 +305,7 @@
   <a class="btn btn-ghost" href="how-to-record-police">Recording safely</a>
 </div>
 
-<p class="disclaimer">Written August 2026, against iOS 26. Apple changes these behaviours between releases. Nothing here is legal advice.</p>
+<p class="disclaimer">Written August 2026 against iOS 26, reorganised in December 2026. Apple moves these settings between releases, so check the menu paths if yours differ. Nothing here is legal advice.</p>
 
 </article>
 </main>
@@ -221,8 +332,7 @@
         <a href="how-to-film-ice">How to film ICE</a>
         <a href="recording-ice">Recognising ICE</a>
         <a href="ice-at-your-door">ICE at your door</a>
-        <a href="record-iphone-screen-off">Recording screen-off</a>
-        <a href="record-screen-off">What screen-off means</a>
+        <a href="record-screen-off">Recording screen-off</a>
         <a href="best-apps-journalists-filmmakers">Apps for journalists</a>
         <a href="compare">Compare apps</a>
         <a href="mobile-justice-alternative">Mobile Justice alternative</a>
