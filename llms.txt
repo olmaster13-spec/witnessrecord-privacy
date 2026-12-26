@@ -91,7 +91,7 @@ date, is published at https://witnesscamera.com/feed.xml.
 
 ### Recording technique on iPhone
 
-- [How to record video with the screen off on iPhone](https://witnesscamera.com/record-screen-off): iOS cannot film with the display truly off, so a dark screen means brightness zero with the app open. Four methods, the four settings that stop a recording ending early (Auto-Brightness, Auto-Lock, Focus, rotation lock), a troubleshooting table, why no app can hide the green camera indicator, and why consent law is unchanged by a dark screen.
+- [How to record video with the screen off on iPhone](https://witnesscamera.com/record-screen-off): iOS stops the camera when the phone locks, so the phone must stay unlocked with a black display. Five methods, including VoiceOver's free Screen Curtain, which turns the display fully black in Apple's Camera app, and the Take Video action in Shortcuts, which can start filming by itself; the four settings that stop a recording ending early (Auto-Brightness, Auto-Lock, Focus, rotation lock), a troubleshooting table, why no app can hide the green camera indicator, and why consent law is unchanged by a dark screen.
 - [Best iPhone apps for filmmakers and journalists](https://witnesscamera.com/best-apps-journalists-filmmakers): apps grouped by job — camera (Blackmagic Camera, Kino, Final Cut Camera, Halide, Filmic Pro), audio (Ferrite, Voice Memos), verification and chain of custody (ProofMode, eyeWitness to Atrocities, Tella, Witness), security (Signal), and editing (LumaFusion, Final Cut Pro for iPad, DaVinci Resolve). The developer's conflict of interest is disclosed in the page.
 
 ### About the app
