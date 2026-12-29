@@ -2831,7 +2831,7 @@ I think everyone should set this up regardless of what else they use. It costs n
 
 ## Where Witness stands
 
-Roughly 15 second pieces instead of 45. Your choice of Google Drive, Dropbox, Nextcloud or WebDAV instead of iCloud only. The screen is fully black rather than dimmed. Every piece is SHA-256 hashed on the device and the session manifest gets counter-signed by an independent timestamp authority, so someone can check the footage is unaltered without trusting me. There is no server on my end, so there is no copy of anything to subpoena.
+Roughly 15 second pieces instead of 45. Your choice of Google Drive, Dropbox, Nextcloud or WebDAV instead of iCloud only. The screen shows black rather than a dimmed viewfinder. Every piece is SHA-256 hashed on the device and the session manifest gets counter-signed by an independent timestamp authority, so someone can check the footage is unaltered without trusting me. There is no server on my end, so there is no copy of anything to subpoena.
 
 ### Where it loses
 

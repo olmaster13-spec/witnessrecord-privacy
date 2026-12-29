@@ -41,7 +41,7 @@
         "@id": "https://witnesscamera.com/#org"
       },
       "datePublished": "2026-10-27",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-29",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://witnesscamera.com/stealth-mode-camera-app"
@@ -65,7 +65,7 @@
           "name": "Can an iPhone record with the screen off?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not with the display genuinely powered down. An app can stay in the foreground at zero brightness, which looks like a phone that is off. Leaving the app or locking the phone stops the recording."
+            "text": "Not with the display genuinely powered down. An app can stay in the foreground with a black view at the lowest brightness, so the display is dark but still on. Leaving the app or locking the phone stops the recording."
           }
         },
         {
@@ -136,18 +136,18 @@
 <p class="lede">Searches for a stealth camera usually mean one of two things: a phone that does not look like it is recording, or recording nobody can detect. The first is possible, the second is not on a current phone. This page says exactly where the line is. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.</p>
 
 <div class="note">
-  <p><strong>Short answer.</strong> A stealth or black-screen camera app can keep the display dark so the phone does not look like a camera. On iPhone it does this by keeping the app in the foreground at zero brightness, and on Android it can keep recording with the screen off through a foreground service. No app can hide the recording indicators: iOS shows a green dot for the camera and an orange dot for the microphone, and Android shows a notification and, on Android 12 and later, a privacy dot. Whether a covert recording is lawful depends on the country and on who is being recorded. Witness Camera is a free black-screen recorder that uploads while it records.</p>
+  <p><strong>Short answer.</strong> A stealth or black-screen camera app can keep the display dark, with no bright viewfinder. On iPhone it does this by keeping the app in the foreground with a black view at the lowest brightness, and on Android it can keep recording with the screen off through a foreground service. No app can hide the recording indicators: iOS shows a green dot for the camera and an orange dot for the microphone, and Android shows a notification and, on Android 12 and later, a privacy dot. Whether a covert recording is lawful depends on the country and on who is being recorded. Witness Camera is a free black-screen recorder that uploads while it records.</p>
 </div>
 
 <h2>What a black-screen recorder can do</h2>
 <ul>
-  <li><strong>Keep the screen dark.</strong> On iPhone the display cannot be genuinely powered off while the camera runs, so the app stays in the foreground and sets brightness to zero. On an OLED iPhone that looks like a phone that is off. Our <a href="record-screen-off">full explanation</a> covers the failure modes: leaving the app, a call or the phone locking will stop the recording.</li>
+  <li><strong>Record with a black screen.</strong> On iPhone the display cannot be genuinely powered off while the camera runs, so the app stays in the foreground, shows black and sets the brightness to its lowest. The display is dark but still on. Our <a href="record-screen-off">full explanation</a> covers the failure modes: leaving the app, a call or the phone locking will stop the recording.</li>
   <li><strong>Keep recording with the screen off on Android.</strong> Android allows capture inside a foreground service, so recording continues when the screen turns off.</li>
-  <li><strong>Make the phone look idle,</strong> so you can hold it openly without a visible viewfinder pointed at someone. Safety guidance for filming police says to hold the phone openly, not half-hidden.</li>
+  <li><strong>Keep the screen dark,</strong> so you can hold the phone openly without a visible viewfinder pointed at someone. Safety guidance for filming police says to hold the phone openly, not half-hidden.</li>
 </ul>
 <h2>What no app can hide</h2>
 <ul>
-  <li><strong>iPhone:</strong> since iOS 14 a green dot shows while the camera is in use and an orange dot for the microphone. Apps cannot switch them off. At zero brightness they are still drawn, just unlit with the rest of the display.</li>
+  <li><strong>iPhone:</strong> since iOS 14 a green dot shows while the camera is in use and an orange dot for the microphone. Apps cannot switch them off. At the lowest brightness they are dimmer, not gone.</li>
   <li><strong>Android:</strong> Android requires a notification for a foreground service. Witness uses the lowest-importance channel, which suppresses the status-bar icon and sound, and marks it private for the lock screen, but anyone who pulls down the notification shade can see it. On Android 12 and later, secondary sources also report a green privacy dot whenever the camera or microphone is in use.</li>
   <li>Any app that claims <strong>undetectable recording</strong> on a current phone is describing something it cannot do.</li>
 </ul>
@@ -169,7 +169,7 @@
 </div>
 <div class="qa">
   <h3>Can an iPhone record with the screen off?</h3>
-  <p>Not with the display genuinely powered down. An app can stay in the foreground at zero brightness, which looks like a phone that is off. Leaving the app or locking the phone stops the recording.</p>
+  <p>Not with the display genuinely powered down. An app can stay in the foreground with a black view at the lowest brightness, so the display is dark but still on. Leaving the app or locking the phone stops the recording.</p>
 </div>
 <div class="qa">
   <h3>Can Android record with the screen off?</h3>
