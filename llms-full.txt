@@ -2768,16 +2768,32 @@ Written on 27 October 2026. Features and prices change. This is not legal advice
 
 ---
 
-# Apps for recording police, compared honestly by one of the developers
+# Best app to record police encounters? 7 options compared
 URL: https://witnesscamera.com/compare
-
-What else is out there
 
 I built one of these. Here is the honest version anyway.
 
+Short answer. If the risk is losing the phone, choose an app that uploads while you are still filming: Witness on iPhone and Android, or Police Encounter on Android. If you want a lawyer on a video call during a traffic stop, TurnSignl or Attorney Shield. If you will not set up anything in advance, your phone's own camera, started early, beats an app you never opened. I make Witness, so weigh that.
+
 I get asked how Witness compares to the other options often enough that it seemed worth writing down properly, including the parts where mine is not the answer. I have a stake in this, so read it with that in mind, and check the store listings yourself.
 
- What I actually verified. Everything below about other apps comes from their own App Store or Google Play listings, read in August 2026. I have not run any of them through a real encounter, and I am not going to pretend otherwise. If I got something wrong about your app, email me and I will fix it.
+What I actually verified. Everything below about other apps comes from their own App Store or Google Play listings, first read in August 2026 and checked again on 30 December 2026. I have not run any of them through a real encounter, and I am not going to pretend otherwise. If I got something wrong about your app, email me and I will fix it.
+
+App | Phone and price | When the video leaves the phone | Best for
+
+Witness (mine) | iPhone, Android. Free, optional paid features | While filming, about every 15 seconds, to your own storage | A phone that may be taken
+
+Police Encounter | Android. Free tier, then from $6.99 a month | In real time to Google Drive, and to its own servers, says its listing | Front and back camera with alerts to contacts
+
+TurnSignl | iPhone, Android. $6.99 a month or $60 a year | To your personal cloud; the listing does not say if it is during the call | A lawyer at a traffic stop
+
+Attorney Shield | iPhone, Android. Free download, paid plans | The call is recorded and stored; the listing does not say where | A lawyer, with alerts to contacts
+
+Cop Watch | iPhone. $1.99 | Every 45 seconds to iCloud, per its 2020 notes | Little now: final version, 2021
+
+Legal Equalizer | Not found in US App Store or Google Play searches on 30 December 2026 | Could not confirm | Check that you can still get it
+
+Your own camera | Any phone. Free | Usually after you stop | Zero setup
 
 ## The only question that really matters
 
@@ -2787,31 +2803,43 @@ If the answer is "when you press stop," then a phone taken during the encounter 
 
 Almost every guide to filming police tells you to make sure your video is syncing to the cloud. Almost nobody points out that the usual way of doing that has exactly this problem.
 
- Assumes a phone taken at nine minutes. The gap between the 45 second and 15 second rows is real but small; the gap between either of them and the top two rows is the whole argument.
-
 ## Cop Watch Video Recorder
 
 $1.99, 4.0 stars from 34 ratings, by Pelau Imagineering.
 
-This is the closest thing to a direct competitor, and I want to be straight about it: it does continuous upload too. Its listing says the app "uploads your video every 45 seconds," alongside the older behaviour of starting the upload when you stop. So the core idea is not something I invented, and any page telling you otherwise is selling you something.
+For years this was the closest thing to a direct competitor, and it deserves credit: it had continuous upload before mine existed. Its 2020 release notes say the app "uploads your video every 45 seconds." The core idea is not something I invented.
 
-Where it differs: it uploads to iCloud only, so you get whatever iCloud storage you have and no choice of destination. There is no black screen, though it has a Silent Mode so it stops announcing itself out loud. And there is nothing about hashing or timestamps, so you get the video but not a way to prove it is unedited.
+It uploads to iCloud only, so there is no choice of destination, and its listing says nothing about hashing or timestamps.
 
-The thing I would actually weigh: the listing shows version 3.4, last updated 16 August 2021. Five years without an update, across five major iOS releases. That does not mean it is broken. It does mean nobody is fixing it when it breaks.
+What I would weigh now: version 3.4 from 16 August 2021 is the last one. The developer's own notes call it the final release and thank everyone who used it. It is still on sale. That does not mean it is broken on your phone, but nobody will fix it when it breaks.
+
+## Police Encounter (Android)
+
+Free tier, then $6.99 or $14.99 a month. Listing last updated on 24 December 2026, with more than 100 downloads.
+
+On paper this is the nearest to Witness today, so look at it if you use Android. Its listing says one tap on a widget records with the front and back cameras, uploads in real time to a Google Drive folder, keeps a second copy on its own servers for 24 hours on the free tier, and alerts an emergency contact.
+
+What to compare: Witness keeps recordings off my servers (the optional live stream is the exception) and offers more storage choices, plus an independent timestamp. Police Encounter keeps a copy on its own servers, which is a safety net and also a place that can be asked for it. It lists end-to-end encryption only in its $14.99 tier.
 
 ## TurnSignl
 
-Subscription, iOS 15 and up.
+iPhone and Android. $6.99 a month or $60 a year, with a $99 plan that adds immigration matters. Its site says people who qualify can get it at no cost. 4.6 stars from 131 ratings on the App Store.
 
-This is a genuinely different product and honestly the more interesting one. It connects you to a real attorney licensed in your state, live on video, while the stop is happening. The recording is a side effect; the lawyer is the point. In 2026 they added 60-plus languages and support for immigration matters.
+This is a genuinely different product and honestly the more interesting one. It connects you to a real attorney licensed in your state, live on video, while the stop is happening. The recording is a side effect; the lawyer is the point. Its listing offers captions in more than 60 languages.
 
 If what you want is a lawyer, buy this, not mine. I do not offer legal help of any kind and never will. The recording goes to your own cloud, which is fine, but you are paying for the attorney network, and if that is what you need then that is what you should pay for.
 
 The obvious trade: it is a subscription with people on the other end, so it costs real money, and it is oriented around traffic stops rather than protests or raids.
 
+## Attorney Shield
+
+Free download with paid individual and family plans, iPhone and Android. 4.2 stars from 164 ratings on the App Store, and more than 50,000 downloads on Google Play.
+
+The same idea as TurnSignl: one tap starts a video call with a licensed attorney, at any hour, for traffic stops, stops on foot and accidents. Its listing says calls are recorded and stored, trusted contacts get your location, and ending the session needs a PIN. I did not find a price in the listing, so check it before you subscribe.
+
 ## Legal Equalizer
 
-Its listing describes stream-to-cloud recording, sending video to three emergency contacts, and help finding a lawyer. I could not confirm the upload timing from public material, so I am not going to guess at it. Worth a look if the emergency-contact side is your priority.
+In August its listing described stream-to-cloud recording, sending video to three emergency contacts, and help finding a lawyer. On 30 December 2026 I could not find it by searching the US App Store or Google Play. It may have moved or been renamed, so check before you plan around it.
 
 ## Your phone's camera plus iCloud or Google Photos
 
@@ -2831,51 +2859,53 @@ I think everyone should set this up regardless of what else they use. It costs n
 
 ## Where Witness stands
 
-Roughly 15 second pieces instead of 45. Your choice of Google Drive, Dropbox, Nextcloud or WebDAV instead of iCloud only. The screen shows black rather than a dimmed viewfinder. Every piece is SHA-256 hashed on the device and the session manifest gets counter-signed by an independent timestamp authority, so someone can check the footage is unaltered without trusting me. There is no server on my end, so there is no copy of anything to subpoena.
+Roughly 15 second pieces instead of 45. Your choice of Google Drive, Dropbox, Nextcloud or WebDAV instead of iCloud only. The screen shows black rather than a dimmed viewfinder. Every piece is SHA-256 hashed on the device and the session manifest gets counter-signed by an independent timestamp authority, so someone can check the footage is unaltered without trusting me. For recordings there is no server on my end, so there is no copy of anything to subpoena. The exception is the optional Realtime live stream: a relay I run holds the video encrypted for 30 days. I cannot decrypt it, but I could be compelled to hand over the encrypted data.
 
 ### Where it loses
 
- No lawyer. TurnSignl puts a licensed attorney on the line. I put a file in your cloud account. If you are choosing between us for a traffic stop and you can afford it, theirs is the more useful product.
+No lawyer. TurnSignl puts a licensed attorney on the line. I put a file in your cloud account. If you are choosing between us for a traffic stop and you can afford it, theirs is the more useful product.
 
- Nobody is watching. Mobile Justice sent footage to an ACLU affiliate who might act on it. Mine sends footage to you. That is better for privacy and worse if what you wanted was backup from an organisation.
+Nobody is watching. Mobile Justice sent footage to an ACLU affiliate who might act on it. Mine sends footage to you. That is better for privacy and worse if what you wanted was backup from an organisation.
 
- Now on Android too, but new there. Witness Camera is on Google Play for Android 11 and later. This comparison is about iPhone apps. The Android version behaves the same where the platform allows, but Android shows a notification while recording that cannot be fully hidden, and its dual-camera mode is capped at 720p per camera. It has a much shorter track record than the iPhone version.
+Now on Android too, but new there. Witness Camera is on Google Play for Android 11 and later. The Android version behaves the same where the platform allows, but Android shows a notification while recording that cannot be fully hidden, and its dual-camera mode is capped at 720p per camera. It has a much shorter track record than the iPhone version.
 
- It needs setting up first. Not connected to a storage account, it saves nothing. Every app here works on the day; mine punishes you harder for skipping the five minutes beforehand.
+It needs setting up first. Not connected to a storage account, it saves nothing. Every app here works on the day; mine punishes you harder for skipping the five minutes beforehand.
 
- Two ratings. Cop Watch has 34 and years of history. I have almost none. That is a real reason to be cautious and I would rather say it than have you discover it.
+Very few ratings. On 30 December 2026 the US App Store showed 3.7 stars from 6 ratings. TurnSignl has 131. That is a real reason to be cautious and I would rather say it than have you discover it.
 
 ## Apps and tools used at protests in Europe
 
 This section covers what people use at demonstrations in Europe, including the student and school protests of autumn 2026. Everything below comes from each project's own website or store listing, read on 26 October 2026. I have not run any of them through a real encounter, and I have a stake in this comparison, so check the sources yourself.
 
- - Urgence Violences Policières (UVP). Free, aimed at filming police violence in France, with a French collective behind it. Its listing says footage is filmed and stored on the collective's servers, it is rated 18+, and the latest version shown on its US listing is 1.4 from May 2020. The difference that matters: your footage goes to a third party's servers, not your own storage, and the listing shows no updates for years.
+- Urgence Violences Policières (UVP). Free, aimed at filming police violence in France, with a French collective behind it. Its listing says footage is filmed and stored on the collective's servers, it is rated 18+, and the latest version shown on its US listing is 1.4 from May 2020. The difference that matters: your footage goes to a third party's servers, not your own storage, and the listing shows no updates for years.
 
- - Tella (Horizontal, a US nonprofit). Free and open source, for Android and iOS. It encrypts files as they are captured, hides them from the gallery, can disguise the app, and can share to Tella Web, Uwazi, ODK, Google Drive, Dropbox and Nextcloud. Its site says files can be submitted when you have a reliable connection and does not describe upload during recording. Where it wins: encryption and concealment for people at real risk.
+- Tella (Horizontal, a US nonprofit). Free and open source, for Android and iOS. It encrypts files as they are captured, hides them from the gallery, can disguise the app, and can share to Tella Web, Uwazi, ODK, Google Drive, Dropbox and Nextcloud. Its site says files can be submitted when you have a reliable connection and does not describe upload during recording. Where it wins: encryption and concealment for people at real risk.
 
- - ProofMode (Guardian Project, WITNESS and partners). A free, open-source Capture app for Android and iOS built around provenance. Its site does not say whether it uploads while you record. Where it wins: verification attached to a camera app you already like.
+- ProofMode (Guardian Project, WITNESS and partners). A free, open-source Capture app for Android and iOS built around provenance. Its site does not say whether it uploads while you record. Where it wins: verification attached to a camera app you already like.
 
- - eyeWitness to Atrocities (a UK charity). Captures video with metadata and sends it into a chain of custody for legal use. It is built for documenting international crimes, and its site lists it on Google Play. It is not an everyday protest tool, and the footage is sent to the charity, which compiles it for investigators.
+- eyeWitness to Atrocities (a UK charity). Captures video with metadata and sends it into a chain of custody for legal use. It is built for documenting international crimes, and its site lists it on Google Play. It is not an everyday protest tool, and the footage is sent to the charity, which compiles it for investigators.
 
- - Signal. Not a recorder, but several protest-filming guides, including those of Go Film The Police and Index, recommend sending footage promptly to a trusted contact through it.
+- Signal. Not a recorder, but several protest-filming guides, including those of Go Film The Police and Index, recommend sending footage promptly to a trusted contact through it.
 
 As far as their own descriptions say, none of these sends your private footage to your own storage in pieces while you are still recording. That is the one thing Witness does differently. Each of the others does something Witness does not.
 
- - If you are at real risk and need encryption and concealment, Tella is built for that and Witness is not.
+- If you are at real risk and need encryption and concealment, Tella is built for that and Witness is not.
 
- - If you want verification on a camera app you already use, ProofMode.
+- If you want verification on a camera app you already use, ProofMode.
 
- - If you are documenting international crimes for a legal process, eyeWitness.
+- If you are documenting international crimes for a legal process, eyeWitness.
 
- - If you want footage in your own cloud account while you are still filming, Witness. It records with the screen black and uploads every 15 seconds, and the hashes and time-stamp can be checked by anyone.
+- If you want footage in your own cloud account while you are still filming, Witness. It records with the screen black and uploads every 15 seconds, and the hashes and time-stamp can be checked by anyone.
 
 Two cautions that apply to Witness here. It always records sound, which matters under German law (German legal page). And it can record your location if you allow it, which some guides advise against. See Filming the police at student protests across Europe for where guides differ.
+
+Looking for something to wear? Phone or real body camera compares the two.
 
 ## What I would actually tell a friend
 
 Set up the Siri shortcut today, because it takes two minutes and costs nothing.
 
-If you are documenting anything where the phone might be taken, protests, raids, anything with a crowd, use something that uploads during the recording. Mine or Cop Watch, but check whether Cop Watch still works on your iOS version before you rely on it.
+If you are documenting anything where the phone might be taken, protests, raids, anything with a crowd, use something that uploads during the recording. That means mine, or Police Encounter if you are on Android and like its alerts. Try it at home first, with the phone in airplane mode for a minute, so you know what happens without a signal.
 
 If you drive a lot and worry about traffic stops specifically, and money is not the constraint, TurnSignl solves a problem none of the rest of us touch.
 
@@ -2883,11 +2913,29 @@ If what you actually want is a wider kit rather than this one category, the roun
 
 And if you are a legal observer or a journalist and the footage may end up contested, you want the hashing and timestamps, because "that video was edited" is the argument you will actually face.
 
- Get Witness for Free
- Get it on Google Play
- Questions about the law
+## Questions
 
-Prices, ratings and features read from public store listings in August 2026 and they change. Nothing here is legal advice.
+### What is the best app to record police encounters?
+
+It depends on what you fear most. For losing the phone, pick an app that uploads while you film, such as Witness (iPhone and Android) or Police Encounter (Android). For a lawyer on the line at a traffic stop, TurnSignl or Attorney Shield. If you will not set anything up, use your phone's camera and start early.
+
+### Is there a free app to record police?
+
+Yes. Witness records and uploads to your own cloud storage for free. Police Encounter has a free tier on Android. Your phone's own camera is free too, but it usually uploads only after you stop.
+
+### Does Cop Watch still work?
+
+It is still on the App Store for $1.99, but its last version is from August 2021 and the developer's own notes call it the final release. Test it on your phone before you rely on it.
+
+### What happened to the ACLU Mobile Justice app?
+
+It was closed. There is a separate page on what to use instead.
+
+### Can police delete a video that has already uploaded?
+
+Deleting it from the phone does not delete the uploaded copy. Someone holding your unlocked phone might still reach the storage account, so use a passcode and do not hand it over unlocked.
+
+First written in August 2026, updated on 30 December 2026. Prices, ratings and features come from public store listings and company sites, and they change. Nothing here is legal advice.
 
 ---
 
