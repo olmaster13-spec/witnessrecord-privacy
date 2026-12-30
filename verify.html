@@ -224,6 +224,8 @@ certutil -hashfile recording_rear.mp4 SHA256   # Windows</code></pre>
   <li>Absence of a manifest or token means the material is unverified by these means, not that it is false.</li>
 </ul>
 
+<p>These checks do not show how a video was made. For that question, see <a href="how-to-prove-a-video-is-not-ai">How to prove a video is not AI</a>.</p>
+
 <h2>The instructions shipped with the footage</h2>
 <p>Every manifest carries its own verification note, so the method travels with the evidence even if this page does not:</p>
 <blockquote class="card"><p>This manifest is counter-signed by an independent RFC 3161 time-stamp authority, proving it existed unmodified before the time in the accompanying .tsr file. Because every chunk's SHA-256 is listed above, that proof extends to the footage itself. To verify: <code>openssl ts -verify -data &lt;this file&gt; -in &lt;timestampFileName&gt; -CAfile &lt;authority CA cert&gt;</code>. Any edit to this manifest, or to any file whose hash it lists, breaks the check.</p></blockquote>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to prove a video is not AI: what works, what does not</title>
+<meta name="description" content="No single test proves a video is real. What helps: the original file, an early independent timestamp, signed camera data and witnesses. What detectors can't do.">
+<link rel="canonical" href="https://witnesscamera.com/how-to-prove-a-video-is-not-ai">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/app-icon.webp" type="image/webp">
+<link rel="apple-touch-icon" href="img/app-icon.png">
+<meta name="theme-color" content="#08080a">
+<meta name="apple-itunes-app" content="app-id=6800375426">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Witness Camera">
+<meta property="og:title" content="How to prove a video is not AI: what works, what does not">
+<meta property="og:description" content="No single test proves a video is real. What helps: the original file, an early independent timestamp, signed camera data and witnesses. What detectors can't do.">
+<meta property="og:url" content="https://witnesscamera.com/how-to-prove-a-video-is-not-ai">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://witnesscamera.com/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://witnesscamera.com/img/og-card.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to prove a video is not AI: what works, what does not",
+      "description": "No single test proves a video is real. What helps: the original file, an early independent timestamp, signed camera data and witnesses. What detectors can't do.",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://witnesscamera.com/#org"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://witnesscamera.com/#org"
+      },
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://witnesscamera.com/how-to-prove-a-video-is-not-ai"
+      },
+      "image": "https://witnesscamera.com/img/og-card.png"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you prove a video is not AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not with one test. The strongest case combines the untouched original file, an early independent timestamp, other footage of the same event and the person who filmed it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are AI video detectors accurate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They give a probability, and they are less reliable on compressed copies. A score is a reason to look closer, not proof in either direction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a timestamp prove a video is real?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It proves that the file existed by a certain time and has not changed since. That limits when it could have been faked, not whether it was."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do iPhone videos have Content Credentials?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A December 2026 overview says the iPhone camera does not add C2PA Content Credentials. That can change, so check Apple's current information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a real video have no Content Credentials?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because most cameras do not add them, and most apps remove them on upload. Missing credentials are not a sign of AI."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://witnesscamera.com/#org",
+      "name": "Witness Camera",
+      "url": "https://witnesscamera.com/",
+      "email": "athingby@gmail.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://witnesscamera.com/img/app-icon.png"
+      },
+      "alternateName": [
+        "Witness",
+        "Witness: Camera Beyond Reach",
+        "Witness Camera app"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/us/app/witness-camera-beyond-reach/id6800375426",
+        "https://play.google.com/store/apps/details?id=com.witnessrecord.app",
+        "https://github.com/witness-camera"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/witness-mark.webp" alt="" width="26" height="26">Witness Camera</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="./">Overview</a>
+      <a href="witness-for-professionals">Witness Pro</a>
+      <a href="how-it-works">How it works</a>
+      <a href="field-guide">Field guide</a>
+      <a href="verify">Verify</a>
+      <a href="faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap narrow prose">
+<h1>How to prove a video is not AI</h1>
+<p class="tagline">No button does it. An untouched original and an early record come closest.</p>
+
+<p class="lede">You filmed something real and somebody says it is AI. Or you were sent a clip and want to know. This page covers both, and says plainly where the proof runs out, including for the app I make. Written by the developer of Witness Camera, so read it with that in mind; where another approach is better, it says so.</p>
+
+<div class="note">
+  <p><strong>Short answer.</strong> You cannot prove it with one test. What persuades people is several things that agree: the original file straight from the phone, a record of its hash made at the time and stamped by someone independent, signed camera data if your phone adds it, other footage of the same event, and a person who says, "I filmed this." AI detectors give a guess, not proof. A timestamp shows when a file existed, not that it is real.</p>
+</div>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Evidence</th><th>What it shows</th><th>What it does not show</th></tr></thead>
+  <tbody>
+    <tr><td>Original file from the phone</td><td>Details that copies lose</td><td>That nobody staged the scene</td></tr>
+    <tr><td>Hash and independent timestamp</td><td>The file existed by that time and has not changed since</td><td>How the file was made</td></tr>
+    <tr><td>Content Credentials</td><td>Which camera or app signed it, if the signature checks out</td><td>Anything, when they are missing</td></tr>
+    <tr><td>AI detector</td><td>A probability</td><td>Proof, either way</td></tr>
+    <tr><td>Other videos and witnesses</td><td>The event happened</td><td>That your file was never edited</td></tr>
+    <tr><td>The person who filmed</td><td>Someone answers for it</td><td>Nothing, if nobody believes them</td></tr>
+  </tbody>
+</table>
+</div>
+<h2>If you filmed it: do this now</h2>
+<ol>
+  <li><strong>Keep the original.</strong> Do not trim it, add captions or save over it. Work on a copy.</li>
+  <li><strong>Do not send it through a chat app as the only copy.</strong> Messaging apps and social networks re-compress video, which removes data and changes the file. Share a link to the original.</li>
+  <li><strong>Make a hash today.</strong> <a href="hash-stamp-video-footage">How to hash a video</a> takes one command. It lets you show later that nothing changed after today.</li>
+  <li><strong>Get the hash stamped by someone else.</strong> <a href="trusted-timestamp-video-rfc-3161">A trusted timestamp</a> is a signed statement from an independent service.</li>
+  <li><strong>Write down</strong> who filmed, on which phone, where, when, and who has held the file since. <a href="video-chain-of-custody-log">A custody log</a> has a form for it.</li>
+  <li><strong>Look for others.</strong> A second phone, a shop camera, a doorbell. Two independent angles of one event are hard to fake together.</li>
+</ol>
+<h2>Why early beats clever</h2>
+<p>Suppose an event happens at 6 pm and your file's hash is stamped at 6:20 pm. Anyone who claims it is a fake now has to say it was generated in twenty minutes, with the right weather, the right street and the right people, and that it matches everyone else's footage. That is not impossible. It is a much weaker accusation than one about a file that first appeared a week later.</p>
+<p>This is the honest value of a timestamp. It does not say the video is real. It shrinks the time in which somebody could have made it up.</p>
+<h2>Content Credentials: a signature from the camera</h2>
+<p>Content Credentials, built on a standard called C2PA, are signed data attached to a file. They can say which camera took it and what was edited. You can check a file on the <a href="https://contentcredentials.org/verify">official verify page</a>. Support on phones is still patchy:</p>
+<ul>
+  <li><strong>Google Pixel.</strong> The Pixel 10 and 11 sign photos by default. <a href="https://c2paviewer.com/supported-devices">One list of supported devices</a> says video followed in July 2026, and that Pixel 8 and 9 were added too, with less certainty.</li>
+  <li><strong>Samsung Galaxy.</strong> The same list has credentials for images changed with Samsung's AI tools, not for ordinary video.</li>
+  <li><strong>iPhone.</strong> <a href="https://www.lumethic.com/en/articles/smartphones-c2pa-content-credentials">A December 2026 overview</a> says the iPhone camera does not add C2PA credentials, and that the iPhone 18 Pro has a separate Apple system instead.</li>
+</ul>
+<p>Two warnings. Most uploads and conversions strip the data, so its absence tells you almost nothing: nearly every real video ever made has none. And a valid signature tells you where a file came from, not whether the scene in front of the lens was honest. Someone can film a screen.</p>
+<h2>Do AI detectors work?</h2>
+<p>Treat the result as a reason to look closer. Detectors return a score, they are weaker on compressed clips, and new generators appear faster than detectors are updated. They also flag real videos. If someone sends you a screenshot saying "92% AI", ask which file they tested. It was probably a copy from social media.</p>
+<h2>If you are the one checking a video</h2>
+<ol>
+  <li>Find the earliest copy. Search for still frames and compare upload times.</li>
+  <li>Ask the person who posted it for the original file, and ask what happened just before and just after.</li>
+  <li>Match the place: signs, buildings, shadows, weather on that day.</li>
+  <li>Look for a second source that does not depend on the first.</li>
+  <li>Check Content Credentials if the file has them.</li>
+  <li>Watch hands, text, reflections and people passing behind each other. Mistakes there suggest AI. A clean result proves nothing.</li>
+</ol>
+<p>If you cannot settle it, say that. "Unverified" is an honest answer.</p>
+<h2>What a US court asks</h2>
+<p>Less than people expect, at first. <a href="https://www.law.cornell.edu/rules/fre/rule_901">Federal Rule of Evidence 901</a> asks for enough evidence to support a finding that the item is what you say it is. The first example it lists is a witness with knowledge. Often that is the person who filmed, saying so. The other side can then attack it, and the judge or jury decides what it is worth.</p>
+<p>A special rule for deepfakes, 901(c), has been drafted. In May 2026 the federal committee <a href="https://www.redgravellp.com/publication/machine-generated-evidence--rules-advisory-committee-hits-pause-to-consider-significant-revisions-to-proposed-federal-rule-of-evidence-707-addressing-evidence-generated-by-artificial-intelligence">held it back for more study</a> together with a rule on AI evidence, with a meeting planned for October 2026. I found nothing showing that either was adopted. State courts have their own rules.</p>
+<h2>What Witness adds, and what it cannot</h2>
+<p>Witness Camera makes the early record without you having to think about it. It hashes each piece of about 15 seconds on the phone, lists the hashes with times and locations in a manifest, and at the end gets the manifest stamped by an independent authority. Anyone can <a href="verify">check the files</a> without the app.</p>
+<ul>
+  <li>It shows that the file existed by the stamped time and has not changed since.</li>
+  <li>It does <strong>not</strong> prove that the video is not AI, or that the scene was real.</li>
+  <li>It does not add Content Credentials.</li>
+  <li>An imported video is stamped from the moment of import, not from when it was filmed.</li>
+  <li>Without a connection at the end there may be no stamp, only the hashes.</li>
+</ul>
+<p>If you have a Pixel with signed video and only need that, its own camera may serve you better. If you fear losing the phone, the copy that leaves while you film matters more.</p>
+<h2>Sources</h2>
+<ul>
+  <li><a href="https://c2pa.org/faqs/">C2PA, frequently asked questions</a>.</li>
+  <li><a href="https://c2paviewer.com/supported-devices">C2PA Viewer, supported devices</a>. An independent list, partly based on user reports.</li>
+  <li><a href="https://www.lumethic.com/en/articles/smartphones-c2pa-content-credentials">Lumethic, which phones sign photos in 2026</a>, updated 26 December 2026. The company sells a verification product.</li>
+  <li><a href="https://www.law.cornell.edu/rules/fre/rule_901">Federal Rule of Evidence 901</a>.</li>
+  <li><a href="https://www.redgravellp.com/publication/machine-generated-evidence--rules-advisory-committee-hits-pause-to-consider-significant-revisions-to-proposed-federal-rule-of-evidence-707-addressing-evidence-generated-by-artificial-intelligence">Redgrave LLP on proposed Rules 707 and 901(c)</a>, July 2026.</li>
+</ul>
+
+<h2>Questions</h2>
+<div class="qa">
+  <h3>Can you prove a video is not AI?</h3>
+  <p>Not with one test. The strongest case combines the untouched original file, an early independent timestamp, other footage of the same event and the person who filmed it.</p>
+</div>
+<div class="qa">
+  <h3>Are AI video detectors accurate?</h3>
+  <p>They give a probability, and they are less reliable on compressed copies. A score is a reason to look closer, not proof in either direction.</p>
+</div>
+<div class="qa">
+  <h3>Does a timestamp prove a video is real?</h3>
+  <p>No. It proves that the file existed by a certain time and has not changed since. That limits when it could have been faked, not whether it was.</p>
+</div>
+<div class="qa">
+  <h3>Do iPhone videos have Content Credentials?</h3>
+  <p>A December 2026 overview says the iPhone camera does not add C2PA Content Credentials. That can change, so check Apple's current information.</p>
+</div>
+<div class="qa">
+  <h3>Why does a real video have no Content Credentials?</h3>
+  <p>Because most cameras do not add them, and most apps remove them on upload. Missing credentials are not a sign of AI.</p>
+</div>
+
+<h2>Try it free</h2>
+<p>Set it up and test it at home before you need it. The free app includes black-screen recording, upload while recording and a verifiable record of each recording.</p>
+<div class="actions" style="margin:22px 0 8px">
+  <a class="btn btn-primary" href="https://apps.apple.com/us/app/witness-camera-beyond-reach/id6800375426"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Get Witness Camera for Free</a>
+  <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.witnessrecord.app"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3.2v17.6a.8.8 0 0 0 1.2.7l14.4-8.8a.8.8 0 0 0 0-1.4L6.2 2.5A.8.8 0 0 0 5 3.2z"/></svg>Get it on Google Play</a>
+</div>
+
+<h2>Related guides</h2>
+<ul>
+  <li><a href="hash-stamp-video-footage">How to hash video footage</a></li>
+  <li><a href="trusted-timestamp-video-rfc-3161">Trusted timestamps for video</a></li>
+  <li><a href="video-chain-of-custody-log">Chain of custody log for video</a></li>
+  <li><a href="verify">Verify a Witness recording</a></li>
+  <li><a href="verifying-witness-footage-for-newsrooms">For newsrooms: verify footage in ten minutes</a></li>
+</ul>
+<p class="muted">Written on 30 December 2026 by the developer of Witness Camera. General information, not legal advice. Laws and policies change; a local lawyer can answer for your situation.</p>
+</article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="./" style="margin-bottom:10px"><img src="img/witness-mark.webp" alt="" width="26" height="26">Witness Camera</a>
+        <div class="muted">Document encounters. Preserve the footage.</div>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="witness-app">Which Witness app?</a>
+        <a href="witness-app-download">Witness app download</a>
+        <a href="witness-record">About Witness Camera</a>
+        <a href="who-made-this">Who made it</a>
+        <a href="filming-the-police-in-europe">Filming police in Europe</a>
+        <a href="how-to-film-police">How to film police</a>
+        <a href="how-to-record-police">Recording safely</a>
+        <a href="filming-police-protest">Filming at a protest</a>
+        <a href="filming-police-student-protests-europe">Student protests in Europe</a>
+        <a href="can-police-delete-your-video">Can they take your phone?</a>
+        <a href="recording-law">Recording law</a>
+        <a href="how-to-film-ice">How to film ICE</a>
+        <a href="recording-ice">Recognising ICE</a>
+        <a href="ice-at-your-door">ICE at your door</a>
+        <a href="record-screen-off">Recording screen-off</a>
+        <a href="best-apps-journalists-filmmakers">Apps for journalists</a>
+        <a href="compare">Compare apps</a>
+        <a href="mobile-justice-alternative">Mobile Justice alternative</a>
+        <a href="how-it-works">How it works</a>
+        <a href="field-guide">Field guide</a>
+        <a href="verify">Verify footage</a>
+        <a href="witness-for-professionals">Witness for Professionals</a>
+        <a href="faq">FAQ</a>
+        <a href="privacy">Privacy</a>
+      </nav>
+    </div>
+    <p class="foot-note">iPhone: iOS 17 and later. Android: 11 and later. Questions, bug reports, or enquiries from newsrooms and legal teams: <a href="mailto:athingby@gmail.com">athingby@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
