@@ -40,7 +40,7 @@
       "description": "Sekretesspolicy för Witness Camera. För inspelningar har appen ingen server: video, ljud och plats går från din enhet direkt till det molnlagringskonto du väljer, och utvecklaren behåller ingen kopia. Den valfria Realtime-livesändningen är undantaget och beskrivs nedan.",
       "inLanguage": "sv",
       "datePublished": "2026-07-16",
-      "dateModified": "2026-09-15",
+      "dateModified": "2026-12-30",
       "author": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "publisher": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://witnesscamera.com/sv/privacy" }
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Witness sekretesspolicy</h1>
-<p class="updated">Senast uppdaterad: 13 december 2026</p>
+<p class="updated">Senast uppdaterad: 30 december 2026</p>
 <p class="lang-switch">Finns även på:
 <a href="https://witnesscamera.com/privacy">English</a><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -110,7 +110,7 @@
 <div class="summary">
 <ul>
   <li>Witness har ingen server för dina inspelningar. Video och ljud går till ditt molnkonto, inte till en backend som utvecklaren driver. Det enda undantaget är den valfria Witness Realtime-livesändningen, som beskrivs nedan.</li>
-  <li>Video, ljud, plats och händelseloggar som appen spelar in går <strong>direkt från din enhet till det molnlagringskonto du väljer</strong> — Google Drive, Dropbox, eller en WebDAV-server som Nextcloud som du själv tillhandahåller — och ingen annanstans.</li>
+  <li>Video, ljud, plats och händelseloggar som appen spelar in går <strong>direkt från din enhet till det molnlagringskonto du väljer</strong> — Google Drive, Dropbox, eller en WebDAV-server som Nextcloud som du själv tillhandahåller — och ingen annanstans. De få andra ställen dit din plats kan komma anges under "Platsdata".</li>
   <li>Utvecklaren av Witness kan aldrig se, komma åt eller ta emot dina inspelningar, din plats, eller andra data i ditt molnkonto. En Realtime-sändning når utvecklarens relay bara krypterad, och utvecklaren kan inte dekryptera den.</li>
   <li>Witness Realtime är den enda funktion som skickar video till en server som utvecklaren driver. Den sänder när du slår på LIVE, väljer ett Realtime-läge i Inställningar eller startar en inspelning från Action-knappen, en widget, Siri eller låsskärmen.</li>
   <li>Oavsett vilken leverantör du väljer begär appen bara den mest begränsade åtkomst som leverantören erbjuder, avgränsad till en mapp som appen själv skapar. Den kan inte läsa, lista eller ändra någon annan fil i ditt konto.</li>
@@ -129,7 +129,7 @@
 <tr><td>Livesändning (Witness Realtime), om den används</td><td>Låter personer du väljer titta live medan du spelar in, och låter relayn kontrollera din prenumeration eller dina gratisminuter</td><td>Skickas till utvecklarens relay: video och ljud krypterade på din enhet i bitar om 2 sekunder, med varje bits storlek, hash, enhetstid och signatur, plus en kontoidentifierare. Sparas i 30 dagar och raderas sedan. Din plats skickas inte.</td></tr>
 </table>
 
-<p>Appen samlar inte in analysdata, använder inga annons- eller spårnings-SDK:er, och skickar, förutom den valfria Realtime-livesändningen som beskrivs nedan, inga data till utvecklaren. De enda tredje parter som kontaktas är den molnlagringsleverantör du ansluter, enbart i syfte att ladda upp filer till ditt eget konto där, samt en tidsstämpelmyndighet, som inte tar emot något annat än en kryptografisk hash (se nedan). Om du använder Realtime är även Cloudflare, som värdar relayn och skickar dess e-post, och Apple, som bekräftar din prenumeration, inblandade.</p>
+<p>Appen samlar inte in analysdata, använder inga annons- eller spårnings-SDK:er, och skickar, förutom den valfria Realtime-livesändningen som beskrivs nedan, inga data till utvecklaren. De enda tredje parter som kontaktas är den molnlagringsleverantör du ansluter, enbart i syfte att ladda upp filer till ditt eget konto där, samt en tidsstämpelmyndighet, som inte tar emot något annat än en kryptografisk hash (se nedan). Om du använder Realtime är även Cloudflare, som värdar relayn och skickar dess e-post, och Apple, som bekräftar din prenumeration, inblandade. De få andra ställen dit din plats kan komma anges under "Platsdata".</p>
 
 <h2>Åtkomst till molnlagring</h2>
 <p>Witness stöder tre typer av lagringskonton, och du väljer ett när du ansluter appen:</p>
@@ -167,7 +167,15 @@
 <p>Om iCloud-foton är aktiverat på din enhet synkroniserar Apple dessa inspelningar till ditt iCloud-konto som alla andra videor i ditt bibliotek, enligt <a href="https://www.apple.com/legal/privacy/">Apples sekretesspolicy</a>. Du kan stänga av foto-säkerhetskopieringen i appens inställningar och fortfarande ladda upp till ditt molnlagringskonto, och du kan när som helst ta bort sparade inspelningar från ditt Foto-bibliotek.</p>
 
 <h2>Platsdata</h2>
-<p>Witness begär platsåtkomst "Vid användning av appen". Inspelning sker med skärmen nedbländad till noll men med appen genuint i förgrunden, så denna nivå av åtkomst är tillräcklig och appen begär inte platsåtkomst i bakgrunden. Platsen används enbart för att tidsstämpla och geotagga inspelningar för bevissyften. Den används inte för något annat syfte, delas inte med någon tredje part, och används inte för att spåra dig utanför aktiva inspelningssessioner.</p>
+<p>Witness begär platsåtkomst "Vid användning av appen". Inspelning sker med skärmen nedbländad till noll men med appen genuint i förgrunden, så denna nivå av åtkomst är tillräcklig och appen begär inte platsåtkomst i bakgrunden.</p>
+<p>Platsen används för att visa var dina inspelningar, och de foton och ljudanteckningar du skapar i appen, gjordes. Om du trycker på nödlarmsknappen används den också för att lägga in en kartlänk till din position i meddelandet till dina nödkontakter, som du själv granskar och skickar. Appen följer din plats bara medan du spelar in; för ett foto, en ljudanteckning eller ett larm hämtar den en enda avläsning.</p>
+<p>Utvecklaren får aldrig din plats i en form som utvecklaren kan läsa. Den kan nå andra på dessa sätt:</p>
+<ul>
+  <li><strong>I dina filer.</strong> Inspelningar som laddas upp till ditt molnlagringskonto innehåller platsen, så nödkontakter med åtkomst till en inspelnings mapp, och alla andra du delar den med, kan se den. Om tidsstämpeln i videon är på syns koordinaterna också i bilden, även i en livesändning.</li>
+  <li><strong>I ett larm du skickar.</strong> Kontakterna du skickar det till får kartlänken via din egen meddelande- eller e-posttjänst.</li>
+  <li><strong>För att slå upp ett platsnamn.</strong> Appen skickar koordinaterna till telefonens inbyggda uppslagstjänst (Apples på iPhone, oftast Googles på Android) för att få platsnamnet som används i namnet på inspelningens mapp.</li>
+</ul>
+<p>Din plats säljs aldrig och används aldrig för reklam eller analys.</p>
 
 <h2>Lagring och radering av data</h2>
 <p>Det här avsnittet gäller inspelningar i ditt molnkonto. Sändningar från Witness Realtime är annorlunda: relayn sparar dem i 30 dagar och raderar dem sedan, som beskrivs under Witness Realtime.</p>

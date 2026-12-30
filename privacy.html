@@ -40,7 +40,7 @@
       "description": "Privacy policy for Witness Camera. For recordings the app has no server: video, audio and location go from your device directly to the cloud storage account you choose, and the developer holds no copy. The optional Realtime live stream is the exception, described below.",
       "inLanguage": "en",
       "datePublished": "2026-07-16",
-      "dateModified": "2026-09-15",
+      "dateModified": "2026-12-30",
       "author": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "publisher": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://witnesscamera.com/privacy" }
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Witness Privacy Policy</h1>
-<p class="updated">Last updated: December 13, 2026</p>
+<p class="updated">Last updated: December 30, 2026</p>
 <p class="lang-switch">Also available in:
 <strong>English</strong><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -110,7 +110,7 @@
 <div class="summary">
 <ul>
   <li>Witness has no server for your recordings. Video and audio go to your cloud account, not to a backend operated by the developer. The one exception is the optional Witness Realtime live stream, described below.</li>
-  <li>Video, audio, location, and event logs the app records go <strong>directly from your device to the cloud storage account you choose</strong> — Google Drive, Dropbox, or a WebDAV server such as Nextcloud that you provide — nowhere else.</li>
+  <li>Video, audio, location, and event logs the app records go <strong>directly from your device to the cloud storage account you choose</strong> — Google Drive, Dropbox, or a WebDAV server such as Nextcloud that you provide — nowhere else. The few other places your location can go are listed under "Location data".</li>
   <li>The developer of Witness cannot see, access, or receive your recordings, your location, or your cloud account's other data at any point. A Realtime stream reaches the developer's relay only in encrypted form, which the developer cannot decrypt.</li>
   <li>Witness Realtime is the only feature that sends video to a server of the developer's. It streams when you switch LIVE on, choose a Realtime mode in Settings, or start a recording from the Action button, a widget, Siri or the lock screen.</li>
   <li>Whichever provider you choose, the app requests only the most restricted access that provider offers, confined to a folder the app itself creates. It cannot read, list, or modify any other file in your account.</li>
@@ -129,7 +129,7 @@
 <tr><td>Live stream (Witness Realtime), if used</td><td>Lets people you choose watch while you record, and lets the relay check your subscription or free minutes</td><td>Sent to the developer's relay: video and audio encrypted on your device in 2 second pieces, with each piece's size, hash, device time and signature, plus an account identifier. Kept for 30 days, then deleted. Your location is not sent.</td></tr>
 </table>
 
-<p>The app does not collect analytics, does not use advertising or tracking SDKs, and, apart from the optional Realtime live stream described below, does not transmit any data to the developer. The only third parties contacted are whichever cloud storage provider you connect, for the sole purpose of uploading files to your own account there, and a time-stamp authority, which receives nothing but a cryptographic hash (see below). If you use Realtime, the relay also involves Cloudflare, which hosts it and sends its emails, and Apple, which confirms your subscription.</p>
+<p>The app does not collect analytics, does not use advertising or tracking SDKs, and, apart from the optional Realtime live stream described below, does not transmit any data to the developer. The only third parties contacted are whichever cloud storage provider you connect, for the sole purpose of uploading files to your own account there, and a time-stamp authority, which receives nothing but a cryptographic hash (see below). If you use Realtime, the relay also involves Cloudflare, which hosts it and sends its emails, and Apple, which confirms your subscription. The few other places your location can go are listed under "Location data".</p>
 
 <h2>Cloud storage access</h2>
 <p>Witness supports three kinds of storage account, and you choose one when you connect the app:</p>
@@ -167,7 +167,15 @@
 <p>If you have iCloud Photos enabled on your device, Apple will sync these recordings to your iCloud account like any other video in your library, subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. You can turn off the Photos backup in the app's settings while still uploading to your cloud storage account, and you can delete saved recordings from your Photos library at any time.</p>
 
 <h2>Location data</h2>
-<p>Witness requests "While Using the App" location access. Recording runs with the display dimmed to zero brightness but the app genuinely in the foreground, so this level of access is sufficient and the app does not ask for background location. Location is used exclusively to timestamp and geotag recordings for evidentiary purposes. It is not used for any other purpose, is not shared with any third party, and is not used to track you outside of active recording sessions.</p>
+<p>Witness requests "While Using the App" location access. Recording runs with the display dimmed to zero brightness but the app genuinely in the foreground, so this level of access is sufficient and the app does not ask for background location.</p>
+<p>Location is used to mark where your recordings, and the photos and audio notes you make in the app, were made. If you tap the emergency alert button, it is also used to put a map link to your position in the message to your emergency contacts, which you review and send yourself. The app follows your location only while you are recording; for a photo, an audio note or an alert it asks for a single reading.</p>
+<p>The developer never receives your location in a form the developer can read. It can reach others in these ways:</p>
+<ul>
+  <li><strong>In your files.</strong> Recordings uploaded to your cloud storage account carry the location, so emergency contacts with access to a recording's folder, and anyone else you share it with, can see it. If the on-video timestamp is on, the coordinates are also visible in the picture, including in a live stream.</li>
+  <li><strong>In an alert you send.</strong> The contacts you send it to receive the map link, through your own messaging or email service.</li>
+  <li><strong>To look up a place name.</strong> The app sends the coordinates to your phone's built-in lookup service (Apple's on iPhone, usually Google's on Android) to get the place name used in the name of the recording's folder.</li>
+</ul>
+<p>Your location is never sold and never used for advertising or analytics.</p>
 
 <h2>Data retention and deletion</h2>
 <p>This section is about recordings in your cloud account. Witness Realtime streams are different: the relay keeps them for 30 days and then deletes them, as described under Witness Realtime.</p>

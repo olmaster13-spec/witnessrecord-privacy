@@ -40,7 +40,7 @@
       "description": "Informativa sulla privacy di Witness Camera. Per le registrazioni l'app non ha un server: video, audio e posizione vanno dal tuo dispositivo direttamente all'account di archiviazione cloud che scegli, e lo sviluppatore non conserva alcuna copia. La diretta facoltativa di Realtime è l'eccezione ed è descritta più sotto.",
       "inLanguage": "it",
       "datePublished": "2026-07-16",
-      "dateModified": "2026-09-15",
+      "dateModified": "2026-12-30",
       "author": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "publisher": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://witnesscamera.com/it/privacy" }
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Informativa sulla privacy di Witness</h1>
-<p class="updated">Ultimo aggiornamento: 13 dicembre 2026</p>
+<p class="updated">Ultimo aggiornamento: 30 dicembre 2026</p>
 <p class="lang-switch">Disponibile anche in:
 <a href="https://witnesscamera.com/privacy">English</a><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -110,7 +110,7 @@
 <div class="summary">
 <ul>
   <li>Witness non ha un server per le tue registrazioni. Video e audio vanno al tuo account cloud, non a un backend gestito dallo sviluppatore. L'unica eccezione è la diretta facoltativa di Witness Realtime, descritta più sotto.</li>
-  <li>Video, audio, posizione e i registri degli eventi che l'app registra vanno <strong>direttamente dal tuo dispositivo all'account di archiviazione cloud che scegli</strong> — Google Drive, Dropbox, oppure un server WebDAV come Nextcloud che fornisci tu — e in nessun altro luogo.</li>
+  <li>Video, audio, posizione e i registri degli eventi che l'app registra vanno <strong>direttamente dal tuo dispositivo all'account di archiviazione cloud che scegli</strong> — Google Drive, Dropbox, oppure un server WebDAV come Nextcloud che fornisci tu — e in nessun altro luogo. Le poche altre destinazioni possibili della tua posizione sono elencate in "Dati sulla posizione".</li>
   <li>Lo sviluppatore di Witness non può in alcun momento vedere, accedere o ricevere i tuoi filmati, la tua posizione o gli altri dati del tuo account cloud. Una diretta Realtime arriva al relay dello sviluppatore solo cifrata, e lo sviluppatore non può decifrarla.</li>
   <li>Witness Realtime è l'unica funzione che invia video a un server dello sviluppatore. Trasmette quando attivi LIVE, scegli una modalità Realtime nelle Impostazioni o avvii una registrazione dal tasto Azione, da un widget, da Siri o dalla schermata di blocco.</li>
   <li>Qualunque sia il provider scelto, l'app richiede solo l'accesso più limitato offerto da quel provider, confinato a una cartella che l'app stessa crea. Non può leggere, elencare o modificare nessun altro file del tuo account.</li>
@@ -129,7 +129,7 @@
 <tr><td>Diretta (Witness Realtime), se usata</td><td>Permette alle persone che scegli di guardare mentre registri e al relay di verificare il tuo abbonamento o i minuti gratuiti</td><td>Inviato al relay dello sviluppatore: video e audio cifrati sul tuo dispositivo in pezzi da 2 secondi, con dimensione, hash, ora del dispositivo e firma di ciascun pezzo, più un identificativo di account. Conservato 30 giorni, poi eliminato. La tua posizione non viene inviata.</td></tr>
 </table>
 
-<p>L'app non raccoglie dati analitici, non utilizza SDK pubblicitari o di tracciamento, e, a parte la diretta facoltativa di Realtime descritta più sotto, non trasmette alcun dato allo sviluppatore. Le uniche terze parti contattate sono il provider di archiviazione cloud che collega, al solo scopo di caricare file sul tuo account lì, e un'autorità di marcatura temporale, che riceve soltanto un'impronta crittografica (vedi sotto). Se usi Realtime, sono coinvolti anche Cloudflare, che ospita il relay e invia le sue e-mail, e Apple, che conferma il tuo abbonamento.</p>
+<p>L'app non raccoglie dati analitici, non utilizza SDK pubblicitari o di tracciamento, e, a parte la diretta facoltativa di Realtime descritta più sotto, non trasmette alcun dato allo sviluppatore. Le uniche terze parti contattate sono il provider di archiviazione cloud che collega, al solo scopo di caricare file sul tuo account lì, e un'autorità di marcatura temporale, che riceve soltanto un'impronta crittografica (vedi sotto). Se usi Realtime, sono coinvolti anche Cloudflare, che ospita il relay e invia le sue e-mail, e Apple, che conferma il tuo abbonamento. Le poche altre destinazioni possibili della tua posizione sono elencate in "Dati sulla posizione".</p>
 
 <h2>Accesso all'archiviazione cloud</h2>
 <p>Witness supporta tre tipi di account di archiviazione, e ne scegli uno quando collega l'app:</p>
@@ -167,7 +167,15 @@
 <p>Se iCloud Foto è attivo sul dispositivo, Apple sincronizzerà queste registrazioni nel tuo account iCloud come qualsiasi altro video della libreria, secondo l'<a href="https://www.apple.com/legal/privacy/">informativa sulla privacy di Apple</a>. Puoi disattivare il backup su Foto nelle impostazioni dell'app continuando comunque a caricare sul tuo account di archiviazione cloud, e puoi eliminare le registrazioni salvate dalla libreria Foto in qualsiasi momento.</p>
 
 <h2>Dati sulla posizione</h2>
-<p>Witness richiede l'accesso alla posizione "Durante l'uso dell'app". La registrazione funziona con lo schermo attenuato a zero ma con l'app effettivamente in primo piano, quindi questo livello di accesso è sufficiente e l'app non richiede la posizione in background. La posizione è usata esclusivamente per marcare temporalmente e geolocalizzare le registrazioni a fini probatori. Non è usata per nessun altro scopo, non è condivisa con terze parti, e non è usata per seguirti fuori dalle sessioni di registrazione attive.</p>
+<p>Witness richiede l'accesso alla posizione "Durante l'uso dell'app". La registrazione funziona con lo schermo attenuato a zero ma con l'app effettivamente in primo piano, quindi questo livello di accesso è sufficiente e l'app non richiede la posizione in background.</p>
+<p>La posizione serve a indicare dove sono state fatte le registrazioni, le foto e le note audio create nell'app. Se tocchi il pulsante di avviso di emergenza, serve anche a inserire un link alla tua posizione sulla mappa nel messaggio ai tuoi contatti di emergenza, che controlli e invii tu. L'app segue la tua posizione solo mentre registri; per una foto, una nota audio o un avviso chiede una sola rilevazione.</p>
+<p>Lo sviluppatore non riceve mai la tua posizione in una forma che possa leggere. Può raggiungere altri in questi modi:</p>
+<ul>
+  <li><strong>Nei tuoi file.</strong> Le registrazioni caricate sul tuo account di archiviazione cloud contengono la posizione, quindi possono vederla i contatti di emergenza con accesso alla cartella di una registrazione e chiunque altro con cui la condividi. Se la marcatura oraria sul video è attiva, le coordinate sono visibili anche nell'immagine, compresa una diretta.</li>
+  <li><strong>In un avviso che invii.</strong> I contatti a cui lo invii ricevono il link alla mappa tramite il tuo servizio di messaggistica o email.</li>
+  <li><strong>Per trovare il nome di un luogo.</strong> L'app invia le coordinate al servizio di ricerca integrato nel telefono (quello di Apple su iPhone, di solito quello di Google su Android) per ottenere il nome del luogo usato nel nome della cartella della registrazione.</li>
+</ul>
+<p>La tua posizione non viene mai venduta e non è mai usata per pubblicità o analisi.</p>
 
 <h2>Conservazione ed eliminazione dei dati</h2>
 <p>Questa sezione riguarda le registrazioni nel tuo account cloud. Le dirette di Witness Realtime sono diverse: il relay le conserva 30 giorni e poi le elimina, come descritto in Witness Realtime.</p>

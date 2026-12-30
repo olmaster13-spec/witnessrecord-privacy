@@ -40,7 +40,7 @@
       "description": "Polityka prywatności Witness Camera. W przypadku nagrań aplikacja nie ma serwera: wideo, audio i lokalizacja trafiają z Twojego urządzenia bezpośrednio do wybranego przez Ciebie konta w chmurze, a deweloper nie przechowuje żadnej kopii. Wyjątkiem jest opcjonalna transmisja na żywo Realtime, opisana poniżej.",
       "inLanguage": "pl",
       "datePublished": "2026-07-16",
-      "dateModified": "2026-09-15",
+      "dateModified": "2026-12-30",
       "author": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "publisher": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://witnesscamera.com/pl/privacy" }
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Polityka prywatności Witness</h1>
-<p class="updated">Ostatnia aktualizacja: 13 grudnia 2026</p>
+<p class="updated">Ostatnia aktualizacja: 30 grudnia 2026</p>
 <p class="lang-switch">Dostępne również w:
 <a href="https://witnesscamera.com/privacy">English</a><span> · </span>
 <a href="https://witnesscamera.com/de/privacy">Deutsch</a><span> · </span>
@@ -110,7 +110,7 @@
 <div class="summary">
 <ul>
   <li>Witness nie ma serwera dla Twoich nagrań. Wideo i dźwięk trafiają na Twoje konto w chmurze, a nie do backendu prowadzonego przez dewelopera. Jedynym wyjątkiem jest opcjonalna transmisja na żywo Witness Realtime, opisana poniżej.</li>
-  <li>Wideo, audio, lokalizacja i dzienniki zdarzeń nagrywane przez aplikację trafiają <strong>bezpośrednio z Twojego urządzenia do wybranego przez Ciebie konta w chmurze</strong> — Google Drive, Dropbox lub podanego przez Ciebie serwera WebDAV, np. Nextcloud — i nigdzie więcej.</li>
+  <li>Wideo, audio, lokalizacja i dzienniki zdarzeń nagrywane przez aplikację trafiają <strong>bezpośrednio z Twojego urządzenia do wybranego przez Ciebie konta w chmurze</strong> — Google Drive, Dropbox lub podanego przez Ciebie serwera WebDAV, np. Nextcloud — i nigdzie więcej. Nieliczne inne miejsca, do których może trafić Twoja lokalizacja, opisano w sekcji „Dane lokalizacji”.</li>
   <li>Deweloper Witness nie może w żadnym momencie zobaczyć, uzyskać dostępu ani otrzymać Twoich nagrań, Twojej lokalizacji ani innych danych z Twojego konta w chmurze. Transmisja Realtime trafia do przekaźnika (relay) dewelopera wyłącznie w postaci zaszyfrowanej, a deweloper nie może jej odszyfrować.</li>
   <li>Witness Realtime to jedyna funkcja, która wysyła wideo na serwer dewelopera. Transmituje, gdy włączysz LIVE, wybierzesz tryb Realtime w Ustawieniach albo rozpoczniesz nagrywanie przyciskiem Action, widżetem, Siri lub z ekranu blokady.</li>
   <li>Niezależnie od wybranego dostawcy, aplikacja żąda tylko najbardziej ograniczonego dostępu, jaki ten dostawca oferuje, ograniczonego do folderu utworzonego przez samą aplikację. Nie może odczytać, wyświetlić listy ani zmodyfikować żadnego innego pliku na Twoim koncie.</li>
@@ -129,7 +129,7 @@
 <tr><td>Transmisja na żywo (Witness Realtime), jeśli jest używana</td><td>Pozwala wybranym przez Ciebie osobom oglądać na żywo podczas nagrywania oraz pozwala przekaźnikowi sprawdzić Twoją subskrypcję lub darmowe minuty</td><td>Wysyłane do przekaźnika (relay) dewelopera: wideo i audio zaszyfrowane na Twoim urządzeniu w kawałkach po 2 sekundy, z rozmiarem, skrótem, czasem urządzenia i podpisem każdego kawałka, a także identyfikatorem konta. Przechowywane 30 dni, potem usuwane. Twoja lokalizacja nie jest wysyłana.</td></tr>
 </table>
 
-<p>Aplikacja nie zbiera danych analitycznych, nie korzysta z SDK reklamowych czy śledzących i, poza opcjonalną transmisją na żywo Realtime opisaną poniżej, nie przesyła żadnych danych do dewelopera. Jedynymi kontaktowanymi stronami trzecimi są dostawca chmury, którego połączysz, wyłącznie w celu wysyłania plików na Twoje własne konto tam, oraz urząd znakowania czasem, który otrzymuje wyłącznie kryptograficzny skrót (patrz poniżej). Jeśli używasz Realtime, zaangażowane są także Cloudflare, który hostuje przekaźnik i wysyła jego e-maile, oraz Apple, który potwierdza Twoją subskrypcję.</p>
+<p>Aplikacja nie zbiera danych analitycznych, nie korzysta z SDK reklamowych czy śledzących i, poza opcjonalną transmisją na żywo Realtime opisaną poniżej, nie przesyła żadnych danych do dewelopera. Jedynymi kontaktowanymi stronami trzecimi są dostawca chmury, którego połączysz, wyłącznie w celu wysyłania plików na Twoje własne konto tam, oraz urząd znakowania czasem, który otrzymuje wyłącznie kryptograficzny skrót (patrz poniżej). Jeśli używasz Realtime, zaangażowane są także Cloudflare, który hostuje przekaźnik i wysyła jego e-maile, oraz Apple, który potwierdza Twoją subskrypcję. Nieliczne inne miejsca, do których może trafić Twoja lokalizacja, opisano w sekcji „Dane lokalizacji”.</p>
 
 <h2>Dostęp do przechowywania w chmurze</h2>
 <p>Witness obsługuje trzy rodzaje kont w chmurze, a jedno z nich wybierasz podczas łączenia aplikacji:</p>
@@ -167,7 +167,15 @@
 <p>Jeśli na Twoim urządzeniu włączone jest iCloud Zdjęcia, Apple zsynchronizuje te nagrania z Twoim kontem iCloud jak każdy inny film w Twojej bibliotece, zgodnie z <a href="https://www.apple.com/legal/privacy/">polityką prywatności Apple</a>. Możesz wyłączyć kopię zapasową Zdjęć w ustawieniach aplikacji, jednocześnie kontynuując wysyłanie do konta w chmurze, i możesz w każdej chwili usunąć zapisane nagrania z biblioteki Zdjęć.</p>
 
 <h2>Dane lokalizacji</h2>
-<p>Witness żąda dostępu do lokalizacji "podczas używania aplikacji". Nagrywanie działa z ekranem przygaszonym do zera, ale z aplikacją faktycznie działającą na pierwszym planie, więc ten poziom dostępu jest wystarczający i aplikacja nie żąda lokalizacji w tle. Lokalizacja jest używana wyłącznie do znakowania czasem i geolokalizacji nagrań na potrzeby dowodowe. Nie jest używana do żadnego innego celu, nie jest udostępniana żadnej stronie trzeciej i nie służy do śledzenia Cię poza aktywnymi sesjami nagrywania.</p>
+<p>Witness żąda dostępu do lokalizacji "podczas używania aplikacji". Nagrywanie działa z ekranem przygaszonym do zera, ale z aplikacją faktycznie działającą na pierwszym planie, więc ten poziom dostępu jest wystarczający i aplikacja nie żąda lokalizacji w tle.</p>
+<p>Lokalizacja służy do oznaczania miejsca, w którym powstały Twoje nagrania oraz zdjęcia i notatki głosowe tworzone w aplikacji. Po dotknięciu przycisku alarmowego służy także do dodania linku do mapy z Twoją pozycją w wiadomości do kontaktów alarmowych, którą samodzielnie sprawdzasz i wysyłasz. Aplikacja śledzi lokalizację tylko podczas nagrywania; dla zdjęcia, notatki głosowej lub alarmu pobiera pojedynczy odczyt.</p>
+<p>Deweloper nigdy nie otrzymuje Twojej lokalizacji w postaci, którą może odczytać. Do innych może ona trafić w następujący sposób:</p>
+<ul>
+  <li><strong>W Twoich plikach.</strong> Nagrania wysyłane na Twoje konto w chmurze zawierają lokalizację, więc mogą ją zobaczyć kontakty alarmowe z dostępem do folderu nagrania oraz każda inna osoba, której je udostępnisz. Jeśli znacznik czasu na wideo jest włączony, współrzędne są też widoczne w obrazie, również w transmisji na żywo.</li>
+  <li><strong>W wysyłanym alarmie.</strong> Kontakty, do których go wysyłasz, otrzymują link do mapy przez Twoją własną usługę wiadomości lub poczty.</li>
+  <li><strong>Aby ustalić nazwę miejsca.</strong> Aplikacja wysyła współrzędne do wbudowanej usługi wyszukiwania w telefonie (Apple na iPhonie, zwykle Google na Androidzie), aby uzyskać nazwę miejsca używaną w nazwie folderu nagrania.</li>
+</ul>
+<p>Twoja lokalizacja nigdy nie jest sprzedawana ani używana do reklam lub analityki.</p>
 
 <h2>Przechowywanie i usuwanie danych</h2>
 <p>Ten rozdział dotyczy nagrań na Twoim koncie w chmurze. Transmisje Witness Realtime są inne: przekaźnik przechowuje je 30 dni, a potem usuwa, jak opisano w części Witness Realtime.</p>

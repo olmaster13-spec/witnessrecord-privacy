@@ -40,7 +40,7 @@
       "description": "Datenschutzerklärung für Witness Camera. Für Aufnahmen hat die App keinen eigenen Server: Video, Audio und Standort gehen direkt von deinem Gerät zu dem Cloud-Speicherkonto, das du wählst, und der Entwickler erhält keine Kopie. Der optionale Realtime-Livestream ist die Ausnahme und wird unten beschrieben.",
       "inLanguage": "de",
       "datePublished": "2026-07-16",
-      "dateModified": "2026-09-15",
+      "dateModified": "2026-12-30",
       "author": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "publisher": { "@type": "Organization", "@id": "https://witnesscamera.com/#org" },
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://witnesscamera.com/de/privacy" }
@@ -89,7 +89,7 @@
 <body>
 
 <h1>Witness Datenschutzerklärung</h1>
-<p class="updated">Zuletzt aktualisiert: 13. Dezember 2026</p>
+<p class="updated">Zuletzt aktualisiert: 30. Dezember 2026</p>
 <p class="lang-switch">Auch verfügbar in:
 <a href="https://witnesscamera.com/privacy">English</a><span> · </span>
 <strong>Deutsch</strong><span> · </span>
@@ -110,7 +110,7 @@
 <div class="summary">
 <ul>
   <li>Witness hat keinen Server für deine Aufnahmen. Video und Audio gehen an dein Cloud-Konto, nicht an ein Backend, das der Entwickler betreibt. Die einzige Ausnahme ist der optionale Witness-Realtime-Livestream, der unten beschrieben wird.</li>
-  <li>Video, Audio, Standort und Ereignisprotokolle, die die App aufzeichnet, gehen <strong>direkt von deinem Gerät zu dem Cloud-Speicherkonto, das du wählst</strong> — Google Drive, Dropbox oder ein von dir angegebener WebDAV-Server wie Nextcloud — und sonst nirgendwohin.</li>
+  <li>Video, Audio, Standort und Ereignisprotokolle, die die App aufzeichnet, gehen <strong>direkt von deinem Gerät zu dem Cloud-Speicherkonto, das du wählst</strong> — Google Drive, Dropbox oder ein von dir angegebener WebDAV-Server wie Nextcloud — und sonst nirgendwohin. Die wenigen weiteren Stellen, an die dein Standort gelangen kann, stehen unter „Standortdaten“.</li>
   <li>Der Entwickler von Witness kann deine Aufnahmen, deinen Standort oder andere Daten deines Cloud-Kontos zu keinem Zeitpunkt sehen, darauf zugreifen oder sie erhalten. Ein Realtime-Stream erreicht das Relay des Entwicklers nur verschlüsselt, und der Entwickler kann ihn nicht entschlüsseln.</li>
   <li>Witness Realtime ist die einzige Funktion, die Video an einen Server des Entwicklers sendet. Es streamt, wenn du LIVE einschaltest, in den Einstellungen einen Realtime-Modus wählst oder eine Aufnahme über die Aktionstaste, ein Widget, Siri oder den Sperrbildschirm startest.</li>
   <li>Unabhängig vom gewählten Anbieter fordert die App nur den am stärksten eingeschränkten Zugriff an, den dieser Anbieter bietet, begrenzt auf einen Ordner, den die App selbst erstellt. Sie kann keine andere Datei in deinem Konto lesen, auflisten oder ändern.</li>
@@ -129,7 +129,7 @@
 <tr><td>Livestream (Witness Realtime), falls genutzt</td><td>Lässt von dir gewählte Personen live zusehen und lässt das Relay dein Abo oder deine Freiminuten prüfen</td><td>Wird an das Relay des Entwicklers gesendet: auf deinem Gerät verschlüsseltes Video und Audio in Stücken von 2 Sekunden, mit Größe, Hash, Gerätezeit und Signatur jedes Stücks sowie einer Konto-Kennung. 30 Tage gespeichert, dann gelöscht. Dein Standort wird nicht gesendet.</td></tr>
 </table>
 
-<p>Die App erfasst keine Analysedaten, verwendet keine Werbe- oder Tracking-SDKs und übermittelt, abgesehen vom unten beschriebenen optionalen Realtime-Livestream, keine Daten an den Entwickler. Die einzigen kontaktierten Dritten sind der von dir verbundene Cloud-Speicheranbieter, ausschließlich zum Hochladen von Dateien in dein eigenes Konto dort, und eine Zeitstempelstelle, die nichts außer einem kryptografischen Hash erhält (siehe unten). Wenn du Realtime nutzt, sind außerdem Cloudflare beteiligt, das das Relay hostet und seine E-Mails verschickt, und Apple, das dein Abo bestätigt.</p>
+<p>Die App erfasst keine Analysedaten, verwendet keine Werbe- oder Tracking-SDKs und übermittelt, abgesehen vom unten beschriebenen optionalen Realtime-Livestream, keine Daten an den Entwickler. Die einzigen kontaktierten Dritten sind der von dir verbundene Cloud-Speicheranbieter, ausschließlich zum Hochladen von Dateien in dein eigenes Konto dort, und eine Zeitstempelstelle, die nichts außer einem kryptografischen Hash erhält (siehe unten). Wenn du Realtime nutzt, sind außerdem Cloudflare beteiligt, das das Relay hostet und seine E-Mails verschickt, und Apple, das dein Abo bestätigt. Die wenigen weiteren Stellen, an die dein Standort gelangen kann, stehen unter „Standortdaten“.</p>
 
 <h2>Zugriff auf Cloud-Speicher</h2>
 <p>Witness unterstützt drei Arten von Speicherkonten, und du wählst eines aus, wenn du die App verbindest:</p>
@@ -167,7 +167,15 @@
 <p>Bei aktiviertem iCloud-Fotos synchronisiert Apple diese Aufnahmen wie jedes andere Video in deiner Mediathek in dein iCloud-Konto, gemäß <a href="https://www.apple.com/legal/privacy/">Apples Datenschutzerklärung</a>. Du kannst das Fotos-Backup in den Einstellungen der App deaktivieren und trotzdem weiter zu deinem Cloud-Speicherkonto hochladen, und du kannst gespeicherte Aufnahmen jederzeit aus deiner Fotos-Mediathek löschen.</p>
 
 <h2>Standortdaten</h2>
-<p>Witness fordert den Standortzugriff „Bei Verwendung der App" an. Die Aufnahme läuft mit auf null gedimmtem Bildschirm, aber die App bleibt tatsächlich im Vordergrund, sodass diese Zugriffsebene ausreicht und die App keinen Standortzugriff im Hintergrund anfordert. Der Standort wird ausschließlich verwendet, um Aufnahmen für Beweiszwecke mit Zeitstempel und Geodaten zu versehen. Er wird zu keinem anderen Zweck verwendet, nicht an Dritte weitergegeben und nicht dazu genutzt, dich außerhalb aktiver Aufnahmesitzungen zu verfolgen.</p>
+<p>Witness fordert den Standortzugriff „Bei Verwendung der App" an. Die Aufnahme läuft mit auf null gedimmtem Bildschirm, aber die App bleibt tatsächlich im Vordergrund, sodass diese Zugriffsebene ausreicht und die App keinen Standortzugriff im Hintergrund anfordert.</p>
+<p>Der Standort wird verwendet, um festzuhalten, wo deine Aufnahmen sowie die in der App erstellten Fotos und Audionotizen entstanden sind. Wenn du auf die Notfallmeldung tippst, wird er auch verwendet, um einen Kartenlink zu deiner Position in die Nachricht an deine Notfallkontakte einzufügen, die du selbst prüfst und absendest. Die App verfolgt deinen Standort nur während einer Aufnahme; für ein Foto, eine Audionotiz oder eine Notfallmeldung fragt sie ihn einmalig ab.</p>
+<p>Die Entwicklerseite erhält deinen Standort nie in lesbarer Form. Auf diesen Wegen kann er andere erreichen:</p>
+<ul>
+  <li><strong>In deinen Dateien.</strong> Aufnahmen, die in dein Cloud-Speicherkonto hochgeladen werden, enthalten den Standort. Notfallkontakte mit Zugriff auf den Ordner einer Aufnahme und alle, mit denen du sie sonst teilst, können ihn sehen. Ist der Zeitstempel im Video eingeschaltet, sind die Koordinaten auch im Bild sichtbar, auch in einem Livestream.</li>
+  <li><strong>In einer Notfallmeldung, die du sendest.</strong> Die Kontakte, an die du sie sendest, erhalten den Kartenlink über deinen eigenen Nachrichten- oder E-Mail-Dienst.</li>
+  <li><strong>Um einen Ortsnamen zu ermitteln.</strong> Die App sendet die Koordinaten an den integrierten Ortungsdienst deines Telefons (auf dem iPhone der von Apple, auf Android meist der von Google), um den Ortsnamen für den Ordnernamen der Aufnahme zu erhalten.</li>
+</ul>
+<p>Dein Standort wird nie verkauft und nie für Werbung oder Analysen verwendet.</p>
 
 <h2>Aufbewahrung und Löschung von Daten</h2>
 <p>Dieser Abschnitt betrifft Aufnahmen in deinem Cloud-Konto. Streams von Witness Realtime sind anders: Das Relay bewahrt sie 30 Tage auf und löscht sie dann, wie unter Witness Realtime beschrieben.</p>
