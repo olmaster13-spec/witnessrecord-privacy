@@ -1,0 +1,158 @@
+# -*- coding: utf-8 -*-
+"""Renders the eight carousel slides as Reddit-style comment cards.
+
+Layout is matched to the reference screenshots: pure black field, a slightly
+lifted card band sitting just above centre, avatar + handle + age, body copy,
+then the action row. The avatars are flat procedural discs, not Reddit's own
+mark, and the only brand artwork used anywhere is the Witness app icon on the
+slide that is actually Witness's.
+"""
+import hashlib, html, json
+
+W, H = 1080, 1920
+BG        = "#000000"
+CARD      = "#0d1013"
+META      = "#b7c3c9"
+BODY      = "#e3e8ea"
+TITLE     = "#f4f6f7"
+LINK      = "#8fb3de"
+HAIR      = "#2a2d2f"
+ACCENT    = "#e82e3b"
+FONT = ("-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', "
+        "'Noto Sans', Roboto, Helvetica, Arial, sans-serif")
+PAL = ["#5a82b4","#966eaa","#be785f","#5fa08c","#aa6478","#788c5f","#4f7f94"]
+
+
+def avatar(handle, size=74):
+    h = int(hashlib.sha256(handle.encode()).hexdigest(), 16)
+    base = PAL[h % len(PAL)]
+    return (
+        f'<svg width="{size}" height="{size}" viewBox="0 0 100 100" style="display:block;flex:none;">'
+        f'<circle cx="50" cy="50" r="50" fill="{base}"/>'
+        f'<circle cx="50" cy="44" r="27" fill="rgba(255,255,255,0.34)"/>'
+        f'<ellipse cx="50" cy="88" rx="30" ry="22" fill="rgba(255,255,255,0.34)"/>'
+        f'</svg>'
+    )
+
+
+def icon_avatar(size=74):
+    return (f'<img src="witness-icon.png" alt="" style="width:{size}px;height:{size}px;'
+            f'border-radius:50%;display:block;flex:none;object-fit:cover;">')
+
+
+def shell(inner):
+    return f"""<!doctype html><html><head><meta charset="utf-8">
+<style>
+ html,body{{margin:0;padding:0;background:{BG};}}
+ body{{font-family:{FONT};-webkit-font-smoothing:antialiased;}}
+ .frame{{width:{W}px;height:{H}px;background:{BG};position:relative;overflow:hidden;
+        display:flex;flex-direction:column;justify-content:center;}}
+ .card{{background:{CARD};padding:34px 38px 30px;}}
+ .row{{display:flex;align-items:center;gap:18px;}}
+ .handle{{font-size:31px;color:{META};font-weight:500;}}
+ .body{{font-size:36px;line-height:1.45;color:{BODY};margin-top:22px;
+        letter-spacing:-0.005em;text-wrap:pretty;}}
+ .foot{{display:flex;align-items:center;justify-content:flex-end;gap:26px;margin-top:26px;}}
+ .foot span{{font-size:30px;color:{META};}}
+</style></head><body><div class="frame">{inner}</div></body></html>"""
+
+
+def comment(handle, body, ups, award, av=None, age="4d"):
+    inner = (
+        f'<div class="card">'
+        f'  <div class="row">{av or avatar(handle)}'
+        f'    <div class="handle">{handle} &middot; {age}</div>'
+        f'  </div>'
+        f'  <div class="body">{body}</div>'
+        f'  <div class="foot">'
+        f'    <span>&middot;&middot;&middot;</span>'
+        f'    <span>&#8617; Reply</span>'
+        f'    <span>{award}</span>'
+        f'    <span style="color:{BODY};">&#8593; {ups}</span>'
+        f'    <span>&#8595;</span>'
+        f'  </div>'
+        f'</div>'
+    )
+    return shell(inner)
+
+
+def post(sub, op, title, ups, comments, shares):
+    pill = ('display:flex;align-items:center;gap:14px;border:1px solid %s;'
+            'border-radius:999px;padding:14px 30px;font-size:30px;color:%s;' % (HAIR, BODY))
+    inner = (
+        f'<div class="card" style="padding:34px 38px 34px;">'
+        f'  <div style="display:flex;align-items:flex-start;gap:18px;">'
+        f'    {avatar(sub, 72)}'
+        f'    <div style="flex:1;">'
+        f'      <div style="font-size:31px;font-weight:700;color:{TITLE};">{sub}</div>'
+        f'      <div style="font-size:29px;color:{LINK};margin-top:4px;">{op} '
+        f'<span style="color:{META};">&middot; 4d</span></div>'
+        f'    </div>'
+        f'    <div style="background:#fff;color:#000;border-radius:999px;padding:14px 34px;'
+        f'font-size:30px;font-weight:700;flex:none;">Join</div>'
+        f'  </div>'
+        f'  <div style="font-size:45px;line-height:1.25;font-weight:700;color:{TITLE};'
+        f'margin-top:26px;letter-spacing:-0.015em;text-wrap:pretty;">{title}</div>'
+        f'  <div style="display:flex;gap:16px;margin-top:30px;flex-wrap:wrap;">'
+        f'    <div style="{pill}">&#8593; {ups} <span style="color:{HAIR};">|</span> &#8595;</div>'
+        f'    <div style="{pill}">&#128172; {comments}</div>'
+        f'    <div style="{pill}">&#8631;</div>'
+        f'    <div style="{pill}">&#10150; {shares}</div>'
+        f'  </div>'
+        f'</div>'
+    )
+    return shell(inner)
+
+
+SLIDES = [
+ ("01-post", post("r/AskReddit", "u/TheOpAccount",
+   "What&#8217;s a habit that sounds paranoid until the one day it saves you?",
+   "9,412", "4,106", "1,580")),
+
+ ("02-signing", comment("Sequoia_Dusk",
+   "Photograph every page of anything you sign, including the blank ones, before you hand it "
+   "back. I signed a finance agreement a few years ago and the copy that arrived in the post had "
+   "a clause on page four that wasn&#8217;t there in the room. The only reason I won that "
+   "argument is that I had timestamped photos of what I actually signed. A blank page at the "
+   "bottom of a stack is an invitation.", "18.2k", "&#128548; 34")),
+
+ ("03-plate", comment("mortal_tangerine",
+   "Text someone the plate number before you get into any car you didn&#8217;t arrange yourself. "
+   "Not a whole speech, just the plate. Takes four seconds and costs you nothing the 999 times "
+   "nothing happens.", "16.9k", "&#129303; 27")),
+
+ ("04-screenshot", comment("Halfway_Harold",
+   "Screenshot the listing. Screenshot the conversation. Screenshot the refund policy the day you "
+   "buy it. People edit things quietly and then act like it always said that.", "15.5k",
+   "&#129327; 41")),
+
+ ("05-witness", comment("witnessrecord",
+   "The moment someone asks you for cash to make a ticket go away, the recording is the entire "
+   "ballgame. The problem is that reaching for your phone is the exact moment it stops being "
+   "yours. Witness records with the screen fully black and backs the footage up to a cloud "
+   "account you own every 15 seconds, so it is off the phone before the phone can be. Free.",
+   "14.1k", "&#128274; 28", av=icon_avatar())),
+
+ ("06-guided", comment("nocturnal_dentist",
+   "Turn on Guided Access before you hand your phone to anyone. Stranger taking your photo, "
+   "repair counter, doesn&#8217;t matter. It locks them into one app and nothing else. Thirty "
+   "seconds to set up and I&#8217;ve used it way more than I expected to.", "12.8k",
+   "&#129504; 19")),
+
+ ("07-walkthrough", comment("Bramblewick_",
+   "Record the walkthrough when you move in. Every wall, every appliance, say the date out loud. "
+   "Landlords have superb memories right up until the deposit is due back.", "11.7k",
+   "&#128128; 33")),
+
+ ("08-meds", comment("quiet_kiln",
+   "Keep a photo of your insurance card and every prescription label in one album. The day you "
+   "actually need them you will be in no condition to go digging for the paper version.",
+   "9.4k", "&#128557; 22")),
+]
+
+names = []
+for name, doc in SLIDES:
+    open(f"slide-{name}.html", "w", encoding="utf-8").write(doc)
+    names.append(f"slide-{name}")
+    print("wrote", f"slide-{name}.html")
+json.dump(names, open("order.json", "w"))
