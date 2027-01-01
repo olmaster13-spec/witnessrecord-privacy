@@ -20,17 +20,35 @@ HAIR      = "#2a2d2f"
 ACCENT    = "#e82e3b"
 FONT = ("-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', "
         "'Noto Sans', Roboto, Helvetica, Arial, sans-serif")
-PAL = ["#5a82b4","#966eaa","#be785f","#5fa08c","#aa6478","#788c5f","#4f7f94"]
+PAL = ["#4d6fa8","#8a5fa3","#c06a45","#3f8f7a","#a8516a","#6f8a45","#3f7287","#9a7430"]
+SKIN = ["#f1f3f4","#e8e2d9","#dfe7ee","#f2e9e2"]
 
 
 def avatar(handle, size=74):
+    """A cartoon user avatar in the general style of platform default avatars:
+    character head and shoulders on a coloured disc. Deliberately not Reddit's
+    own mascot. Colour, face tint and expression vary per handle so the thread
+    does not look like eight copies of one person."""
     h = int(hashlib.sha256(handle.encode()).hexdigest(), 16)
     base = PAL[h % len(PAL)]
+    skin = SKIN[(h >> 8) % len(SKIN)]
+    ink = "#22262b"
+    # three expressions, picked per handle
+    eyes = [
+        f'<circle cx="40" cy="47" r="5.4" fill="{ink}"/><circle cx="60" cy="47" r="5.4" fill="{ink}"/>',
+        f'<rect x="35" y="43" width="11" height="7" rx="3.5" fill="{ink}"/>'
+        f'<rect x="54" y="43" width="11" height="7" rx="3.5" fill="{ink}"/>',
+        f'<circle cx="40" cy="47" r="5.4" fill="{ink}"/><circle cx="60" cy="47" r="5.4" fill="{ink}"/>'
+        f'<path d="M41 60 q9 7 18 0" stroke="{ink}" stroke-width="3.2" fill="none" stroke-linecap="round"/>',
+    ][(h >> 16) % 3]
     return (
         f'<svg width="{size}" height="{size}" viewBox="0 0 100 100" style="display:block;flex:none;">'
         f'<circle cx="50" cy="50" r="50" fill="{base}"/>'
-        f'<circle cx="50" cy="44" r="27" fill="rgba(255,255,255,0.34)"/>'
-        f'<ellipse cx="50" cy="88" rx="30" ry="22" fill="rgba(255,255,255,0.34)"/>'
+        f'<ellipse cx="50" cy="99" rx="31" ry="25" fill="{skin}"/>'
+        f'<ellipse cx="22" cy="50" rx="6.5" ry="8" fill="{skin}"/>'
+        f'<ellipse cx="78" cy="50" rx="6.5" ry="8" fill="{skin}"/>'
+        f'<ellipse cx="50" cy="49" rx="27" ry="24" fill="{skin}"/>'
+        f'{eyes}'
         f'</svg>'
     )
 
