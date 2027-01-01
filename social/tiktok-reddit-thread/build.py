@@ -109,7 +109,14 @@ def post(sub, op, title, ups, comments, shares):
     return shell(inner)
 
 
-W_BODY = ("The moment someone asks you for cash to make a ticket go away, the recording is the entire ballgame. The problem is that reaching for your phone is the exact moment it stops being yours. Witness records with the screen fully black and backs the footage up to a cloud account you own every 15 seconds, so it is off the phone before the phone can be. Free.")
+W_BODY = (
+ "Recording police without them knowing when you get pulled over. Having lived in both Morocco "
+ "and Mexico they have often asked for bribes to let me go."
+ "<div style=\'height:26px\'></div>"
+ "So I started filming every time I get pulled over and if something happens I report the cop. "
+ "Very simple to do using a free app called Witness: Record Beyond Reach which turns your screen "
+ "off while you record and uploads the video to your cloud in realtime in case the phone gets "
+ "taken.")
 
 SLIDES = [
  ("01-post", post("r/AskReddit", "u/TheOpAccount",
