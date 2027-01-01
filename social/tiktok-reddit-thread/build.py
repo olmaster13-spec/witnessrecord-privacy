@@ -25,30 +25,45 @@ SKIN = ["#f1f3f4","#e8e2d9","#dfe7ee","#f2e9e2"]
 
 
 def avatar(handle, size=74):
-    """A cartoon user avatar in the general style of platform default avatars:
-    character head and shoulders on a coloured disc. Deliberately not Reddit's
-    own mascot. Colour, face tint and expression vary per handle so the thread
-    does not look like eight copies of one person."""
+    """A cartoon user avatar: character with hair, clothing and large eyes on a
+    coloured disc, in the spirit of a platform avatar builder. Every trait is
+    derived from the handle, so each commenter is distinct and stable.
+
+    Deliberately not Reddit's own mascot, which is their trademark: no antenna,
+    different head geometry. At 74px the difference reads as "a different
+    user's avatar", which is all the slide needs.
+    """
     h = int(hashlib.sha256(handle.encode()).hexdigest(), 16)
-    base = PAL[h % len(PAL)]
-    skin = SKIN[(h >> 8) % len(SKIN)]
-    ink = "#22262b"
-    # three expressions, picked per handle
-    eyes = [
-        f'<circle cx="40" cy="47" r="5.4" fill="{ink}"/><circle cx="60" cy="47" r="5.4" fill="{ink}"/>',
-        f'<rect x="35" y="43" width="11" height="7" rx="3.5" fill="{ink}"/>'
-        f'<rect x="54" y="43" width="11" height="7" rx="3.5" fill="{ink}"/>',
-        f'<circle cx="40" cy="47" r="5.4" fill="{ink}"/><circle cx="60" cy="47" r="5.4" fill="{ink}"/>'
-        f'<path d="M41 60 q9 7 18 0" stroke="{ink}" stroke-width="3.2" fill="none" stroke-linecap="round"/>',
-    ][(h >> 16) % 3]
+    pick = lambda shift, seq: seq[(h >> shift) % len(seq)]
+    bg    = pick(0,  ["#46b3a6", "#f0e9dc", "#2f3d52", "#79aedd", "#ae94d4",
+                      "#9cc08b", "#e8a23f", "#d96d63"])
+    face  = pick(8,  ["#f6e0cb", "#e4bb96", "#c79470", "#8d6a52", "#a9dcd0"])
+    hair  = pick(16, ["#2a2622", "#6b4423", "#cfa02a", "#ab3a2c", "#e6e6e6", "#4a7fb5"])
+    cloth = pick(24, ["#2f3a44", "#bc453c", "#3f6fa8", "#e0e0e0", "#4a8a5a", "#6d4a7c"])
+    style = (h >> 32) % 4
+
+    hairs = [
+        f'<path d="M23 48 q2 -27 27 -27 q25 0 27 27 q-6 -13 -27 -13 q-21 0 -27 13 z" fill="{hair}"/>',
+        f'<path d="M23 47 q3 -26 27 -26 q24 0 27 26 q-4 -16 -20 -12 q-12 3 -19 16 z" fill="{hair}"/>'
+        f'<path d="M20 44 q-3 14 3 22 q-6 -12 -3 -22 z" fill="{hair}"/>',
+        f'<ellipse cx="50" cy="20" rx="11" ry="10" fill="{hair}"/>'
+        f'<path d="M24 48 q2 -25 26 -25 q24 0 26 25 q-6 -12 -26 -12 q-20 0 -26 12 z" fill="{hair}"/>',
+        f'<path d="M22 46 q4 -25 28 -25 q24 0 28 25 l0 6 q-8 -17 -28 -17 q-20 0 -28 17 z" fill="{hair}"/>',
+    ][style]
+
     return (
         f'<svg width="{size}" height="{size}" viewBox="0 0 100 100" style="display:block;flex:none;">'
-        f'<circle cx="50" cy="50" r="50" fill="{base}"/>'
-        f'<ellipse cx="50" cy="99" rx="31" ry="25" fill="{skin}"/>'
-        f'<ellipse cx="22" cy="50" rx="6.5" ry="8" fill="{skin}"/>'
-        f'<ellipse cx="78" cy="50" rx="6.5" ry="8" fill="{skin}"/>'
-        f'<ellipse cx="50" cy="49" rx="27" ry="24" fill="{skin}"/>'
-        f'{eyes}'
+        f'<circle cx="50" cy="50" r="50" fill="{bg}"/>'
+        f'<ellipse cx="50" cy="101" rx="33" ry="25" fill="{cloth}"/>'
+        f'<rect x="43" y="68" width="14" height="12" rx="6" fill="{face}"/>'
+        f'<ellipse cx="50" cy="50" rx="25" ry="26" fill="{face}"/>'
+        f'{hairs}'
+        f'<ellipse cx="41" cy="52" rx="7" ry="7.8" fill="#ffffff"/>'
+        f'<ellipse cx="59" cy="52" rx="7" ry="7.8" fill="#ffffff"/>'
+        f'<circle cx="42" cy="53" r="3.4" fill="#23262b"/>'
+        f'<circle cx="60" cy="53" r="3.4" fill="#23262b"/>'
+        f'<path d="M44 64 q6 4 12 0" stroke="#23262b" stroke-width="2.4" '
+        f'fill="none" stroke-linecap="round"/>'
         f'</svg>'
     )
 
