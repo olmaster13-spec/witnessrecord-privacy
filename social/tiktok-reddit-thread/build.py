@@ -146,6 +146,13 @@ SLIDES = [
  ("05-witness-c", comment("witness_ios", W_BODY, "14.1k", "&#128274; 28",
    av=icon_avatar(src="witness-mark.png", pad=13))),
 
+ # Default-style avatar, same procedural disc as the other seven commenters.
+ # The handle is what discloses the account in a Reddit comment, so the avatar
+ # is free to be the generic one.
+ ("05-witness-d", comment("witness.app", W_BODY, "14.1k", "&#128274; 28")),
+
+ ("05-witness-e", comment("getwitness", W_BODY, "14.1k", "&#128274; 28")),
+
  ("06-guided", comment("nocturnal_dentist",
    "Turn on Guided Access before you hand your phone to anyone. Stranger taking your photo, "
    "repair counter, doesn&#8217;t matter. It locks them into one app and nothing else. Thirty "
