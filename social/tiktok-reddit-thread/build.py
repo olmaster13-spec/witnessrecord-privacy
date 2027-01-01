@@ -35,9 +35,14 @@ def avatar(handle, size=74):
     )
 
 
-def icon_avatar(size=74):
-    return (f'<img src="witness-icon.png" alt="" style="width:{size}px;height:{size}px;'
-            f'border-radius:50%;display:block;flex:none;object-fit:cover;">')
+def icon_avatar(size=74, src="witness-icon.png", pad=0):
+    inner = (f'<img src="{src}" alt="" style="width:{size-2*pad}px;height:{size-2*pad}px;'
+             f'display:block;object-fit:contain;">')
+    if not pad:
+        return (f'<img src="{src}" alt="" style="width:{size}px;height:{size}px;'
+                f'border-radius:50%;display:block;flex:none;object-fit:cover;">')
+    return (f'<div style="width:{size}px;height:{size}px;border-radius:50%;background:#16161a;'
+            f'display:flex;align-items:center;justify-content:center;flex:none;">{inner}</div>')
 
 
 def shell(inner):
@@ -104,6 +109,8 @@ def post(sub, op, title, ups, comments, shares):
     return shell(inner)
 
 
+W_BODY = ("The moment someone asks you for cash to make a ticket go away, the recording is the entire ballgame. The problem is that reaching for your phone is the exact moment it stops being yours. Witness records with the screen fully black and backs the footage up to a cloud account you own every 15 seconds, so it is off the phone before the phone can be. Free.")
+
 SLIDES = [
  ("01-post", post("r/AskReddit", "u/TheOpAccount",
    "What&#8217;s a habit that sounds paranoid until the one day it saves you?",
@@ -126,12 +133,18 @@ SLIDES = [
    "buy it. People edit things quietly and then act like it always said that.", "15.5k",
    "&#129327; 41")),
 
- ("05-witness", comment("witnessrecord",
+ ("05-witness-a", comment("witness.app",
    "The moment someone asks you for cash to make a ticket go away, the recording is the entire "
    "ballgame. The problem is that reaching for your phone is the exact moment it stops being "
    "yours. Witness records with the screen fully black and backs the footage up to a cloud "
    "account you own every 15 seconds, so it is off the phone before the phone can be. Free.",
-   "14.1k", "&#128274; 28", av=icon_avatar())),
+   "14.1k", "&#128274; 28", av=icon_avatar(src="witness-mark.png", pad=13))),
+
+ ("05-witness-b", comment("getwitness", W_BODY, "14.1k", "&#128274; 28",
+   av=icon_avatar(src="witness-icon.png"))),
+
+ ("05-witness-c", comment("witness_ios", W_BODY, "14.1k", "&#128274; 28",
+   av=icon_avatar(src="witness-mark.png", pad=13))),
 
  ("06-guided", comment("nocturnal_dentist",
    "Turn on Guided Access before you hand your phone to anyone. Stranger taking your photo, "
