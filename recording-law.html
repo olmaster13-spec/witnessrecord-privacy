@@ -184,11 +184,15 @@
 <p>Video without audio sits on much simpler ground almost everywhere. The states, the federal appeals cases and the Massachusetts exception are on <a href="all-party-consent-states-filming-police">the all-party consent page</a>.</p>
 <p>Practically, and separate from any legal question: saying out loud that you are recording, when it is safe to, tends to change behaviour on both sides. Many people who do this for a living recommend it for that reason rather than a legal one.</p>
 
+<p>State by state: <a href="one-party-consent-states">one-party consent states</a> and <a href="all-party-consent-states-filming-police">all-party consent states</a>.</p>
+
 <h2>Will the video actually hold up?</h2>
 <p>Here is the part that surprised me most when I started looking into it, and the reason the app does what it does.</p>
 <p>The challenge to footage is increasingly not "that did not happen." It is "that video has been edited." And a plain video file is remarkably weak against that. File timestamps can be changed trivially. Editing software is good and cheap. Generated video is now good enough that courts are actively worrying about it.</p>
 <p>What answers that is a chain of custody: a cryptographic hash of the file computed before it moves anywhere, and independent proof of when it existed. That is why every piece gets SHA-256 hashed on the device and the manifest gets counter-signed by an outside timestamp authority. Anyone can <a href="verify">run the check themselves with OpenSSL</a>, no app and no trust in me required.</p>
 <p>One thing that catches people constantly: sending footage through a messaging app or posting it to social media re-compresses the file. That changes the bytes, which breaks the hash match. Keep the originals untouched and share copies.</p>
+
+<p>What a court needs before it accepts the video: <a href="video-evidence-in-court">video evidence in court</a>.</p>
 
 <h2>What about ICE and immigration enforcement?</h2>
 <p>Same First Amendment analysis, different practical picture, and enough of a topic on its own that I gave it <a href="recording-ice">its own page</a> with the relevant organisations linked.</p>
