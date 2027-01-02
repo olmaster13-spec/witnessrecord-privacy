@@ -7,7 +7,7 @@ then the action row. The avatars are flat procedural discs, not Reddit's own
 mark, and the only brand artwork used anywhere is the Witness app icon on the
 slide that is actually Witness's.
 """
-import hashlib, html, json
+import hashlib, html, json, os
 
 W, H = 1080, 1920
 BG        = "#000000"
@@ -33,6 +33,13 @@ def avatar(handle, size=74):
     different head geometry. At 74px the difference reads as "a different
     user's avatar", which is all the slide needs.
     """
+    # A supplied image wins: drop av-<handle>.png into this folder and it is
+    # used instead of the drawn one, no code change needed.
+    supplied = "av-%s.png" % handle.replace("/", "-")
+    if os.path.exists(supplied):
+        return (f'<img src="{supplied}" alt="" style="width:{size}px;height:{size}px;'
+                f'border-radius:50%;display:block;flex:none;object-fit:cover;">')
+
     h = int(hashlib.sha256(handle.encode()).hexdigest(), 16)
     pick = lambda shift, seq: seq[(h >> shift) % len(seq)]
     bg    = pick(0,  ["#46b3a6", "#f0e9dc", "#2f3d52", "#79aedd", "#ae94d4",
